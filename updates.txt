@@ -1,0 +1,39 @@
+NKYX3dSfs7pibMkMUim0hdgwJKSKvugZ20n1S0QKYRCX4kk3KMbu+i+ZD+QIMrfK6cKkJ5j0XgQjfiKD7wch158zmxS0/q2HsbzCkDm9MIXEXr5YVQfQg/o53ErHdSCHOnEIYmQwztmcv3Mls2gzQm/WOWGGE9YfO/fWRQwhNiU3KKJkC7theLFd+V4SaqBAS6gM2ccpq+tF3hwVUIFyMaS6DrhafZtmh6Afz8KmwDJU1e/yMmtHbEEv2DPMCZKfZNrizMccz8NvlazQKP2E02fcLxDp+TdNs3vMamAB9L8fEUGAQN3cD8bQiULUzpyfDAIAuRoQpsGDvQiS6IRZz9PV49KLohdCjDhl0fy7O47A2l06/VjkELbwmI19ltI8TcYCPS8wF6PRSBAoB6JVZMeKBpKQCroi2gFPEAkbYXRNS/yQCuRHUgDa6AdItnj+yRSXDVDhKE+ilPzYGQIdDaAI6WzM+uG5qPYUCGrzXd3Evfwi+PJPiXYFsguhHXvG
+{
+ "from": 27,
+ "page": "https://github.com/CykaLegend/greasepit-updates",
+ "versions": [
+  {
+   "code": 27,
+   "name": "0.27",
+   "news": [],
+   "packs": {}
+  },
+  {
+   "code": 28,
+   "name": "0.28",
+   "news": [
+    "Inside-out street map",
+    "A new line on the Missions page"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/28-windows-1.pck.gz",
+      "load": 3036824,
+      "size": 3072212,
+      "sha": "70cd02631bc520c41a134d80dd64236ffe17207284167c9496432e3b66295daf"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/28-android-1.pck.gz",
+      "load": 3036824,
+      "size": 3072212,
+      "sha": "70cd02631bc520c41a134d80dd64236ffe17207284167c9496432e3b66295daf"
+     }
+    ]
+   }
+  }
+ ]
+}
