@@ -1,4 +1,4 @@
-lBJUUPesrv1bdA80t9R3mmGWD96CLvqxQpJjFlkuqmuyb4EnzeHvJ11q3Y6rJiPrUkeuksXrpb2ACjTkgbYPkUNl6nti85YVAPN+cD6rSCtS8134EWCOTrlzTRJnFnGRs/fA2H8SyMMWqYQRJ6TxOtuGLmfr7Mq73b7naSvtwGi9k8es+I8gLaPjY7/bOX7nnH/iV6MZxKinj0P4p/r/+nHmv6FVU8+xQsIGo2MqKm9GOHjopoSbl2cyZtXDbg+XLUmDTlo9nc2LWB+JE6/cs9mNFHBCfW6loNg++MvbsrXw5DCPYYAw4sk5AbkxGNnqx0PnkW6cKq6I8znaUQqeHFgHpITTz3AcM9/bo3l+QymEDw4JHaeA/Y/g0j+7ts31Ej6+ZTLONbDNQwVJvzlrH5HTh8khJzKJ5eozre6J7EcrP7aGZ69jE93YOB3E0GqfDbu5uoBk0BTBo+WQQtsUmNpL2kT7ukdXtuUGBzg4fwqxrV+VIy/vAnwml1hJOuIo
+XXSEvQZqZhEvu13EFiJ5MAXpGHirp8sf0nUT1n2Kd0p1kr9OivWnCM3Lej+XlfqSXWSiZLQWX7yCPLv0Bxx0QDAm0LORSPkAGjyAsv5MMn2yWdm70QKlrEuF+4JxRnM7JQPJyVd2vcR1EyXJK9e0u7aJk9HHCktpbc/qJpIBxi+R11GuWXKLy/iHISKMkKeP5vB4gpFj6ZS52yjbnl6fiw42Y9hGbi7Nrahd0qPR5QNX0e0hCaZh6zwNFvTAc2sMQoYgonb2xYjMIQQF0ZKUmA8KLygoK5+P+pnejcenvaPW5ckIE9vjNJMhL8Z85gcNGiQFrCaGCRuiqomrs/yDJTrwVGdlfO3qHKFKYKkrGJMpWDSAYQe8XwfKsUBomqWkpZeccmXLaJwR9dS7HjWJgqsnMkbWGjRMWWohmCp6ZNxoJrMsvvGafQOscVgdVSjb3rGEapENZWS2b+jlHtIEMo+3V7lKmO9RavQMcQmsBW/eDYUAfoxmzVZZ1UrTzwmr
 {
  "from": 26,
  "page": {
@@ -285,6 +285,45 @@ lBJUUPesrv1bdA80t9R3mmGWD96CLvqxQpJjFlkuqmuyb4EnzeHvJ11q3Y6rJiPrUkeuksXrpb2ACjTk
       "load": 7663929,
       "size": 16612392,
       "sha": "3c4d08996d5bde7cf09d8913c42205a6174a545c73ce687d8a20d492e6fc422d"
+     }
+    ]
+   }
+  },
+  {
+   "code": 35,
+   "name": "0.34.0",
+   "news": [
+    "Real road from Ottergembrug to the R4",
+    "Volkswagen Tiguan at the dealer",
+    "Dealer list you can read on a phone"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/35-windows-1.pck.gz",
+      "load": 39258326,
+      "size": 40990648,
+      "sha": "403ebb42514722118b5950be00e8e4b3870ecb066e939a881c769564203db6e9"
+     },
+     {
+      "url": "packs/35-windows-2.pck.gz",
+      "load": 2820414,
+      "size": 10454480,
+      "sha": "1258ca21139be567dc1ed7345647b50890acce29d833258ca1eb7e20eac6c297"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/35-android-1.pck.gz",
+      "load": 39269207,
+      "size": 40990648,
+      "sha": "f6df781f508e61c48b20076ddac8c5436730ff56eba4ef8991e4fed5cd185498"
+     },
+     {
+      "url": "packs/35-android-2.pck.gz",
+      "load": 2874890,
+      "size": 10454480,
+      "sha": "ec59f4b284ba8e9de94d6998f1927f6e0f774d7c877d0c60b2565a48c07f62a0"
      }
     ]
    }
