@@ -1,4 +1,4 @@
-qjgTw8iqCbJFQuuHh9mhrBddZ/fpXjva6xnsHmRWrda+gwz8EjfuOtQhfmWnE3zQcj8CksU/Kdk9mbCsUsgusEpQ/y2AvDtmw1op8iwFr2gXKWXi3Ei9qNDn0n3II6c4nin+nZWog2FqF81DMMfJsnkoTKjTFB3bibJKet0joiUWRFgMMAwPPmryFXF8JuJIjDPXx5kYzdgeoW5Zbtf+D6RuJJXGnPvCrmGlIWygVR9SaJOPxbaTT5ivkBUKRSePtYaJjchgMGqsLJgGzbROSxoaxmDF7TjDP7KVbmrT1figNgJOJmYLhjKJFzVUtjcwyicMBVwxWGW/aaGy/9HHI2O8u/j2Ze3UaH90YOlxKeBCJE0YVEpGICYnwlS/QdW8oyxeR7lEM3YpX/5VF0U7ZRBkHlMnr5pEE00WrNSkBvScGChiGbDSwgdJXoYpTu45ut+R10Uz2XnLxRbzjn98yrMlVPGctFSWspKxVfMbWslKVd+7ojwq4KCO0vfAMp+Y
+B/Sc6koZ/hp3GNfDLNpLemZj9GkjVgDRlLwGcblUxBJuvhDN0mABEBkNgW1C5F4iboe0j35LaRQxY6nZvRkh9ylESBRW+o01SKdB6HczKkLOQwY4aj+plPMv/XTOuKGzdQB2FRuLBFbtHuSnVYj1Hss8h36dS1rhoEaOakFxZhc+1AaLiTjebzM9rcuOQESriMoMVYDqWNoP9lr7xD/2Os+whmpfVVkSCzgk9k99aB6GrFnH5qGuj6pUqNLOqB8lo54Io6Cyo8Zy1Zvoo1RRp+3zAEgGhNZOp9kPZZKK5rqRGcJsH1Vb5gNuxzOhMiHUOVFOyLKtOVFq9CwcV3r5JWT8Kv4LocZvhH3kl+fxznwRxOQUlUDlVzmQUh1/D8i+AVyHcKFgnl/eMdo/Js2f6MkjLxrKH5rNhgTMLmrwE1yz+pCjGrdOwu+YQ+eVbGIUATynW9xHmFdWmG/Se4QbpVudf0CVia9c5mx9nVkwoYvgtX0kKLMtk67xvm5zfv12
 {
  "from": 26,
  "page": {
@@ -203,6 +203,47 @@ qjgTw8iqCbJFQuuHh9mhrBddZ/fpXjva6xnsHmRWrda+gwz8EjfuOtQhfmWnE3zQcj8CksU/Kdk9mbCs
       "load": 20404302,
       "size": 26575340,
       "sha": "dceae5b9bf8d5067836ff39ce023627f0d380ced57ae07583925e7b72e445663"
+     }
+    ]
+   }
+  },
+  {
+   "code": 33,
+   "name": "0.32.0",
+   "news": [
+    "No more falling through the canal bridge",
+    "Timed CRF run through the R4 tunnel",
+    "Renault Clio at the dealer",
+    "The red bridge and blue road signs",
+    "Race your friends' best CRF laps"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/33-windows-1.pck.gz",
+      "load": 39677536,
+      "size": 48924184,
+      "sha": "b37d1d1d44e5ab2d7a8a0efa3a42b2fb4450e97c010764fbbb56e9f7f295a20e"
+     },
+     {
+      "url": "packs/33-windows-2.pck.gz",
+      "load": 14754700,
+      "size": 15688232,
+      "sha": "6ea9f31e7ea9730ab6283d076efee51a9d799be302a5e10add7cdd2320bb2287"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/33-android-1.pck.gz",
+      "load": 39747122,
+      "size": 48924184,
+      "sha": "01ea54a7850721b224916095ac73d00fe61e6b951c68685770cb468ca121ff1d"
+     },
+     {
+      "url": "packs/33-android-2.pck.gz",
+      "load": 14754703,
+      "size": 15688232,
+      "sha": "9ac0142629ae83cdc86c7c9fc5b2f3905c0264c8b7cd05b1ef6437444d9467cb"
      }
     ]
    }
