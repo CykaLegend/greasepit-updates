@@ -1,4 +1,4 @@
-OhY10P6YmBaDSs1FMMXhPok9E21GEfdqXKhSCad6ELW9YtH+cAaAUsuxCRURbrSVJ+fDThfFU84F9hQteCXCaiMPFfNbvwhg2dBdyfAnKgUPJBFhbblpBJh3yoWZb1Xt/saT9o/tkOkIxp2mAOgehL9kvyzGTvHFeMUSPcv41tBxua5tylg6hn7uTRESnboUKexN70RTE+hph3IyMguxHOweE9ZqI/E0BjGnpjbVM5d7unSDntvUtLpVpCV6lTUhRaoTrGT2Cly8n8cNQQGX6oy0VNAHrpHXy8abgoM4TdqL5b09DMUOqLr6tIQ1Q5klGNM/5Xw2hcYFuvPwVh90PEUGBL2yvXjDbGOwFqLofhfnJKPqXDZARsNVpIspLjLB3X49PcJJ04/wTxQHxHpMyTGzrybZMAvW3iGIk/QZg/AvIhciNX20OR3o1ZAegWiSG5/ecX5q2vu/+ccRPpPcWVI7aVgz6OPEzvbtuitIrw4JUKZPpGRbln+Nqy1N3Nzl
+shYK1U2i1E2HvFMwf6cSw4FSREFgFJSrdrv19om3WuI8oITfZ0Mt9c8r0eDDEppBMlWTNGQKiiR91fqvKYzMLgZBHM6bEuiQcSDQO3e6OHL7VpIFlFKPLBlVIgi9LZhnIr38HvrWJtBYPltv+vj3fwM6NtqfkEISWsQSn3ZWyrVX+MD98nUk3W8BIsOyJdTL/u81flOTYXGrCd2swTl3Si9ji0cJNPiXus5yiB7aIKNGiUou4Mb6o9IBh8oMxeArz8dnwVlCmZGO+pHbjiBhC2UpvmT2t3NIcpdjJgYMapjaJOHuGIDSsUGnQQwWeEGcfzAYAccGIc92gZBNqbWLQLTyCqRpavbsGCC/Y+/Ym2WxinQQmm7bnbcbTEPSapw5KDc0LMLAnxPigYfRVwVSpaeKJtBGhECL+9Z/3lhGAEtJXpZiZfj3j2MC0EYxJFwIzSEx//mujFjYrwMXhxPzSQW3P7TLUXJMQJyuaLogROlSTWrPfZrC9M0vgK/kCMfM
 {
  "from": 26,
  "page": {
@@ -14,6 +14,32 @@ OhY10P6YmBaDSs1FMMXhPok9E21GEfdqXKhSCad6ELW9YtH+cAaAUsuxCRURbrSVJ+fDThfFU84F9hQt
     "The whole map is open"
    ],
    "packs": {}
+  },
+  {
+   "code": 27,
+   "name": "0.27.0",
+   "news": [
+    "Split screen: two players on one PC",
+    "Menu, Multiplayer. Player 2 needs a controller"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/27-windows-1.pck.gz",
+      "load": 244136,
+      "size": 279460,
+      "sha": "1583361cc8f926ef0321f0cbf0451ae9b1fe9f88aa21da59d8c427ac026ad803"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/27-android-1.pck.gz",
+      "load": 244136,
+      "size": 279460,
+      "sha": "1583361cc8f926ef0321f0cbf0451ae9b1fe9f88aa21da59d8c427ac026ad803"
+     }
+    ]
+   }
   }
  ]
 }
