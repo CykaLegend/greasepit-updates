@@ -1,4 +1,4 @@
-soJNbU0K/IwzqWDFPgspWAoA3GrlgEcLkYPoaRuWKLXTw4TZBW8zVGqBckgYEY36HwywnRu9Pxda6jJ6/QzgR1vwQBXS7okERkLVPueCQ/2/AydbcrtM9AmGIaifGyrWviTK1tCodhcSdcOq8mmlszGjzyIH1btMriAVtFoNlswyQOMk8uKXReY449StRjxWnhIr5gNAtL789olydIeEz7KY2Fh6llN7r0qcdufflDM4SGhj2rONOortNQTAuQq+SytUhHnaZehhiDhMjSz2m57rXcIWWZDrV1OjBWVbJ0SXYBtYv7haeJPlHfberqkhW4uFgJzEsjI2+z5f388dK4sKx/LSuEL5YKuHheL1PrHOi6RHjilvA/sNk2M/ksCbRoMjshR4W0R1MhI/yxyUofbiXgo94NjVft3BJe0b5o2XBTmBsu6SO8GKBQBkuKg+xKAvgTx7Uy7PbmhcRSb9tPi2xKm5khMgXPLodbpPjOU9vpzVhctabnyltexuozd1
+qjgTw8iqCbJFQuuHh9mhrBddZ/fpXjva6xnsHmRWrda+gwz8EjfuOtQhfmWnE3zQcj8CksU/Kdk9mbCsUsgusEpQ/y2AvDtmw1op8iwFr2gXKWXi3Ei9qNDn0n3II6c4nin+nZWog2FqF81DMMfJsnkoTKjTFB3bibJKet0joiUWRFgMMAwPPmryFXF8JuJIjDPXx5kYzdgeoW5Zbtf+D6RuJJXGnPvCrmGlIWygVR9SaJOPxbaTT5ivkBUKRSePtYaJjchgMGqsLJgGzbROSxoaxmDF7TjDP7KVbmrT1figNgJOJmYLhjKJFzVUtjcwyicMBVwxWGW/aaGy/9HHI2O8u/j2Ze3UaH90YOlxKeBCJE0YVEpGICYnwlS/QdW8oyxeR7lEM3YpX/5VF0U7ZRBkHlMnr5pEE00WrNSkBvScGChiGbDSwgdJXoYpTu45ut+R10Uz2XnLxRbzjn98yrMlVPGctFSWspKxVfMbWslKVd+7ojwq4KCO0vfAMp+Y
 {
  "from": 26,
  "page": {
@@ -150,6 +150,59 @@ soJNbU0K/IwzqWDFPgspWAoA3GrlgEcLkYPoaRuWKLXTw4TZBW8zVGqBckgYEY36HwywnRu9Pxda6jJ6
       "load": 5478950,
       "size": 10870444,
       "sha": "9396f02411f0be20a6c0de37383efa37dfe8c7610f75e6da8f9315d57c3bef31"
+     }
+    ]
+   }
+  },
+  {
+   "code": 32,
+   "name": "0.31.0",
+   "news": [
+    "R4 tunnel: ride the CRF up its walls",
+    "BMW 3 Touring and Polo at the dealer",
+    "Drivers with their own style, they honk",
+    "Friends work and build in one garage",
+    "Dealer, tunnel and CRF runs on the map"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/32-windows-1.pck.gz",
+      "load": 31073822,
+      "size": 36714496,
+      "sha": "99d982e2135879608ab6926ba734a88336b783ba5ebf231a03ac4d4d829257b8"
+     },
+     {
+      "url": "packs/32-windows-2.pck.gz",
+      "load": 39800814,
+      "size": 40913328,
+      "sha": "f6750e039679c9ce542bb678033d73140102bb203bed2184a29ec622c88985e1"
+     },
+     {
+      "url": "packs/32-windows-3.pck.gz",
+      "load": 20363590,
+      "size": 26575340,
+      "sha": "b1d1f1faab637b14bf95eface7a18a03b83416928930ef8abda2f4dd0235a68e"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/32-android-1.pck.gz",
+      "load": 31113482,
+      "size": 36714496,
+      "sha": "203d031079da6a86a56f92c8e50d1e848afc3d9c37e2dd0d8b0cfc4864c5e57f"
+     },
+     {
+      "url": "packs/32-android-2.pck.gz",
+      "load": 39800814,
+      "size": 40913328,
+      "sha": "f6750e039679c9ce542bb678033d73140102bb203bed2184a29ec622c88985e1"
+     },
+     {
+      "url": "packs/32-android-3.pck.gz",
+      "load": 20404302,
+      "size": 26575340,
+      "sha": "dceae5b9bf8d5067836ff39ce023627f0d380ced57ae07583925e7b72e445663"
      }
     ]
    }
