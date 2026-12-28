@@ -1,4 +1,4 @@
-GThJytBBPlsIol0clf4eGX3q+lpwEVMtLtutQaY8QbRnbmfr7FKhmxfsEAfG+6kQC3SoUhfSrWWLgzgeQW3nbT6qHVqspB0MzQkGRQZhG2fqYZ3oyni1mR+CkTkPgqIxNjGNViRqoTHL6K/dLwn3HoPxQaQt4QnhlpvrF5+ARUoClTf5fcWOvIrFJAohwFz+fCmSizMKSYv9+ZG8NimY/oPanLCYnDCcDMsPCsY+7Se43TlNgjvL+GAw/uW7Tj8hGoIm7BSag9fBPFY9cAPS3rSPpI+H2d6ULsSDsiiDeAUPskHcfs6QuhvEPUABEhX07Kh/Kg1h6X6shCXeGelT9sTe5lm/YzNaaAfpT+fg43faeWBKSMnX1GnJBK7scsoX8cesM8AG0ohb8aorFUvIC4iTXKxvG8CexdVFq385QBn1f29cd1yx1E9ebLSujeqD7mbeJPUT2ubpTQAotY7fuKEd9yM+mPKXincK+qMKJbmNsKjJ/l4K08VTTXowPgYt
+l5uz+SWFHT1h69Vt2VRHGL4qNQKs1mzKu6y6lnHM2FYYYWCO98yecKSIAmzgBmmbEsR0amXKQ5bHMApKCp8GK+b6KUL68V1cF8nsYqN+M2tDfbRkazNHlzK/F42+3vxE+J5wxI3jjm7h46oVDNZLPZ4UzpJwOXlWEgQ1diEcj3/noTp6qq5rx3BHU+cburmLadYzbbCqrmjTmVYaFtrUzrF8ZCk7ffHqyVboqIGKdcHrNarCYoCceT87H/bReKijgR93n32BzZ+K3ZqxPYSck/N2gYJcVS7ELGxBSVZ7OkDo+MxMFdXWVQcO+uaK2DAW78Vi7ACNYjTyHm0XN4xe290Yd9LlFMDelliz37WvH8iuusOGVubpIxJV5rPbjxwqR6LqJ5G+XEj/40rwYBxHeX2Sr+klh+xHEVo0r2PzOzCpLdh5sbd59aTFsZffo9+x6Z2J33HypnzV4gL+7tAfzagqqdgdGYaGxqWTuuiL8nJICTr6WtZ+etOk4TN684tC
 {
  "from": 26,
  "page": {
@@ -423,6 +423,35 @@ GThJytBBPlsIol0clf4eGX3q+lpwEVMtLtutQaY8QbRnbmfr7FKhmxfsEAfG+6kQC3SoUhfSrWWLgzge
       "load": 32845312,
       "size": 100981928,
       "sha": "fc850a3162c2291764d4ef572763ec31c2e98d90e03eb9201dfe2419fd84a055"
+     }
+    ]
+   }
+  },
+  {
+   "code": 39,
+   "name": "0.38.0",
+   "news": [
+    "Second R4 tunnel, towards Brussels",
+    "Choose whose lawn you mow, or face Bomma",
+    "Street people react better, ambulance",
+    "Paving no longer runs over the road",
+    "Dev menu: engine swaps, C-Class body kit"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/39-windows-1.pck.gz",
+      "load": 37213292,
+      "size": 42557696,
+      "sha": "ae7b12f4b93d0787dc05472c91a8b3fa289acccefa1e79a3b7ca12203832d2de"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/39-android-1.pck.gz",
+      "load": 37209773,
+      "size": 42557696,
+      "sha": "5582afd71f08b77cf81155c7c0e328c8d46f1822b04fc082a5d7851c3332f688"
      }
     ]
    }
