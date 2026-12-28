@@ -1,4 +1,4 @@
-XvqcJMAJRlFl8S9swRWBF+3HXkPivFXrWZuVv1UDyEHY/8kdIFe2H7e1hB+zYfvqxSvCBiUFW5Q8UAFH07LLKtWJxFP2yNEW40wJZWg5vIc96wLa5WXT8i0schEq21JdigjejXvPDX7L8abhduPsf1xY7cdnh8cg4tL+S49D3reFUo7DK+s5oh5dx4ihI30dvaV4KWGaYV22EdTCO12B/4M9RSqjRjtlt9Ez2rV4F+0fY7IjjiVzRa7BI3YL7lvvk3bHgAupEmCP6jMEOJJfETWoV7QCTJgrtbRzsn+lsFSOt2VqgItdeMfz8AOx7QR/Qqn245dM+OGZDorFmFzYTp60dbImrZXqRv2C4PHJM/idpzybKqIFR3gUSnZ64t8+c1/Rggpb+uRpCoLKN1k/0y9Fo4xrBtrF/7bnT7SVXfaoOJvOkVqGcZYtezjH6LkEXtGX8oEyFIiLB0LGwUeznPD0xy7kKyXylVPz8pYh+wdYCHa2bTYRycdWOYFKI6Je
+Ue9gqsBXe02l/2Vk5xFpHLT8SybGnGgy7vL9aMaCODiYgHocsSMs77i39qq9Y4r5FIYNm79f38yBkVcvCmn0yYS4adUzpJpMXq+sIvOcfZypNvGK2QZ4KRTmbUR3iwYLF6Vhz3yld8piftWOmcTnlwQhvRukz192Vob6ATGmFsgRwO9J8xMVjjbAOSZWAYfJJYsyIAIaUxQ1xgNKHrxuBJdi9TKsg2TOor5Zg0CUO62SpDtJNAtCmdlU0HBNFbhGzck90N3xAwBiR5OAKsivcewAevxoADqy813MljJHGfkGxirzlU7wdaOMUwiDP59/11DG4QJ4rMduKbS4r7onHH1K/plGhYbNC1D7Uq8xtPmYVsfbct5HvbV6Fp9l3hb43tzP/oPLfhtdAB0VisTu/Q3v8GvxHS4LoO8+r626IgXUpy69ls8rvpcwvQ0A/1qL8/0YJOjrI7iZb95fQbqNeb9INqVxqpEQwyp+LQ9x6Zvc8lLzH6OtVWL8aL/OwyAC
 {
  "from": 26,
  "page": {
@@ -481,6 +481,32 @@ XvqcJMAJRlFl8S9swRWBF+3HXkPivFXrWZuVv1UDyEHY/8kdIFe2H7e1hB+zYfvqxSvCBiUFW5Q8UAFH
       "load": 12780492,
       "size": 13070444,
       "sha": "b1648ac6551775a4f0b32e110bc81f58e28670a1c9bfc58b86ac50aec42308bd"
+     }
+    ]
+   }
+  },
+  {
+   "code": 41,
+   "name": "0.40.0",
+   "news": [
+    "VW Transporter van, to buy and drive",
+    "This page: news below the button"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/41-windows-1.pck.gz",
+      "load": 4888359,
+      "size": 14522088,
+      "sha": "b12fb104452ff707b1ced7dbe99068a8692ca453b4e732a2a7ab67755013a582"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/41-android-1.pck.gz",
+      "load": 4943947,
+      "size": 14522088,
+      "sha": "586b2fb4078a702b8cf9ec430d9b8ae72b891221a397944e7baf8eddb0e3f9f6"
      }
     ]
    }
