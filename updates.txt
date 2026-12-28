@@ -1,4 +1,4 @@
-shYK1U2i1E2HvFMwf6cSw4FSREFgFJSrdrv19om3WuI8oITfZ0Mt9c8r0eDDEppBMlWTNGQKiiR91fqvKYzMLgZBHM6bEuiQcSDQO3e6OHL7VpIFlFKPLBlVIgi9LZhnIr38HvrWJtBYPltv+vj3fwM6NtqfkEISWsQSn3ZWyrVX+MD98nUk3W8BIsOyJdTL/u81flOTYXGrCd2swTl3Si9ji0cJNPiXus5yiB7aIKNGiUou4Mb6o9IBh8oMxeArz8dnwVlCmZGO+pHbjiBhC2UpvmT2t3NIcpdjJgYMapjaJOHuGIDSsUGnQQwWeEGcfzAYAccGIc92gZBNqbWLQLTyCqRpavbsGCC/Y+/Ym2WxinQQmm7bnbcbTEPSapw5KDc0LMLAnxPigYfRVwVSpaeKJtBGhECL+9Z/3lhGAEtJXpZiZfj3j2MC0EYxJFwIzSEx//mujFjYrwMXhxPzSQW3P7TLUXJMQJyuaLogROlSTWrPfZrC9M0vgK/kCMfM
+nmqbbynsqmFQtala57awAp+bw7o0SXLtwiWf58/U0bvwUS/H/j5Qz6Ff0O2aR1POLASH8tWAgGIEfhSRw58FwRoHegQ6g4/nVYb/Etcg+q5756tFBq33/kI/18hWT6M3ZsczeJIOveHd8Jj6/xlet3J2yCGWT94ZO6O5Jrc75R0F4tyspAFoCe/G9PK43nQGNzvVJbWh7uIaDefDHH6pQutnKAeuL5NN6owuaO9FMBHkQIHTDo4+Bwz6hvx9MU7RWinQ6TsclkYXbGS5Pon9Kjq9Oz8swG+OcvsWglJwsMNjBnWLLxvLhIVp7TuDwfOCNAGGntFCr+mc7RgkTcMRHhxShLwyL/zSq99Zrezt5uZW8Cj4V+yWmgvkW4piAg2BQY4VUAI5MYRHz6UEiig+jZX+HxznJb8lkqA275Tf8kBF1f0Ydpgqa1mJTBrClhzNCY7oFMOAGigVnd8UlS7ijT7kJpEg2LPBdL1/5FzoyN6GvDBnCu3nbrs6GSXy3hFo
 {
  "from": 26,
  "page": {
@@ -37,6 +37,35 @@ shYK1U2i1E2HvFMwf6cSw4FSREFgFJSrdrv19om3WuI8oITfZ0Mt9c8r0eDDEppBMlWTNGQKiiR91fqv
       "load": 244136,
       "size": 279460,
       "sha": "1583361cc8f926ef0321f0cbf0451ae9b1fe9f88aa21da59d8c427ac026ad803"
+     }
+    ]
+   }
+  },
+  {
+   "code": 28,
+   "name": "0.28.0",
+   "news": [
+    "Tidy menus, far fewer buttons on the screen",
+    "71 car faults, 2 new mini games, a car book",
+    "Rent, buy or finance 8 garages",
+    "Crash in town? Be first and tow the wreck",
+    "CRF growl, dry roads, real police and buses"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/28-windows-1.pck.gz",
+      "load": 23656661,
+      "size": 48104656,
+      "sha": "957c69d1946f9722e14b82338f4d39d785871c5633a00a83f5597341692c6215"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/28-android-1.pck.gz",
+      "load": 23645838,
+      "size": 48104656,
+      "sha": "d75bf2edd01d704f34f70b182d87e0701b82e3d6cf10a8c47ef0465f5bdd9008"
      }
     ]
    }
