@@ -1,4 +1,4 @@
-dG4opyHfBnrLQ4Mot4tdpRJsUNSybzJgxneRF7bfnW9WfEK5Vi7Z0H65uJiBWp1SA6MC7lUolaTT/4r1vmsX/MSB0W31KAvwbOqGftXe9FmA/9tj813iR+zWYcNK2mndU3Z/pMu1+UtOuDTJK8QVmWqdqZi1kgrY2PHHx+0V8YN/+BePM+xUaEiY8aJwwqJT8PPn6fYF1e078nt2pdNA8BZulsFqamyuVargOZW8+SxjRgYLyfDRravJlp54wQhv754g5xvAGXYww4QPeGqhsGPi51APl2EBmTq+PD7Lxtfqhsc1bw7lzx28zXKUlrdITdqez/zIzgPz5zdFdmpgs5ZQy2B3dwh7FFmMTvNf+yQs4Gilb+3ts+/QTOf8Ee6eUq2dF9qekrmfkart2GYteRIIxwzlbKKGGqIW08kunMM0964gCofNlmEx6w4/1JMz2i2kYoafprZB9p7nUqyUA4XZsTjBjgE4Pi0G2uXEKyd6aUgujmBJaG1KY4aTSueO
+QBHb2Kn5bAEieHMXQi9w4sC1swXR4ddVRi33JajXPYS5ExkwBrpn14wXtTjabcxftZ5VvmqL8+ayAlLBAXAaMh2oeH4UKIsF7Ou/9Er2RAqgJUWe6Lv1EkeJ74SYA3KCjNgw1/ADLyPm1m9EZPIYE7UJjHGrGsE2PSAz1qrnWVQn19K3EjoEhrRGIqXNAg51NuORLiCWoOFoDhhlvT49c6LzDi59IiU7JZRpo3AxX0pOLQ2LwxYqW03+IwaUoGpLBwGR3n8oK++hSawMfLzqfFccCqkn18foI7dkRcf2/v23152dpvvrKt5niDT5Lq1g86nOgGvo8E9R4HpypZZwzXMP8j+QGbTJjLe/1wbPN3RXPDWmUwFPy1s/0UrKQthoaEDR+Y3k6FgfD1qs1rE4WDCttuLW7aQQ2iDUAVEusd9qLh1+kCHeCak4nCG12/tJwZ4G8W85QBDbx+LC9m3/YijVGqF+IsegU2gjyRnlmU/gQI9mJC0DcdGTC9CX1rLG
 {
  "from": 26,
  "page": {
@@ -95,6 +95,32 @@ dG4opyHfBnrLQ4Mot4tdpRJsUNSybzJgxneRF7bfnW9WfEK5Vi7Z0H65uJiBWp1SA6MC7lUolaTT/4r1
       "load": 20694670,
       "size": 30918240,
       "sha": "061834037ba4275765e3a4b4279210ad41fcceec8fd428e89eee0d3c5b259434"
+     }
+    ]
+   }
+  },
+  {
+   "code": 30,
+   "name": "0.29.1",
+   "news": [
+    "Garage list no longer locks up on the CRF",
+    "Bump under the blue bridge is gone"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/30-windows-1.pck.gz",
+      "load": 17082405,
+      "size": 17549216,
+      "sha": "d628aa0650059b1458deca099fb2a39cfe7cbf9720473eb2c13ef5ec469c0d97"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/30-android-1.pck.gz",
+      "load": 17082405,
+      "size": 17549216,
+      "sha": "d628aa0650059b1458deca099fb2a39cfe7cbf9720473eb2c13ef5ec469c0d97"
      }
     ]
    }
