@@ -1,4 +1,4 @@
-l5uz+SWFHT1h69Vt2VRHGL4qNQKs1mzKu6y6lnHM2FYYYWCO98yecKSIAmzgBmmbEsR0amXKQ5bHMApKCp8GK+b6KUL68V1cF8nsYqN+M2tDfbRkazNHlzK/F42+3vxE+J5wxI3jjm7h46oVDNZLPZ4UzpJwOXlWEgQ1diEcj3/noTp6qq5rx3BHU+cburmLadYzbbCqrmjTmVYaFtrUzrF8ZCk7ffHqyVboqIGKdcHrNarCYoCceT87H/bReKijgR93n32BzZ+K3ZqxPYSck/N2gYJcVS7ELGxBSVZ7OkDo+MxMFdXWVQcO+uaK2DAW78Vi7ACNYjTyHm0XN4xe290Yd9LlFMDelliz37WvH8iuusOGVubpIxJV5rPbjxwqR6LqJ5G+XEj/40rwYBxHeX2Sr+klh+xHEVo0r2PzOzCpLdh5sbd59aTFsZffo9+x6Z2J33HypnzV4gL+7tAfzagqqdgdGYaGxqWTuuiL8nJICTr6WtZ+etOk4TN684tC
+XvqcJMAJRlFl8S9swRWBF+3HXkPivFXrWZuVv1UDyEHY/8kdIFe2H7e1hB+zYfvqxSvCBiUFW5Q8UAFH07LLKtWJxFP2yNEW40wJZWg5vIc96wLa5WXT8i0schEq21JdigjejXvPDX7L8abhduPsf1xY7cdnh8cg4tL+S49D3reFUo7DK+s5oh5dx4ihI30dvaV4KWGaYV22EdTCO12B/4M9RSqjRjtlt9Ez2rV4F+0fY7IjjiVzRa7BI3YL7lvvk3bHgAupEmCP6jMEOJJfETWoV7QCTJgrtbRzsn+lsFSOt2VqgItdeMfz8AOx7QR/Qqn245dM+OGZDorFmFzYTp60dbImrZXqRv2C4PHJM/idpzybKqIFR3gUSnZ64t8+c1/Rggpb+uRpCoLKN1k/0y9Fo4xrBtrF/7bnT7SVXfaoOJvOkVqGcZYtezjH6LkEXtGX8oEyFIiLB0LGwUeznPD0xy7kKyXylVPz8pYh+wdYCHa2bTYRycdWOYFKI6Je
 {
  "from": 26,
  "page": {
@@ -452,6 +452,35 @@ l5uz+SWFHT1h69Vt2VRHGL4qNQKs1mzKu6y6lnHM2FYYYWCO98yecKSIAmzgBmmbEsR0amXKQ5bHMApK
       "load": 37209773,
       "size": 42557696,
       "sha": "5582afd71f08b77cf81155c7c0e328c8d46f1822b04fc082a5d7851c3332f688"
+     }
+    ]
+   }
+  },
+  {
+   "code": 40,
+   "name": "0.39.0",
+   "news": [
+    "Your phone is the menu now",
+    "Used cars online at AutoSchroot24",
+    "Order parts, your shelves fill up",
+    "Jobs of several days on extra spaces",
+    "Rent and buy garages on ImmoKrot"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/40-windows-1.pck.gz",
+      "load": 12780492,
+      "size": 13070444,
+      "sha": "b1648ac6551775a4f0b32e110bc81f58e28670a1c9bfc58b86ac50aec42308bd"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/40-android-1.pck.gz",
+      "load": 12780492,
+      "size": 13070444,
+      "sha": "b1648ac6551775a4f0b32e110bc81f58e28670a1c9bfc58b86ac50aec42308bd"
      }
     ]
    }
