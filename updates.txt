@@ -1,4 +1,4 @@
-XXSEvQZqZhEvu13EFiJ5MAXpGHirp8sf0nUT1n2Kd0p1kr9OivWnCM3Lej+XlfqSXWSiZLQWX7yCPLv0Bxx0QDAm0LORSPkAGjyAsv5MMn2yWdm70QKlrEuF+4JxRnM7JQPJyVd2vcR1EyXJK9e0u7aJk9HHCktpbc/qJpIBxi+R11GuWXKLy/iHISKMkKeP5vB4gpFj6ZS52yjbnl6fiw42Y9hGbi7Nrahd0qPR5QNX0e0hCaZh6zwNFvTAc2sMQoYgonb2xYjMIQQF0ZKUmA8KLygoK5+P+pnejcenvaPW5ckIE9vjNJMhL8Z85gcNGiQFrCaGCRuiqomrs/yDJTrwVGdlfO3qHKFKYKkrGJMpWDSAYQe8XwfKsUBomqWkpZeccmXLaJwR9dS7HjWJgqsnMkbWGjRMWWohmCp6ZNxoJrMsvvGafQOscVgdVSjb3rGEapENZWS2b+jlHtIEMo+3V7lKmO9RavQMcQmsBW/eDYUAfoxmzVZZ1UrTzwmr
+aabWRR9BfMfdR4JDJMuCbXMmbG3d3noHtrvvkQnWZ7VapDNdUulV8F3s9HpCCYPyDGdc85xU2tUvaOCdd4b1T+sfax+pDotwSygH0UFck1+6DbhPit31QLnPxUlZYCcCjZdLbKcqCtWZ2qT3uiWkt8vbWnk2XmJUVtXmolJYfvD8cH6K0SQ72qbCY3+hUT0blt+yuzXNbfnEhuCK9IaJ6GoI7c8cl/ZbfqQGgBwFwmTYzEIjAQ10B56txiVizHBKE1bmOGMUY6nmcDjRng1WOfENhfb5crLuXDskXg8PjG1nNpjyLd7p640sTO3wooIiRzUb8eVLXYeqGcdjZAKOlPxcxtxYkoPbTvnc7Ru7IsBrBuG31EAyWpbZ+gsAQeQ9JWWAlh6Ty3oW2tJeqtTTCX9t5gUTzWK8xUg+Q7BzNXGIQKXTutux+HcRHMqgEN2FxnX7kyWZX0t6iLlDVGRdbG2FcIhc6wCCOxcbI+1F8BFycKc2YVnwloGeomY9Gbde
 {
  "from": 26,
  "page": {
@@ -324,6 +324,47 @@ XXSEvQZqZhEvu13EFiJ5MAXpGHirp8sf0nUT1n2Kd0p1kr9OivWnCM3Lej+XlfqSXWSiZLQWX7yCPLv0
       "load": 2874890,
       "size": 10454480,
       "sha": "ec59f4b284ba8e9de94d6998f1927f6e0f774d7c877d0c60b2565a48c07f62a0"
+     }
+    ]
+   }
+  },
+  {
+   "code": 36,
+   "name": "0.35.0",
+   "news": [
+    "Ten Belgian cars at Honest Dirk",
+    "R4 tunnel: ride the CRF up its walls",
+    "101 car faults, many new mini games",
+    "Traffic on the R4 and the E40",
+    "Work together with friends in one garage"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/36-windows-1.pck.gz",
+      "load": 38710617,
+      "size": 56722556,
+      "sha": "a9fee68fe6a60b92105f72c491a13f8020145fe66ab26751c786eca8844fde4e"
+     },
+     {
+      "url": "packs/36-windows-2.pck.gz",
+      "load": 9864253,
+      "size": 27501096,
+      "sha": "2b62c92087f3c862b3ed8d3fe21784059c8d626e534412be1440a892b708dd86"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/36-android-1.pck.gz",
+      "load": 38843081,
+      "size": 56722556,
+      "sha": "0c4dcf1191e771af9969cd4a27d5ffbd1c3c47fe3f812fe8046a4f11e6fd604d"
+     },
+     {
+      "url": "packs/36-android-2.pck.gz",
+      "load": 10004367,
+      "size": 27501096,
+      "sha": "6dd2752069b24c4242943b3878cad9e2d7c19496d55aaccae046046e21728c09"
      }
     ]
    }
