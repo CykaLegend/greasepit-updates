@@ -1,4 +1,4 @@
-aabWRR9BfMfdR4JDJMuCbXMmbG3d3noHtrvvkQnWZ7VapDNdUulV8F3s9HpCCYPyDGdc85xU2tUvaOCdd4b1T+sfax+pDotwSygH0UFck1+6DbhPit31QLnPxUlZYCcCjZdLbKcqCtWZ2qT3uiWkt8vbWnk2XmJUVtXmolJYfvD8cH6K0SQ72qbCY3+hUT0blt+yuzXNbfnEhuCK9IaJ6GoI7c8cl/ZbfqQGgBwFwmTYzEIjAQ10B56txiVizHBKE1bmOGMUY6nmcDjRng1WOfENhfb5crLuXDskXg8PjG1nNpjyLd7p640sTO3wooIiRzUb8eVLXYeqGcdjZAKOlPxcxtxYkoPbTvnc7Ru7IsBrBuG31EAyWpbZ+gsAQeQ9JWWAlh6Ty3oW2tJeqtTTCX9t5gUTzWK8xUg+Q7BzNXGIQKXTutux+HcRHMqgEN2FxnX7kyWZX0t6iLlDVGRdbG2FcIhc6wCCOxcbI+1F8BFycKc2YVnwloGeomY9Gbde
+MRjxv54lMywu++wH8B1P6oJw3P6apDbMii6VKRKessZUhJyn7es1RpgI2V6qstEEB9zHaDcDOmFXEDQeRHR40wYkhMD09rjM5Ssd1G3bX/CLNEsxNqTloX9ktJobQyl6W+6zNYxGB4Xb/3QB3bkpAoXjF5RQsmWjrzMh8GMmlxdpeBS7+YowtBhjXS80F6K0NtutoYmKk9Ra7kmdtS8JnYF/9QMGqDDw0GlXRs8Zgq5eYw1bBbkyHGcDqofs5O+EiNj5+bHdALKCaZGOgiwK9Edf9UwsM6Kn9ByReEXXA9vUBPARWpgTvtSDw23Lzy8cWLraqU/ajTPo7cFA0adYRh8R1vnGGr7sttupEu9XJOB0lzrn14lVexEzQcb22FYnzRKvTkCGyuks6WQ8RXFvHe6iLtbs8+Qj79CLBt2pF4Uvw9wMYmsSh4tjbYZ3SUpGN8Z5XVvSxoamh6UysaXmwn3R9cGqDyAidtvvXgQSO7grK8sp8DmlN54UcZRNiPqM
 {
  "from": 26,
  "page": {
@@ -365,6 +365,35 @@ aabWRR9BfMfdR4JDJMuCbXMmbG3d3noHtrvvkQnWZ7VapDNdUulV8F3s9HpCCYPyDGdc85xU2tUvaOCd
       "load": 10004367,
       "size": 27501096,
       "sha": "6dd2752069b24c4242943b3878cad9e2d7c19496d55aaccae046046e21728c09"
+     }
+    ]
+   }
+  },
+  {
+   "code": 37,
+   "name": "0.36.0",
+   "news": [
+    "Lighter cars, for a better frame rate",
+    "Ten Belgian cars at Honest Dirk",
+    "R4 tunnel: ride the CRF up its walls",
+    "101 car faults, many new mini games",
+    "Work together with friends in one garage"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/37-windows-1.pck.gz",
+      "load": 9160653,
+      "size": 35719884,
+      "sha": "0d0b7d800bd1dd96c968ca34182eabb98fa1a306dc338b0db9fb2fe1b724df8e"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/37-android-1.pck.gz",
+      "load": 7971382,
+      "size": 20542904,
+      "sha": "3e078a1a444c55b1c4d2e82cfbe9bb2c00fed7a5df415e53228f979737b84d53"
      }
     ]
    }
