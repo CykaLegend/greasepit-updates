@@ -1,4 +1,4 @@
-nmqbbynsqmFQtala57awAp+bw7o0SXLtwiWf58/U0bvwUS/H/j5Qz6Ff0O2aR1POLASH8tWAgGIEfhSRw58FwRoHegQ6g4/nVYb/Etcg+q5756tFBq33/kI/18hWT6M3ZsczeJIOveHd8Jj6/xlet3J2yCGWT94ZO6O5Jrc75R0F4tyspAFoCe/G9PK43nQGNzvVJbWh7uIaDefDHH6pQutnKAeuL5NN6owuaO9FMBHkQIHTDo4+Bwz6hvx9MU7RWinQ6TsclkYXbGS5Pon9Kjq9Oz8swG+OcvsWglJwsMNjBnWLLxvLhIVp7TuDwfOCNAGGntFCr+mc7RgkTcMRHhxShLwyL/zSq99Zrezt5uZW8Cj4V+yWmgvkW4piAg2BQY4VUAI5MYRHz6UEiig+jZX+HxznJb8lkqA275Tf8kBF1f0Ydpgqa1mJTBrClhzNCY7oFMOAGigVnd8UlS7ijT7kJpEg2LPBdL1/5FzoyN6GvDBnCu3nbrs6GSXy3hFo
+dG4opyHfBnrLQ4Mot4tdpRJsUNSybzJgxneRF7bfnW9WfEK5Vi7Z0H65uJiBWp1SA6MC7lUolaTT/4r1vmsX/MSB0W31KAvwbOqGftXe9FmA/9tj813iR+zWYcNK2mndU3Z/pMu1+UtOuDTJK8QVmWqdqZi1kgrY2PHHx+0V8YN/+BePM+xUaEiY8aJwwqJT8PPn6fYF1e078nt2pdNA8BZulsFqamyuVargOZW8+SxjRgYLyfDRravJlp54wQhv754g5xvAGXYww4QPeGqhsGPi51APl2EBmTq+PD7Lxtfqhsc1bw7lzx28zXKUlrdITdqez/zIzgPz5zdFdmpgs5ZQy2B3dwh7FFmMTvNf+yQs4Gilb+3ts+/QTOf8Ee6eUq2dF9qekrmfkart2GYteRIIxwzlbKKGGqIW08kunMM0964gCofNlmEx6w4/1JMz2i2kYoafprZB9p7nUqyUA4XZsTjBjgE4Pi0G2uXEKyd6aUgujmBJaG1KY4aTSueO
 {
  "from": 26,
  "page": {
@@ -66,6 +66,35 @@ nmqbbynsqmFQtala57awAp+bw7o0SXLtwiWf58/U0bvwUS/H/j5Qz6Ff0O2aR1POLASH8tWAgGIEfhSR
       "load": 23645838,
       "size": 48104656,
       "sha": "d75bf2edd01d704f34f70b182d87e0701b82e3d6cf10a8c47ef0465f5bdd9008"
+     }
+    ]
+   }
+  },
+  {
+   "code": 29,
+   "name": "0.29.0",
+   "news": [
+    "13 more mini games, from brakes to welding",
+    "Real people. They run, hit back, call police",
+    "2,800 front gardens, hedges, green fences",
+    "Shops on the map, tap one to go there",
+    "A true car fact while the game loads"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/29-windows-1.pck.gz",
+      "load": 20857732,
+      "size": 30918240,
+      "sha": "70aec71aa728af4951ca8bb39a43a9da450d920ea188221ee2b6e6d5ca269370"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/29-android-1.pck.gz",
+      "load": 20694670,
+      "size": 30918240,
+      "sha": "061834037ba4275765e3a4b4279210ad41fcceec8fd428e89eee0d3c5b259434"
      }
     ]
    }
