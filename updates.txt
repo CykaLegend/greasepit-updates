@@ -1,4 +1,4 @@
-K9FR8fcLbAXv0I0cvokH220vcm+tlYZhZK/sxJHfuXw/K1SoGDEClO+YyHhVYmQCuyZ+PbKPGRhJkixkcDfTohcQQD6R+K04at8ue713rpz0LPxBRNtEFYQqO7Xu1ZqyMt22vrMaBzBo7tM/5Eywupy5CRrOjEiCLMMhXLWw608KTR90gvyLX6DCNM+YaN3k6IA+UeQY6Wso6r0D6HA2jOWRWDNHfkO0SlnZ5suf/VX9rZ9YmOPS2p6l62wHS92cnvqh7Rd/V7gRKQQXZHtUpVfOfaKmzNVJD7+PP1Q6agGJ/rqImqK3rdJ/NFg6dMxG8o2aHxkt18YeQGa3fssFgyZuHG7Sk7ms8+khQ63p1xtK/EUHuIZFHZB5wNK2N0fqQgALicUlbHMIhFahOdVLtfH8mQd7mHPNUPPS402H/VjSuQprY3jSFhizRhNqkuBjxtTsfnd8VrYpp3ZkJgeMn4u0cPWVSUi76ByuMtTex8TQFvYuh0RoyMYuZEHCxFqM
+jXJ3a6qPxxaJRhtG31fEOwVRugG/GdGgdI5q7N/JPuEZk08MaXZOXsOd09pIVletkqKL4iysSrU0zcO07aRPMxb947y0Wk7laUKbxn2Qmxyyl47KWezdRsM8NZCHp0SxgWy1WyJeKDEl2AxcHUYgkqV/qKRlF2FtyuuZLc0DCYKgA/an9WQ0qXbrcBDSpcIo0/IQZFdatOqSAjv2EEpXzTdhIr4oAQK5qyRbtdt16aResrwzocQJ58WfOAz9bRW2PRUuj37ZMAvf7QvEeTLRoc/QN7oMNsSnpFg0oxhKlhZICu4ENMDckcD8k/HYG3dxKEh7CkGGuEEBVls8+u5iSTXSj0/DLKW+K1pViTDkiJUnyvUx5yaFkP1C6DJD8iKm9ra0+Nr5WtZq10wGeBfSYG5mghu2Oc602PWjIGNg0D+58kfIJNX/qu5rXxwAvGhH4D6SumCAwvAQae/mBGpBeFUQQBm/yxZfrrOaupjcLECTfmqV3WyCQeyoBfoz7pVJ
 {
  "from": 26,
  "page": {
@@ -741,6 +741,57 @@ K9FR8fcLbAXv0I0cvokH220vcm+tlYZhZK/sxJHfuXw/K1SoGDEClO+YyHhVYmQCuyZ+PbKPGRhJkixk
       "load": 4924237,
       "size": 5056192,
       "sha": "a21fedcde27a0a9bf0fcfbff586cfbc896407d88d2abc0a5efeac199a088a3df"
+     }
+    ]
+   }
+  },
+  {
+   "code": 49,
+   "name": "0.48.0",
+   "news": [
+    "Real winter trees and winter grass",
+    "Cycle paths cleared, E40 and R4 repaired",
+    "Better back on the C 63 and 507"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/49-windows-1.pck.gz",
+      "load": 3321403,
+      "size": 3354336,
+      "sha": "07f3a121fc66d2e889604b1fe2792b5f8e19b620bc25dae55b387e6ef61c6368"
+     },
+     {
+      "url": "packs/49-windows-2.pck.gz",
+      "load": 45126452,
+      "size": 45715916,
+      "sha": "599eea33217423c0af3b91f3798fd23b8e2eae68784dc01972503601201c0f35"
+     },
+     {
+      "url": "packs/49-windows-3.pck.gz",
+      "load": 21304861,
+      "size": 22978184,
+      "sha": "ac8043fdaca87a498463365e7c2c6726477536f09cb0d30620fbe91827306144"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/49-android-1.pck.gz",
+      "load": 3321403,
+      "size": 3354336,
+      "sha": "07f3a121fc66d2e889604b1fe2792b5f8e19b620bc25dae55b387e6ef61c6368"
+     },
+     {
+      "url": "packs/49-android-2.pck.gz",
+      "load": 45126452,
+      "size": 45715916,
+      "sha": "599eea33217423c0af3b91f3798fd23b8e2eae68784dc01972503601201c0f35"
+     },
+     {
+      "url": "packs/49-android-3.pck.gz",
+      "load": 21304861,
+      "size": 22978184,
+      "sha": "ac8043fdaca87a498463365e7c2c6726477536f09cb0d30620fbe91827306144"
      }
     ]
    }
