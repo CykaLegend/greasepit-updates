@@ -1,4 +1,4 @@
-OlCLtWSUNOJC4Prth3/UUuK3DeEYMnjEKYtsmEorFAc0PomuhlHrmPEo0+FUlvw2EBhvM86JQLd1MP9N/59OyzkMYs+7RdloAcFHIaVOhdvSHkmY1Jaq0JEKnQZtgdUgMngqSEh8wwP+EiOKfF/5W/mtzqJEoGbje4LMWuEIPqzk85QaOpBFY6HpOba+BTcgkc1WXy01h/GUNIS6gSgwaIQPJ8ykQV2zvWkdSJgXafsbfOb2z9bzm6ozkuYuE7mRYDLBQealicY1MMXgh/HLUPlVp8wE+h47WY6F6pkdXJGl2T1rmAkRcF80tDG9tdVnJj/G7aV5ISgDNqOPp1DAa7GWJzmqaG1+cSBwG7NMRGIjI5DTlf4uW86WzWmjxJmt+VzCE/ikafChHR1uPGf/HZDVhGDIVY4HO2uItNX5AJ2RzQ62SlhIqDaa4AmUhEbn6Z+OVY3ASmmw7pi6bsLLYCYKjhCeWyI5NGZifNCXqOXrgQsyLD1uRqVhmk02ceAj
+cE68EpHlWYGhfBbPsrOa90ACjrHShi5hu+Ij875GIP8pKM020uLNNAMgvvXhqEwuSkkCrBZovBhXMXyJqb4KqFw8kFzUx2Cs1yY++VFm7y6DEt9zWX+YcZJeOqJjkuhCI7hqjxyn2JO5MR8xPHsWA9UhzzTv6FQWjaUwW85uR6TfbOP3Tf1JdXJITYtqO6JzgOt3Xr4+Dz8YkO8fmFuESeDD4ERI22Tu8eXaJCaCOyTcjPFKbYMLNgZpEmpirfmdJYpRgjKAGlTh141AyTdR3XqbZHZAY/Q2RUFqIaMvpmAQ2R0WTwBHx7A55qWKnuMTxFjpRQkMAu0JLejrracejFr+mP/Nhj2Q8Dz1FA7ldFZAAXzYCvVe6lPhOpcAM04GqyWsBGbYT0TSbFtFrkOZBz3MsA34powE+0mxnF+/qd2U/hxHidLNEBheEX2yEK3jzSWX2jj1zJUZkp5xhbKHfCbyLkjQabIv8D63cA6KevOX8TISCi5wjGg72VSF7iAl
 {
  "from": 26,
  "page": {
@@ -689,6 +689,32 @@ OlCLtWSUNOJC4Prth3/UUuK3DeEYMnjEKYtsmEorFAc0PomuhlHrmPEo0+FUlvw2EBhvM86JQLd1MP9N
       "load": 254698,
       "size": 327440,
       "sha": "ecbe749af6f33d22d8e15aa65c37cb43ddaaeb417479d1a810937c337ee441ab"
+     }
+    ]
+   }
+  },
+  {
+   "code": 47,
+   "name": "0.46.0",
+   "news": [
+    "Cars stay detailed from further away",
+    "Set how far: Settings, Graphics"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/47-windows-1.pck.gz",
+      "load": 4842475,
+      "size": 5033032,
+      "sha": "f6e831a7f3760cd7b29640d4b6b6d600d0148a68f013383a0e6b53b3104ea13b"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/47-android-1.pck.gz",
+      "load": 4842475,
+      "size": 5033032,
+      "sha": "f6e831a7f3760cd7b29640d4b6b6d600d0148a68f013383a0e6b53b3104ea13b"
      }
     ]
    }
