@@ -1,4 +1,4 @@
-s3lW3U7cI9gCs/pX+xNwh88J+YXSBD35xoZvn7zPfInqFy6TyjlgqdC3R2OvqQ1CSMyQJf//HiAshFdX/W0+xvY4pFlngoGxY7hLrS7XtO2EimZHJ9pne4hSkmMJk4WDTpkGlc0KQ8LBtrGGn+gUbyRhz6/XmSkl65cEAmvdU2V1luPKbf+Rzytgk8im2uA7YsUnPp7LNOloiMeOzKBuDKihxZqlFcNnaMIhzCubIgAiCumAzQf8zzmN8wOqcvbQalhH05kBRfKJChwUC+ppVBq8fQMJIwK7qOtjIUxo8JxpJ/ochec30Y+Itouyj1/yh/h4nDw7HhDEVqqVTZLUrJFmWQkX8VnhnkKpuUS7LC75JDTsySyXcz9OdEsSoJNn+6mDDeHTwn1bec1FUnu6dZE3tjHeBrE8zZMFqOp1hN/IUxNbAiKKnJlW943BFJ9pNJ+HO/pTUqGXthsoQqCDvCIqkWenHHPLh16yZRvsxH+ySst8KFx3RFWUiPnSYBJg
+jMrjH3yktDCx9PwP0CwLU+N+7EDKuN275Z6mx1P5n92+09gaw1ufXnaSus1DWJif8dXhdMdO/MjULQnXnx6eGUHBc2N57DFFN1mTN6OXisDnJqVcdQEP5l1DZ1rm/gIJ2XkeCAHwai7hg2rIx7KoowTkCs6/vSDW/qzrDtFhVWxYgXnABPuSScHGXijQ4tMbd5rHyZ/BVC8LoE8b3ZwhSPUDIXUCvAU0q1nYA5auSEo/iIh3IhZLhexHTQl7GriAN73VTejt8K3uhYQdepqPxSs9GGzX8gmNA/1kF47rpRS188nEwCeYx91feQmiIzdbolwuZjS1Gz4cU72SUIws70VelSkqc4UICbgV1nuF7Nhy5fbnGrx34157kU4HOKOPY6/AT2TILPKrxI4LOPQsODoFWJSrKKsb2+hi0z2IZWKmQgGMDoIrXdIxxaENczpwj4V4OTXqP1Q0GvYTeHaoLdLkban0ple6Y0OKjnM0x6A4j9FyDrBwsbIXjzdh7u1E
 {
  "from": 26,
  "page": {
@@ -818,6 +818,57 @@ s3lW3U7cI9gCs/pX+xNwh88J+YXSBD35xoZvn7zPfInqFy6TyjlgqdC3R2OvqQ1CSMyQJf//HiAshFdX
       "load": 16424954,
       "size": 18007652,
       "sha": "9a61045bef444fe680cb76acfdd1fc5c504ee16efb6b1039c48c939aa4cd6ecb"
+     }
+    ]
+   }
+  },
+  {
+   "code": 51,
+   "name": "0.50.0",
+   "news": [
+    "The car you go and look at is visible again",
+    "Pillar and wall gone at Foody's entrance",
+    "E40: last seam repaired"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/51-windows-1.pck.gz",
+      "load": 1315,
+      "size": 1420,
+      "sha": "debcca71d6c7c294a70faa41e919159f8cb6cddb53949bd4ed71e1d37fd02de0"
+     },
+     {
+      "url": "packs/51-windows-2.pck.gz",
+      "load": 45532233,
+      "size": 46124364,
+      "sha": "fdf96c1acaa448382d8cc719845fb475fc9c9aa4e9d2d02168a4d01ce4a50d54"
+     },
+     {
+      "url": "packs/51-windows-3.pck.gz",
+      "load": 16416843,
+      "size": 17929460,
+      "sha": "75cbd3d8cb18b70f9cce509c0d8e3953b7a501debc5851b82e013fb0a54fc1ff"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/51-android-1.pck.gz",
+      "load": 1315,
+      "size": 1420,
+      "sha": "debcca71d6c7c294a70faa41e919159f8cb6cddb53949bd4ed71e1d37fd02de0"
+     },
+     {
+      "url": "packs/51-android-2.pck.gz",
+      "load": 45532233,
+      "size": 46124364,
+      "sha": "fdf96c1acaa448382d8cc719845fb475fc9c9aa4e9d2d02168a4d01ce4a50d54"
+     },
+     {
+      "url": "packs/51-android-3.pck.gz",
+      "load": 16416843,
+      "size": 17929460,
+      "sha": "75cbd3d8cb18b70f9cce509c0d8e3953b7a501debc5851b82e013fb0a54fc1ff"
      }
     ]
    }
