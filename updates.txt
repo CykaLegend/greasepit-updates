@@ -1,4 +1,4 @@
-NQB5AFNYfeg7ZNCM++od9e5USo55Vo+UEKs6+ZV6yDP/QogUH7zyMuRIhfwa+Cn+YmZdjszAzxq0WRmcWYn1kWPk8GABmWxuDR6Kf/Hu5IbqhEjiZFU4wnfzz3CAhnzjvwrNttyOo9Of9r74llWY16XHmuYjNXefiCS3vyslH9lopzhot/BQKkEgUlxgMo7x5z4lYGI5d4SRA/BY41WixwO21O8wppJazJS6HQq+GxZfYl6P/A3Jvf77EHZmzO1B5Pgq9teC9MnYLgzyq6KASVy6EcDiQb5n4Up44mrJ7bVwq5qRhW+vPj9qSxbjqs8/sGShb19bwYTwFLravHOo0M5Qa1u6vjEMwUb5oXXtCRoV7L5BcjW1skRoVXsFQ438/UGVPL0N2+HRAbI+875cnPZlafvykzmv6VqYOW9S6LP12CDt008xapFInSw+1ehIogE6PTZbBubyAy11Fe49nmqhlUL1B0SsqZ3Ew0hAloQ0PeElnkbbNnipb5DPO182
+4GwizKRMdf9OvUJliRENuBNuOMF666j5gacHdh6Zd5D1FaQaWr9gNwp6FcRUg4INGjxpyOqltJ+wV1HfsLGtkbbDLhrh0VjrM+kdONSNfW4MxlJj6u6jfb2/w/slNcWx5/JZZC8lK9wDuWTp4PKdj8RiiTG7WfCNVdt//4ciV76dB5+IG0mtcSKlLyGWqmqt4g99oDo1a2GB7/o1f+jNp1Zha5TMLVQJMeQ3DpaUz37g3okNC8ZaB2/XIhNS5osytN01HM4Jcc+vBJMvMV4usuL3IVIRI3+nrmErmeKZutJKaMMLHzVYb1qQ6buZONAc3jUIc49tguuBSxPYysvc8PlImFGtn7J7ydxY09fMpsguTTZaWsk3ZzAifNXQLwCyQSBICo3x646r6TpBXz6n+zTVD9tEQAbiLNhT4NGtCm8+Xi2V6XSSWT2SiN/h1GX2Qq043HDuNQ9m3xavx7ujWLO7wKUkkkEPgsAKzvzeCemKofY8L14OP8FrRhvIjYOH
 {
  "from": 26,
  "page": {
@@ -1002,6 +1002,33 @@ NQB5AFNYfeg7ZNCM++od9e5USo55Vo+UEKs6+ZV6yDP/QogUH7zyMuRIhfwa+Cn+YmZdjszAzxq0WRmc
       "load": 6353904,
       "size": 6462488,
       "sha": "c7d4b097993a818d8b122b94aa8a541cefdc3cd3d98ba35d3c5c08563c374405"
+     }
+    ]
+   }
+  },
+  {
+   "code": 57,
+   "name": "0.56.0",
+   "news": [
+    "Foody: desks stand as in your photos",
+    "Foody: clear windows, lights on inside",
+    "Plates stay readable after a crash"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/57-windows-1.pck.gz",
+      "load": 29590791,
+      "size": 30500060,
+      "sha": "ea3b4ddd1de4f40588b66cc141c3bb9e2cc0f9dd610a8b83018ad7f1d75ef77c"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/57-android-1.pck.gz",
+      "load": 29590791,
+      "size": 30500060,
+      "sha": "ea3b4ddd1de4f40588b66cc141c3bb9e2cc0f9dd610a8b83018ad7f1d75ef77c"
      }
     ]
    }
