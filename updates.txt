@@ -1,4 +1,4 @@
-qQCw9BTOgrg7/NYcgGIJvnmjhxb90uibco97R606ZInBx1F2w/GwNiOefg1DiLyrUTwuCTY4aCkxfKtH6N62woo22pp267hamf/3E+MR0wsEQqIj7m8Mr+R2yl719o0y+7gjXzP6mRS6HRDKfKeBysucYvsmtPgFcKF2q1xn6MYRV4dsmRJQ3p2swkRefZ6geM8ndovOo/s0iV8yw0rPD4JfXcYzMkYSPOio9ZqgQ05SrREZnD0YRQDdzYbttOGKWDJhLPgniKQffNjXh6bA5HGyuKg2zXAkLql2z6fLSAtSA+OM5XuZnX8PPMOaCJzKoGv3L1WTtBtFG9qUW0t5NXxZtS6aA64/VMKEbL3zyqwJaRIxViHkgo0AfuD1VmXLDOfBsKklIGKGa971avGdcPinuHy37Ygq2ip5FdYI0XFRntxn3mV/tTvkLWn3VA5CTzxKtNGG4FK9IGmX6YtefJipHXLvQrdpyc9EUbquS8Eb9onnhX989rqesgXwEXSh
+gf1Il4vXvJUuR66g+nzDW9/Q2h7oRNABH1zJkC7lWwzcs6GNXArd52NynZCk4uieCjzNfZddwq80Wb8GErj2/5wzYMB+UQNwayWmPTMX0YF377RweEiUi67EVmaDrbgNswQRfSgJwL733Wdw14Og+lbTv/ua/rZ1YLuJ7vF7O/WV1qzAQ/EcDnXz/LDX/d4De2BB9H82rkPlN24nir/H+u0JsxpFVfQm1tyW8ekhnJT4Jq/yH6PygYzJAbFLYN3PJSDIRpAZUpg5awE7aObTxjxAJ+4WgqIchlf66lZESTHbRagli1rgRHOa0C2whYcJTTOsYy/zof9GN+pQwP/XiTz0xW/otOogvBceaWNL40sibq+nTBtxVRhTh/1X3Ojj8hCR+vnaAUzEEi9mRLUXeYVzgqQTQBv3eaIEdOA9/zsPnLdjMUJKyw6geYPdF10wcobrjIhrk/SxfgndL+c09SF3Yn4T4RASNPbagFbr01o2abD3BUucIKT0fpedjPCz
 {
  "from": 26,
  "page": {
@@ -897,6 +897,32 @@ qQCw9BTOgrg7/NYcgGIJvnmjhxb90uibco97R606ZInBx1F2w/GwNiOefg1DiLyrUTwuCTY4aCkxfKtH
       "load": 245013,
       "size": 246532,
       "sha": "c8b85486c853789e598e84fad7a851bbbbaadd27595e82b7c208baa07b29a549"
+     }
+    ]
+   }
+  },
+  {
+   "code": 53,
+   "name": "0.52.0",
+   "news": [
+    "The E-Class stands at Foody",
+    "It also drives in traffic"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/53-windows-1.pck.gz",
+      "load": 4745554,
+      "size": 15151200,
+      "sha": "19a56470a287f30b0062f2232121ef745bf62d73ab5cb48faa0144ab0a176e2e"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/53-android-1.pck.gz",
+      "load": 4827121,
+      "size": 15151200,
+      "sha": "aabf983876288bf75603a2c122574e41f1778b3f0f15d561e22b6698a578f2bf"
      }
     ]
    }
