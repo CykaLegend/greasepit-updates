@@ -1,4 +1,4 @@
-myOwGexGqvCCAoKlh43/UUNHQILziS5ggYwRffoE+xq5G7yV6Xh83elV3yGGAfylsJsIKobrzy4A+O1Yw8k8VtUpfYFAlcUJGLZ2Q8EiKHNUWjLgy6EoaF8YrAfuzRnKnJ4mzkNCTPE5KDQLeuA3L5zelG5ynRWC6E/fNyDHW/g5CdDfQpTVvvJxMbfWlR3dwEjXqdY6UvHyLyPwGZuc3KIXt6OIU7JCQv5HJ9ycx0CZO1XJ6ftcV9nE85gfnj3vyluSUuyy3PpIXcgj2Wf7RB7dstnYLh7ZqM4qqq4F5Mh4YnsOzVa5MV83YbU5k45vvCoGcoSAQSTTNMOxeQWhqeopBhnH10rrF9wAYIa8JGinbkAWpqPG8VEQwBLuSABAvcWVDuqT3CQptoOqhjDPdc3f0VLv17Xd4spDJl+Ftr0Mdj02HTESWPuQ2tQrbIvZuaDE7Yh963E8IUGRCTbONYyyA5j6lTl0bDSpWlaSEDbndnqaq7BxAAqLV3tQvzN5
+AmpIfeDimclWNsuYuzvgiBLXQN8xwwhmYc+cM19+PJV6oTjhDXJXTZsEmd33xfYfMPrOze7wr8ai4dLoRM8vGH6+c76uqcQs7FzNHmhiLNqdZttrvhnh16f+77Y6pSOxXTrN/jbP4eIGjNwt+HG+8/z1SkQtmr1xWpDczGOFRHqjXagmQiIUA0g1dqtdzRDGvHVj66O1aP5fspmGfsAWS8uUqszu+Q5B3NGw3wdppM55FiMv15TjB1GBMCbj9xnnLP4bxXYWoi/BIo2MfrNt4hz3RfRfAD+5k9DPbzvx72WwmNwIUHnxvlNLthSKFi/4azeJLBei9ob9jDOGaCOzvSL6zaRIyN9zaGs8PkEsP73eSKxdOh4dDtUjCSDQ+n0UK0i/t97+hmZGzqV8+fBeBD/kgh5H3vj91yQy9RZs5MJnRHYjzI+CvHlRUCchvzckB1AeWm9z+j5VZojUpYkQL5zEYFkCvzeSn+ixc7xAE3Phx5AqFVevkvofdRi2yZM2
 {
  "from": 26,
  "page": {
@@ -949,6 +949,33 @@ myOwGexGqvCCAoKlh43/UUNHQILziS5ggYwRffoE+xq5G7yV6Xh83elV3yGGAfylsJsIKobrzy4A+O1Y
       "load": 3623377,
       "size": 11394720,
       "sha": "b528ceb7f69f3fe23a7c2de23222530eb63859468246a6444d9c02b87f86f232"
+     }
+    ]
+   }
+  },
+  {
+   "code": 55,
+   "name": "0.54.0",
+   "news": [
+    "Work in Foody's real building",
+    "Room for 6 cars, later 12, each on a lift",
+    "All front rooms, after your photos"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/55-windows-1.pck.gz",
+      "load": 4380751,
+      "size": 5662980,
+      "sha": "c85de94df74360f28300ec51a9701eb6c4ee934c19ef4f78ced11271ee343c64"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/55-android-1.pck.gz",
+      "load": 3717434,
+      "size": 4614404,
+      "sha": "aad66dcf54f06dfb5022eb5371f3563fd8a4b380226273eb70e43d649074e5d3"
      }
     ]
    }
