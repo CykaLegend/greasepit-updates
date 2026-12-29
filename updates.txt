@@ -1,4 +1,4 @@
-lAAuR0kJ97FN81g3LZbEiFIPxryBqleLocknRMsOOlb4aa9d1SrUXEcgc2wq94nha49nD8WtubMfz3XqRqAulT0FL/MyH0nokEUXjz/j4mErqByQajoG5dFel6YaOvrGsROaFwLWIRNak2BAMWdApudJhaUSh/WlvUG6pALFUq6FPuByxE9bWqi7qYFUx0ubLnsJZvVpxC2ay6JCw0/71bCcMHQc+VLSZGHnLXFDrm8SEiXvzlgRg9+sqcVuI9Wd0MawBaTIyAxWq7urAXmjE64BnEMTwikkl+t7S8noVhxNw6zvbKgN8rID08t4yj9EjzwZZFgQ+tkLAj2sPtpuUdcVPJmwFsp2GMDEy88hadYgAnxWj/yjZ+/aPz0d53DlTjo3qaCnhr62K/Y2DorwZOnkJl2n1KnngzQBurq8mqmxefzwKBKybnkIQrdJauHpEMvRkUV2i7gA/pv/l5EhXNWEwHNMSPkIqJNNKiQ/KYt1bazUU9L+yWVlVoaCaJRR
+xqccCV73biA/AudlSIUluiIBNpHsgP7uqRdDMjumJg3HI1tKbMkSUvt19OOG1Ho7kVMVL1ze+Ttuxy0H69KSpn0XYAjHp5tyg9KTJ/vdmlLBzmwp74L+YXy9rwPLrJ9db7d6j4g67QweE+F5cPYNHHKYF5iMyRDI9exSqH8Cf9Qk1dmbPy+LvPHxYl6+4XSDrN1rC1j0MwgeKyQQRvOGIUrG81584Q78xExYGT13y7y0jMHsvg8LH+mvJ/bT3mEtAHgBlFs4jLsdLqPDGHQTsGQLon9qTYrWVh4Xp0rX1mjan/BiDpNBvlNKFA0VfpDA/9i8P7ACoLtbu07JUQTMqpQBRG8Zd08H8L3MnT5Eo3vwtiwQE9eNE9FmG6Zd6eUhNE0MRl2nZIVr0KHZcul25mGc4zAXUF7mhIr5xT2KyQwV3v5fxNLsdpN6bNDw1CTG86wTLTHgAdnfUoMicc7OCwMNQaTVrEAUSLV1xUhtHqgRNfqtZiq/7kfLo9wwiVY7
 {
  "from": 26,
  "page": {
@@ -571,6 +571,32 @@ lAAuR0kJ97FN81g3LZbEiFIPxryBqleLocknRMsOOlb4aa9d1SrUXEcgc2wq94nha49nD8WtubMfz3Xq
       "load": 31237528,
       "size": 33041716,
       "sha": "d53c152bca2a8107b7de81056308aaef07203beccedf52e030adca8f739fecad"
+     }
+    ]
+   }
+  },
+  {
+   "code": 44,
+   "name": "0.43.0",
+   "news": [
+    "Try: Speed feel (Settings, Graphics)",
+    "Try: Motion blur (Settings, Graphics)"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/44-windows-1.pck.gz",
+      "load": 153829,
+      "size": 216020,
+      "sha": "0de4afde8974c47845f380b355e952fe191f8bb618a1bafbd4ece67e4cdfcc2b"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/44-android-1.pck.gz",
+      "load": 153829,
+      "size": 216020,
+      "sha": "0de4afde8974c47845f380b355e952fe191f8bb618a1bafbd4ece67e4cdfcc2b"
      }
     ]
    }
