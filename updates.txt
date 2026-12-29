@@ -1,4 +1,4 @@
-4GwizKRMdf9OvUJliRENuBNuOMF666j5gacHdh6Zd5D1FaQaWr9gNwp6FcRUg4INGjxpyOqltJ+wV1HfsLGtkbbDLhrh0VjrM+kdONSNfW4MxlJj6u6jfb2/w/slNcWx5/JZZC8lK9wDuWTp4PKdj8RiiTG7WfCNVdt//4ciV76dB5+IG0mtcSKlLyGWqmqt4g99oDo1a2GB7/o1f+jNp1Zha5TMLVQJMeQ3DpaUz37g3okNC8ZaB2/XIhNS5osytN01HM4Jcc+vBJMvMV4usuL3IVIRI3+nrmErmeKZutJKaMMLHzVYb1qQ6buZONAc3jUIc49tguuBSxPYysvc8PlImFGtn7J7ydxY09fMpsguTTZaWsk3ZzAifNXQLwCyQSBICo3x646r6TpBXz6n+zTVD9tEQAbiLNhT4NGtCm8+Xi2V6XSSWT2SiN/h1GX2Qq043HDuNQ9m3xavx7ujWLO7wKUkkkEPgsAKzvzeCemKofY8L14OP8FrRhvIjYOH
+DwKvyq1WjXUx9EDan1vGEhJWZfq4vWYv4ck/b8KOH+x/TleWWkGNnXQuNvbq8Mk//0YPSMh/Em3xXISOeMs09NuPhJuwYA7+2uTlXjwHVwOlI4vhXddPdHjYr34jE3e0A3BYvYxH5IqtIx25cAyabMpBl0pH4UisRuZCD1cRn33b9EuO1f9AaCVBX+n763jurzOtkVpKuNt9S/Tkniw1pG4ux3N1fHj4JUTPYFnvk5AAk83m5MkEk0zr7hAvmlN/6yY4V90j4w9ZOZs3xxgLCGVT2SiBp7goTNJwD2qX9s6ibpBvvpXxHYqiVF24HyBQ1yWPmCWQkfJt8XANSv+a7QteK1bYejp3F5jX4WrRGqcpQFCyYLsriQhOndvZqa4DRAAh5uW2MvXYkU3z28JUFN0+odKMLC4pfRTt6aoWLILvYurv8lMojWid+bAItxhLBxICKk7qE/BP2MW+h9K3nkDZVmp8uLiIj6f4sAgERCLFCcSPkW17jEtZZ450lmce
 {
  "from": 26,
  "page": {
@@ -1029,6 +1029,32 @@
       "load": 29590791,
       "size": 30500060,
       "sha": "ea3b4ddd1de4f40588b66cc141c3bb9e2cc0f9dd610a8b83018ad7f1d75ef77c"
+     }
+    ]
+   }
+  },
+  {
+   "code": 58,
+   "name": "0.57.0",
+   "news": [
+    "Car problems don't give the answer away",
+    "The three answers stand in random order"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/58-windows-1.pck.gz",
+      "load": 72907,
+      "size": 73384,
+      "sha": "d7fcd697cc301c21b540d39a4dbd387229e2c4d6f47bbb3fdb7444642d226062"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/58-android-1.pck.gz",
+      "load": 72907,
+      "size": 73384,
+      "sha": "d7fcd697cc301c21b540d39a4dbd387229e2c4d6f47bbb3fdb7444642d226062"
      }
     ]
    }
