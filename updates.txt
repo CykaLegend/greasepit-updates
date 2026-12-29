@@ -1,4 +1,4 @@
-jMrjH3yktDCx9PwP0CwLU+N+7EDKuN275Z6mx1P5n92+09gaw1ufXnaSus1DWJif8dXhdMdO/MjULQnXnx6eGUHBc2N57DFFN1mTN6OXisDnJqVcdQEP5l1DZ1rm/gIJ2XkeCAHwai7hg2rIx7KoowTkCs6/vSDW/qzrDtFhVWxYgXnABPuSScHGXijQ4tMbd5rHyZ/BVC8LoE8b3ZwhSPUDIXUCvAU0q1nYA5auSEo/iIh3IhZLhexHTQl7GriAN73VTejt8K3uhYQdepqPxSs9GGzX8gmNA/1kF47rpRS188nEwCeYx91feQmiIzdbolwuZjS1Gz4cU72SUIws70VelSkqc4UICbgV1nuF7Nhy5fbnGrx34157kU4HOKOPY6/AT2TILPKrxI4LOPQsODoFWJSrKKsb2+hi0z2IZWKmQgGMDoIrXdIxxaENczpwj4V4OTXqP1Q0GvYTeHaoLdLkban0ple6Y0OKjnM0x6A4j9FyDrBwsbIXjzdh7u1E
+qQCw9BTOgrg7/NYcgGIJvnmjhxb90uibco97R606ZInBx1F2w/GwNiOefg1DiLyrUTwuCTY4aCkxfKtH6N62woo22pp267hamf/3E+MR0wsEQqIj7m8Mr+R2yl719o0y+7gjXzP6mRS6HRDKfKeBysucYvsmtPgFcKF2q1xn6MYRV4dsmRJQ3p2swkRefZ6geM8ndovOo/s0iV8yw0rPD4JfXcYzMkYSPOio9ZqgQ05SrREZnD0YRQDdzYbttOGKWDJhLPgniKQffNjXh6bA5HGyuKg2zXAkLql2z6fLSAtSA+OM5XuZnX8PPMOaCJzKoGv3L1WTtBtFG9qUW0t5NXxZtS6aA64/VMKEbL3zyqwJaRIxViHkgo0AfuD1VmXLDOfBsKklIGKGa971avGdcPinuHy37Ygq2ip5FdYI0XFRntxn3mV/tTvkLWn3VA5CTzxKtNGG4FK9IGmX6YtefJipHXLvQrdpyc9EUbquS8Eb9onnhX989rqesgXwEXSh
 {
  "from": 26,
  "page": {
@@ -869,6 +869,34 @@ jMrjH3yktDCx9PwP0CwLU+N+7EDKuN275Z6mx1P5n92+09gaw1ufXnaSus1DWJif8dXhdMdO/MjULQnX
       "load": 16416843,
       "size": 17929460,
       "sha": "75cbd3d8cb18b70f9cce509c0d8e3953b7a501debc5851b82e013fb0a54fc1ff"
+     }
+    ]
+   }
+  },
+  {
+   "code": 52,
+   "name": "0.51.0",
+   "news": [
+    "All settings on one clear screen",
+    "Graphics now go up to Ultra",
+    "Sandbox: every garage, endless money",
+    "Dev menu tidied, with weather and season"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/52-windows-1.pck.gz",
+      "load": 245013,
+      "size": 246532,
+      "sha": "c8b85486c853789e598e84fad7a851bbbbaadd27595e82b7c208baa07b29a549"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/52-android-1.pck.gz",
+      "load": 245013,
+      "size": 246532,
+      "sha": "c8b85486c853789e598e84fad7a851bbbbaadd27595e82b7c208baa07b29a549"
      }
     ]
    }
