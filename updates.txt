@@ -1,4 +1,4 @@
-xqccCV73biA/AudlSIUluiIBNpHsgP7uqRdDMjumJg3HI1tKbMkSUvt19OOG1Ho7kVMVL1ze+Ttuxy0H69KSpn0XYAjHp5tyg9KTJ/vdmlLBzmwp74L+YXy9rwPLrJ9db7d6j4g67QweE+F5cPYNHHKYF5iMyRDI9exSqH8Cf9Qk1dmbPy+LvPHxYl6+4XSDrN1rC1j0MwgeKyQQRvOGIUrG81584Q78xExYGT13y7y0jMHsvg8LH+mvJ/bT3mEtAHgBlFs4jLsdLqPDGHQTsGQLon9qTYrWVh4Xp0rX1mjan/BiDpNBvlNKFA0VfpDA/9i8P7ACoLtbu07JUQTMqpQBRG8Zd08H8L3MnT5Eo3vwtiwQE9eNE9FmG6Zd6eUhNE0MRl2nZIVr0KHZcul25mGc4zAXUF7mhIr5xT2KyQwV3v5fxNLsdpN6bNDw1CTG86wTLTHgAdnfUoMicc7OCwMNQaTVrEAUSLV1xUhtHqgRNfqtZiq/7kfLo9wwiVY7
+27flUkFJ3LZgHjHsjq4MLJomUncYat9gmoz3+ClhRdCaj1MNWmQgRzFdhORzGB2pv9DcE4iXG2m07T2uuRbDSsTEN5xM0l6QkKJMP04lFYYe6p07ZYnlI0bO9PEpb+20jkgq6AvFz51wcH1FaQa6whgsC0GwwZOs7psq3aGzcfkw3/GpD7nl4macChkSEy/efT4z429GHQ5UMgvFaRvQcu+VnY5jsSkt9MJCZsgb4XxlqXbAjVUlfJBv/vb8pfb6WfNIKy2XDNSZvJ0/UXxEW36NE6ZhhJTCNgnNg8UdlrkHfqv3Y+d4CScnXunWY3NuzTl6e8PuAhOEtx/MyJQ+K3b2YYDJM4IN313ZbDQniZ08fLoh0f1ZuBOfGdYufhV871GLw06cwOTrYLGXlk7thPTNqqLjiVnI3FmnZT4VDUwbPevTMYWeivOqluNIMhu23i6M9m8j/mmy2a5q0UPyY1u2krmVa/dkkYZo/lcLJ8UmcZ7JHXJmLR1hNDiegWP7
 {
  "from": 26,
  "page": {
@@ -597,6 +597,71 @@ xqccCV73biA/AudlSIUluiIBNpHsgP7uqRdDMjumJg3HI1tKbMkSUvt19OOG1Ho7kVMVL1ze+Ttuxy0H
       "load": 153829,
       "size": 216020,
       "sha": "0de4afde8974c47845f380b355e952fe191f8bb618a1bafbd4ece67e4cdfcc2b"
+     }
+    ]
+   }
+  },
+  {
+   "code": 45,
+   "name": "0.44.0",
+   "news": [
+    "Trajectcontrole at Oase, with real fines",
+    "190 speed signs with the real limits",
+    "Winter: bare trees, grey sky, dark nights",
+    "Cycle zone past the school",
+    "Concrete road and Oase in the evening"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/45-windows-1.pck.gz",
+      "load": 3776724,
+      "size": 4366912,
+      "sha": "d8043a5d3274845b9ff0e4a988846b31120ee8ec9214901bdccc092831beab25"
+     },
+     {
+      "url": "packs/45-windows-2.pck.gz",
+      "load": 44444821,
+      "size": 45031372,
+      "sha": "56c724de9274667a6e64514385b12021b0683eda1764400df2fbaa92582443cf"
+     },
+     {
+      "url": "packs/45-windows-3.pck.gz",
+      "load": 38608277,
+      "size": 39738168,
+      "sha": "a959dc656ddf7805b531ed00947cd35645d00e5eb80a68ded27afeb4b0ad66db"
+     },
+     {
+      "url": "packs/45-windows-4.pck.gz",
+      "load": 26740211,
+      "size": 31722840,
+      "sha": "5e02f1357589ef9bb4fb5a4a508eb0195d354e72106cc73e9e0dbc2344051ffa"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/45-android-1.pck.gz",
+      "load": 4078041,
+      "size": 4366912,
+      "sha": "26499d70a17f338cba611255c6d861224d9b8e4346d57249c68be25e1ceb1f70"
+     },
+     {
+      "url": "packs/45-android-2.pck.gz",
+      "load": 44444821,
+      "size": 45031372,
+      "sha": "56c724de9274667a6e64514385b12021b0683eda1764400df2fbaa92582443cf"
+     },
+     {
+      "url": "packs/45-android-3.pck.gz",
+      "load": 38608277,
+      "size": 39738168,
+      "sha": "a959dc656ddf7805b531ed00947cd35645d00e5eb80a68ded27afeb4b0ad66db"
+     },
+     {
+      "url": "packs/45-android-4.pck.gz",
+      "load": 26792922,
+      "size": 31722840,
+      "sha": "5e8f03f70fefee30abfc3281baac9963c5e40c81837efcf8c654381610bdc0d2"
      }
     ]
    }
