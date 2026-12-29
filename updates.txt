@@ -1,4 +1,4 @@
-cE68EpHlWYGhfBbPsrOa90ACjrHShi5hu+Ij875GIP8pKM020uLNNAMgvvXhqEwuSkkCrBZovBhXMXyJqb4KqFw8kFzUx2Cs1yY++VFm7y6DEt9zWX+YcZJeOqJjkuhCI7hqjxyn2JO5MR8xPHsWA9UhzzTv6FQWjaUwW85uR6TfbOP3Tf1JdXJITYtqO6JzgOt3Xr4+Dz8YkO8fmFuESeDD4ERI22Tu8eXaJCaCOyTcjPFKbYMLNgZpEmpirfmdJYpRgjKAGlTh141AyTdR3XqbZHZAY/Q2RUFqIaMvpmAQ2R0WTwBHx7A55qWKnuMTxFjpRQkMAu0JLejrracejFr+mP/Nhj2Q8Dz1FA7ldFZAAXzYCvVe6lPhOpcAM04GqyWsBGbYT0TSbFtFrkOZBz3MsA34powE+0mxnF+/qd2U/hxHidLNEBheEX2yEK3jzSWX2jj1zJUZkp5xhbKHfCbyLkjQabIv8D63cA6KevOX8TISCi5wjGg72VSF7iAl
+K9FR8fcLbAXv0I0cvokH220vcm+tlYZhZK/sxJHfuXw/K1SoGDEClO+YyHhVYmQCuyZ+PbKPGRhJkixkcDfTohcQQD6R+K04at8ue713rpz0LPxBRNtEFYQqO7Xu1ZqyMt22vrMaBzBo7tM/5Eywupy5CRrOjEiCLMMhXLWw608KTR90gvyLX6DCNM+YaN3k6IA+UeQY6Wso6r0D6HA2jOWRWDNHfkO0SlnZ5suf/VX9rZ9YmOPS2p6l62wHS92cnvqh7Rd/V7gRKQQXZHtUpVfOfaKmzNVJD7+PP1Q6agGJ/rqImqK3rdJ/NFg6dMxG8o2aHxkt18YeQGa3fssFgyZuHG7Sk7ms8+khQ63p1xtK/EUHuIZFHZB5wNK2N0fqQgALicUlbHMIhFahOdVLtfH8mQd7mHPNUPPS402H/VjSuQprY3jSFhizRhNqkuBjxtTsfnd8VrYpp3ZkJgeMn4u0cPWVSUi76ByuMtTex8TQFvYuh0RoyMYuZEHCxFqM
 {
  "from": 26,
  "page": {
@@ -715,6 +715,32 @@ cE68EpHlWYGhfBbPsrOa90ACjrHShi5hu+Ij875GIP8pKM020uLNNAMgvvXhqEwuSkkCrBZovBhXMXyJ
       "load": 4842475,
       "size": 5033032,
       "sha": "f6e831a7f3760cd7b29640d4b6b6d600d0148a68f013383a0e6b53b3104ea13b"
+     }
+    ]
+   }
+  },
+  {
+   "code": 48,
+   "name": "0.47.0",
+   "news": [
+    "Turn your C-Class into a C 63 or 507",
+    "New site on the phone: DikkeBak"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/48-windows-1.pck.gz",
+      "load": 4924237,
+      "size": 5056192,
+      "sha": "a21fedcde27a0a9bf0fcfbff586cfbc896407d88d2abc0a5efeac199a088a3df"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/48-android-1.pck.gz",
+      "load": 4924237,
+      "size": 5056192,
+      "sha": "a21fedcde27a0a9bf0fcfbff586cfbc896407d88d2abc0a5efeac199a088a3df"
      }
     ]
    }
