@@ -1,4 +1,4 @@
-jXJ3a6qPxxaJRhtG31fEOwVRugG/GdGgdI5q7N/JPuEZk08MaXZOXsOd09pIVletkqKL4iysSrU0zcO07aRPMxb947y0Wk7laUKbxn2Qmxyyl47KWezdRsM8NZCHp0SxgWy1WyJeKDEl2AxcHUYgkqV/qKRlF2FtyuuZLc0DCYKgA/an9WQ0qXbrcBDSpcIo0/IQZFdatOqSAjv2EEpXzTdhIr4oAQK5qyRbtdt16aResrwzocQJ58WfOAz9bRW2PRUuj37ZMAvf7QvEeTLRoc/QN7oMNsSnpFg0oxhKlhZICu4ENMDckcD8k/HYG3dxKEh7CkGGuEEBVls8+u5iSTXSj0/DLKW+K1pViTDkiJUnyvUx5yaFkP1C6DJD8iKm9ra0+Nr5WtZq10wGeBfSYG5mghu2Oc602PWjIGNg0D+58kfIJNX/qu5rXxwAvGhH4D6SumCAwvAQae/mBGpBeFUQQBm/yxZfrrOaupjcLECTfmqV3WyCQeyoBfoz7pVJ
+s3lW3U7cI9gCs/pX+xNwh88J+YXSBD35xoZvn7zPfInqFy6TyjlgqdC3R2OvqQ1CSMyQJf//HiAshFdX/W0+xvY4pFlngoGxY7hLrS7XtO2EimZHJ9pne4hSkmMJk4WDTpkGlc0KQ8LBtrGGn+gUbyRhz6/XmSkl65cEAmvdU2V1luPKbf+Rzytgk8im2uA7YsUnPp7LNOloiMeOzKBuDKihxZqlFcNnaMIhzCubIgAiCumAzQf8zzmN8wOqcvbQalhH05kBRfKJChwUC+ppVBq8fQMJIwK7qOtjIUxo8JxpJ/ochec30Y+Itouyj1/yh/h4nDw7HhDEVqqVTZLUrJFmWQkX8VnhnkKpuUS7LC75JDTsySyXcz9OdEsSoJNn+6mDDeHTwn1bec1FUnu6dZE3tjHeBrE8zZMFqOp1hN/IUxNbAiKKnJlW943BFJ9pNJ+HO/pTUqGXthsoQqCDvCIqkWenHHPLh16yZRvsxH+ySst8KFx3RFWUiPnSYBJg
 {
  "from": 26,
  "page": {
@@ -792,6 +792,32 @@ jXJ3a6qPxxaJRhtG31fEOwVRugG/GdGgdI5q7N/JPuEZk08MaXZOXsOd09pIVletkqKL4iysSrU0zcO0
       "load": 21304861,
       "size": 22978184,
       "sha": "ac8043fdaca87a498463365e7c2c6726477536f09cb0d30620fbe91827306144"
+     }
+    ]
+   }
+  },
+  {
+   "code": 50,
+   "name": "0.49.0",
+   "news": [
+    "Cars at Oase parked nose-in, side by side",
+    "No more cars parked inside each other"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/50-windows-1.pck.gz",
+      "load": 16424954,
+      "size": 18007652,
+      "sha": "9a61045bef444fe680cb76acfdd1fc5c504ee16efb6b1039c48c939aa4cd6ecb"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/50-android-1.pck.gz",
+      "load": 16424954,
+      "size": 18007652,
+      "sha": "9a61045bef444fe680cb76acfdd1fc5c504ee16efb6b1039c48c939aa4cd6ecb"
      }
     ]
    }
