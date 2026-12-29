@@ -1,4 +1,4 @@
-DwKvyq1WjXUx9EDan1vGEhJWZfq4vWYv4ck/b8KOH+x/TleWWkGNnXQuNvbq8Mk//0YPSMh/Em3xXISOeMs09NuPhJuwYA7+2uTlXjwHVwOlI4vhXddPdHjYr34jE3e0A3BYvYxH5IqtIx25cAyabMpBl0pH4UisRuZCD1cRn33b9EuO1f9AaCVBX+n763jurzOtkVpKuNt9S/Tkniw1pG4ux3N1fHj4JUTPYFnvk5AAk83m5MkEk0zr7hAvmlN/6yY4V90j4w9ZOZs3xxgLCGVT2SiBp7goTNJwD2qX9s6ibpBvvpXxHYqiVF24HyBQ1yWPmCWQkfJt8XANSv+a7QteK1bYejp3F5jX4WrRGqcpQFCyYLsriQhOndvZqa4DRAAh5uW2MvXYkU3z28JUFN0+odKMLC4pfRTt6aoWLILvYurv8lMojWid+bAItxhLBxICKk7qE/BP2MW+h9K3nkDZVmp8uLiIj6f4sAgERCLFCcSPkW17jEtZZ450lmce
+QMGNWEEyQBz/Sfs9ktLKF786j0jNG7fghIfUHft3oHaz1bL60b8sMMQsq1H6BM0gfGJWyq3ofoI46+VTRoIwJtrU/li5ONNF2v+Uwn/Db8rqMufanfBFiRDJXET4x22VRv7xsU3bzI58FpX8AiKPXiDmQCxD/ma6VykEAs5njwTF9lbmZyoNUDJDvVYm9im1BG6LEVHR4P7KxQAOuqnpyGTHUMJ+7irV2KCQbZB6U63KiD867BpAlEt16QfWIpFY9DuoqAP28n1hSKH81C+Fa5CmmjUXe4rHRxS7PtFN5qKOSds/cLOBvjs7WuUCQp2Iq/ytZnK23AUbt2RaFxw2sjMPEFac7AjtCW+AVneiHemz1K16/a5njHwA4IZeKKngnzbEbvh5Oj9uBRxpyqDHHdxZib0FzNOPzZsytUNnbOJT+tY7NIPr+Vwn1/xQScC1oUxZU5C2nzSTptn8s9bL3uVTRDvNL5Yh28gCPdM9XmXsP0o4aqTLcu8cOze+ooLj
 {
  "from": 26,
  "page": {
@@ -1055,6 +1055,35 @@ DwKvyq1WjXUx9EDan1vGEhJWZfq4vWYv4ck/b8KOH+x/TleWWkGNnXQuNvbq8Mk//0YPSMh/Em3xXISO
       "load": 72907,
       "size": 73384,
       "sha": "d7fcd697cc301c21b540d39a4dbd387229e2c4d6f47bbb3fdb7444642d226062"
+     }
+    ]
+   }
+  },
+  {
+   "code": 59,
+   "name": "0.58.0",
+   "news": [
+    "Ride the mower whenever you like",
+    "Never stuck after mowing",
+    "Garage editor: see it all, no bouncing",
+    "Foody's big bureau in full detail",
+    "The long workbench earns money now"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/59-windows-1.pck.gz",
+      "load": 6846185,
+      "size": 10837068,
+      "sha": "1c415c8e22de2453d687195f78a25f872bbea97a38f53e26fb74792590967424"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/59-android-1.pck.gz",
+      "load": 6801436,
+      "size": 10837068,
+      "sha": "e4b042a8e74e304162710105a6efb1527c98b5c759e8c92822e6c83ccd2890b9"
      }
     ]
    }
