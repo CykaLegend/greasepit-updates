@@ -1,4 +1,4 @@
-gf1Il4vXvJUuR66g+nzDW9/Q2h7oRNABH1zJkC7lWwzcs6GNXArd52NynZCk4uieCjzNfZddwq80Wb8GErj2/5wzYMB+UQNwayWmPTMX0YF377RweEiUi67EVmaDrbgNswQRfSgJwL733Wdw14Og+lbTv/ua/rZ1YLuJ7vF7O/WV1qzAQ/EcDnXz/LDX/d4De2BB9H82rkPlN24nir/H+u0JsxpFVfQm1tyW8ekhnJT4Jq/yH6PygYzJAbFLYN3PJSDIRpAZUpg5awE7aObTxjxAJ+4WgqIchlf66lZESTHbRagli1rgRHOa0C2whYcJTTOsYy/zof9GN+pQwP/XiTz0xW/otOogvBceaWNL40sibq+nTBtxVRhTh/1X3Ojj8hCR+vnaAUzEEi9mRLUXeYVzgqQTQBv3eaIEdOA9/zsPnLdjMUJKyw6geYPdF10wcobrjIhrk/SxfgndL+c09SF3Yn4T4RASNPbagFbr01o2abD3BUucIKT0fpedjPCz
+myOwGexGqvCCAoKlh43/UUNHQILziS5ggYwRffoE+xq5G7yV6Xh83elV3yGGAfylsJsIKobrzy4A+O1Yw8k8VtUpfYFAlcUJGLZ2Q8EiKHNUWjLgy6EoaF8YrAfuzRnKnJ4mzkNCTPE5KDQLeuA3L5zelG5ynRWC6E/fNyDHW/g5CdDfQpTVvvJxMbfWlR3dwEjXqdY6UvHyLyPwGZuc3KIXt6OIU7JCQv5HJ9ycx0CZO1XJ6ftcV9nE85gfnj3vyluSUuyy3PpIXcgj2Wf7RB7dstnYLh7ZqM4qqq4F5Mh4YnsOzVa5MV83YbU5k45vvCoGcoSAQSTTNMOxeQWhqeopBhnH10rrF9wAYIa8JGinbkAWpqPG8VEQwBLuSABAvcWVDuqT3CQptoOqhjDPdc3f0VLv17Xd4spDJl+Ftr0Mdj02HTESWPuQ2tQrbIvZuaDE7Yh963E8IUGRCTbONYyyA5j6lTl0bDSpWlaSEDbndnqaq7BxAAqLV3tQvzN5
 {
  "from": 26,
  "page": {
@@ -923,6 +923,32 @@ gf1Il4vXvJUuR66g+nzDW9/Q2h7oRNABH1zJkC7lWwzcs6GNXArd52NynZCk4uieCjzNfZddwq80Wb8G
       "load": 4827121,
       "size": 15151200,
       "sha": "aabf983876288bf75603a2c122574e41f1778b3f0f15d561e22b6698a578f2bf"
+     }
+    ]
+   }
+  },
+  {
+   "code": 54,
+   "name": "0.53.0",
+   "news": [
+    "The C-Class has its real dashboard",
+    "Working fuel needle in the C-Class"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/54-windows-1.pck.gz",
+      "load": 3648645,
+      "size": 11394720,
+      "sha": "ff1dd326246062bdc6caea0f21b13e4a034911c24891879eec9439a1ccec69e5"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/54-android-1.pck.gz",
+      "load": 3623377,
+      "size": 11394720,
+      "sha": "b528ceb7f69f3fe23a7c2de23222530eb63859468246a6444d9c02b87f86f232"
      }
     ]
    }
