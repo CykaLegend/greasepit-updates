@@ -1,4 +1,4 @@
-27flUkFJ3LZgHjHsjq4MLJomUncYat9gmoz3+ClhRdCaj1MNWmQgRzFdhORzGB2pv9DcE4iXG2m07T2uuRbDSsTEN5xM0l6QkKJMP04lFYYe6p07ZYnlI0bO9PEpb+20jkgq6AvFz51wcH1FaQa6whgsC0GwwZOs7psq3aGzcfkw3/GpD7nl4macChkSEy/efT4z429GHQ5UMgvFaRvQcu+VnY5jsSkt9MJCZsgb4XxlqXbAjVUlfJBv/vb8pfb6WfNIKy2XDNSZvJ0/UXxEW36NE6ZhhJTCNgnNg8UdlrkHfqv3Y+d4CScnXunWY3NuzTl6e8PuAhOEtx/MyJQ+K3b2YYDJM4IN313ZbDQniZ08fLoh0f1ZuBOfGdYufhV871GLw06cwOTrYLGXlk7thPTNqqLjiVnI3FmnZT4VDUwbPevTMYWeivOqluNIMhu23i6M9m8j/mmy2a5q0UPyY1u2krmVa/dkkYZo/lcLJ8UmcZ7JHXJmLR1hNDiegWP7
+OlCLtWSUNOJC4Prth3/UUuK3DeEYMnjEKYtsmEorFAc0PomuhlHrmPEo0+FUlvw2EBhvM86JQLd1MP9N/59OyzkMYs+7RdloAcFHIaVOhdvSHkmY1Jaq0JEKnQZtgdUgMngqSEh8wwP+EiOKfF/5W/mtzqJEoGbje4LMWuEIPqzk85QaOpBFY6HpOba+BTcgkc1WXy01h/GUNIS6gSgwaIQPJ8ykQV2zvWkdSJgXafsbfOb2z9bzm6ozkuYuE7mRYDLBQealicY1MMXgh/HLUPlVp8wE+h47WY6F6pkdXJGl2T1rmAkRcF80tDG9tdVnJj/G7aV5ISgDNqOPp1DAa7GWJzmqaG1+cSBwG7NMRGIjI5DTlf4uW86WzWmjxJmt+VzCE/ikafChHR1uPGf/HZDVhGDIVY4HO2uItNX5AJ2RzQ62SlhIqDaa4AmUhEbn6Z+OVY3ASmmw7pi6bsLLYCYKjhCeWyI5NGZifNCXqOXrgQsyLD1uRqVhmk02ceAj
 {
  "from": 26,
  "page": {
@@ -662,6 +662,33 @@
       "load": 26792922,
       "size": 31722840,
       "sha": "5e8f03f70fefee30abfc3281baac9963c5e40c81837efcf8c654381610bdc0d2"
+     }
+    ]
+   }
+  },
+  {
+   "code": 46,
+   "name": "0.45.0",
+   "news": [
+    "Take your number plates off, or swap them",
+    "Garage plates: no camera fines",
+    "Traffic and police follow the signs"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/46-windows-1.pck.gz",
+      "load": 254698,
+      "size": 327440,
+      "sha": "ecbe749af6f33d22d8e15aa65c37cb43ddaaeb417479d1a810937c337ee441ab"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/46-android-1.pck.gz",
+      "load": 254698,
+      "size": 327440,
+      "sha": "ecbe749af6f33d22d8e15aa65c37cb43ddaaeb417479d1a810937c337ee441ab"
      }
     ]
    }
