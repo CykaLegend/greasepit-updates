@@ -1,4 +1,4 @@
-xDomoW1rwO898sYGqb/jQgBg3xsGn5THmIyTaH/FymTlY3AJO2I5OEp8YPUB96cE6ANaBWJvD93akXg3A1z3Jc5pmxX5UNXqEKD7VhkexBzAH5omr1ij3W5ZV4fLLFKohozg0Exd5zK7/IjPZOJ1nvopO4skpuao0ye07KJMNROZrasOjehJmqD36d94KvRa1SxchINJz01igu1qcLooKpEogfJfP+Fbf1NXPpHAsBlBiwz9ULZykpVB2BKs7C51pFNIUNkgDdTwegr81fXLlyeOYK35Ru8/V8nsOacWCELu/ytV6EIQl1m4sz2L4ythiyG7AxNnCMtk5C005nhxH7ceaNLchuMCagYd3sge6UhOsThH1jWB0T0acAheJwhDrtV7Edr/M4ArwrNeCWtM8a4kGYGKjnMrWl8Zu5DQaLCdCKySZd006dFUKCbKA1Q9ylybdMgV9viS6izZry86YcxZINqqCLp7d7odlyRU0JwJJryHYv4B7HAJBu1V5gTe
+lAAuR0kJ97FN81g3LZbEiFIPxryBqleLocknRMsOOlb4aa9d1SrUXEcgc2wq94nha49nD8WtubMfz3XqRqAulT0FL/MyH0nokEUXjz/j4mErqByQajoG5dFel6YaOvrGsROaFwLWIRNak2BAMWdApudJhaUSh/WlvUG6pALFUq6FPuByxE9bWqi7qYFUx0ubLnsJZvVpxC2ay6JCw0/71bCcMHQc+VLSZGHnLXFDrm8SEiXvzlgRg9+sqcVuI9Wd0MawBaTIyAxWq7urAXmjE64BnEMTwikkl+t7S8noVhxNw6zvbKgN8rID08t4yj9EjzwZZFgQ+tkLAj2sPtpuUdcVPJmwFsp2GMDEy88hadYgAnxWj/yjZ+/aPz0d53DlTjo3qaCnhr62K/Y2DorwZOnkJl2n1KnngzQBurq8mqmxefzwKBKybnkIQrdJauHpEMvRkUV2i7gA/pv/l5EhXNWEwHNMSPkIqJNNKiQ/KYt1bazUU9L+yWVlVoaCaJRR
 {
  "from": 26,
  "page": {
@@ -532,6 +532,45 @@ xDomoW1rwO898sYGqb/jQgBg3xsGn5THmIyTaH/FymTlY3AJO2I5OEp8YPUB96cE6ANaBWJvD93akXg3
       "load": 66367,
       "size": 66620,
       "sha": "6a240bc739fe220f38ad01c7c5ce59856babae55f8b3b15047d0b9a438be9864"
+     }
+    ]
+   }
+  },
+  {
+   "code": 43,
+   "name": "0.42.0",
+   "news": [
+    "R4 and tunnel rebuilt after your photos",
+    "Low wall in front of the offices",
+    "Bluer evenings, whiter street lamps"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/43-windows-1.pck.gz",
+      "load": 41330099,
+      "size": 41868076,
+      "sha": "0ee5b9043f914f932fcc131645dff64a28829e97502ac1efa4c3af4e3ceb33c7"
+     },
+     {
+      "url": "packs/43-windows-2.pck.gz",
+      "load": 31237528,
+      "size": 33041716,
+      "sha": "d53c152bca2a8107b7de81056308aaef07203beccedf52e030adca8f739fecad"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/43-android-1.pck.gz",
+      "load": 41330099,
+      "size": 41868076,
+      "sha": "0ee5b9043f914f932fcc131645dff64a28829e97502ac1efa4c3af4e3ceb33c7"
+     },
+     {
+      "url": "packs/43-android-2.pck.gz",
+      "load": 31237528,
+      "size": 33041716,
+      "sha": "d53c152bca2a8107b7de81056308aaef07203beccedf52e030adca8f739fecad"
      }
     ]
    }
