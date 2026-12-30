@@ -1,4 +1,4 @@
-hpOYLvnGGYtTOpsrCS9uGEK+TJppzTGyHCT0ZS7zrW0vNBlBa2x1KTWZaWPVBxM3EBwB7qSoReFkLNViTLkyg3iUIsCkV9eIK4VEDt3U0BHOuLc24qnujIej0WJi8kNDQZ2OtjfF2ZiXvLJMMDJ3+KhV1PCTbzH5sO2JuPDM2rmkqwtk8zDCkdZ+noZITWLcHVBCzIyRvYWjdMIGwStws9Hcn5PXh9K1Lem1/tIgVGzKGHV6zAQ1RN3p1lrOyCcGA2mDictYU53Fl7wDhSAeizKk8cQo93jSsX1czq3qaJMdxVHDrpzylCVt2CSan+QwUp+B9zWDGlwjawoVqCx1IbvLSGCdPZPKUwnxYOvP95HFL7IpGob6gdFLVb0J5YZ/9Zog2D0JtKFNGmSu/h4AvStj1w8VLxPv/fPHdEcJD7vM9g/uhpFaWf/KvbUApzY1zz3SPpt93RHj1oLp77VbzRryVV/4Mtc1UnX2Hrnk5Vwxt9AlZ3MuKDTN5oEsNGq1
+j5MlAP6p+ZS1Hp176vPRhoGS0ByN5sm/f7u2K11EQzTASJeE3+CP3L3aroYY0AboHSjoeE5zvTyDypGXOuXNen21aZYRdZnkogF78+SyFctebXAAVkE9fEfE+rN7hL1fcBrDMB/U1sKoAXk1A9vk4oTTgza60r+gANX3E2ZWfzZB70mIttg2aAC6w0xJzLqBJ+9c2WsjQBmh52zMAT9wNW5BrrEv+pRrkdM8rdP6LBX3fOc39LqSt1lLDryzZzTCmIypFmUencbRc8kH7sjjfuQs5ZyfYAcT9tm6BNmkxq//8vGptuU465RU13nhDR0/oC9iuqTSNpWIq2i2n/LcCF9nNe6tfKJNvgaK23k54rcn0OM55NjADzrjC11pMC0hKUFKnJ7+5dbav+916hgg/ZtNKRnujvycPnZG6MD5KkVa41hd+KHQBZNa72dEx5i62ubNuK6s+5uVfm+v3S5/88IOlsY+CLK6QT+A5BrLok+2Aa7RJvJk7rxSIYU3ZXVl
 {
  "from": 26,
  "page": {
@@ -1250,6 +1250,32 @@ hpOYLvnGGYtTOpsrCS9uGEK+TJppzTGyHCT0ZS7zrW0vNBlBa2x1KTWZaWPVBxM3EBwB7qSoReFkLNVi
       "load": 268142,
       "size": 309448,
       "sha": "2a0d79aa2d057eb428425a44c0fdbd99849c7b5a03f565798c478afa1174e1d3"
+     }
+    ]
+   }
+  },
+  {
+   "code": 66,
+   "name": "0.65.0",
+   "news": [
+    "Fixed a crash on phones in garages",
+    "It came from a looping sound"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/66-windows-1.pck.gz",
+      "load": 71880,
+      "size": 72532,
+      "sha": "f39907a6c5488586f2e856ed4847fefc7a39a9b7ad2142c8c6e8ad020dae108e"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/66-android-1.pck.gz",
+      "load": 71880,
+      "size": 72532,
+      "sha": "f39907a6c5488586f2e856ed4847fefc7a39a9b7ad2142c8c6e8ad020dae108e"
      }
     ]
    }
