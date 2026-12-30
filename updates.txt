@@ -1,4 +1,4 @@
-o5f0eTdPcdDbSg0SJZUV7KUD9o9Jm3DhxBaaHSHIknWThjoJ22Q/UkbMuLbhaKisVG++26+F0Z9koc9iWul/1S/bik4rJ/0/vqx3Sp4/+/gWXYrhnB4Qbd9UeQyraz0PNFAF2oquOkxZxp7hSrByJ7ttMdtR9/M1vaPURwZupLKjaUouWdw/HDxGzP2dwZ4TwYBx7ieBtoI87Fj9eT+wFOFLhUPSD7zfRCK57p8J+KEmH0vhEHAr4emao1G+ACrmmBEvDMcVFOR35YlcL02kddFVxAuUYDTHWbY5Ian++yqMf/0z9D3PMv412gtprs/M75XFqm6MfyliAiYYyTn4EbK3PtGenQ3BR7sZ/uDqd6sA8qxBh9oRcISTqyhoWQyClQVre7BrRjEsWFe7ommzsk44Z3az/09joyCydTyZXL1PHEszFau/Gl3L2O/nWptqkOscKhTc2RSjvNb2UBhTFgJBf3mZKIoU5UYxibmOWd5+SJpsB7jbe14ytRZ4djUL
+vE3/RDRWjdLrhqfuObW9YILuFevQEjiyImbpHq9Wn09lQsdk8xQOgQccZcZfGi8BdB9FhEws6s281rXisBVolKltB2CESXdk8UBxGbBH3dy8gzdbwZkj7zq7mRY4bAeTIgYYWHO7O0JyoP+XNm0R//WrTYPU/3/S55sZh6unJO0N6tEmhnV5jSejSpzDG2+W5zlnoWkLuRWeSm8SJQg+43vz2qIv+EJaShMsZ0R7mgOM5Rl6zdZvX4COPZ1iAa4wfde8kFB4VBnl+4p4rOflsBSgL8LOAUmhSe1QN37oIamXTTl1xH6eSTT7XKX6fUMks6Kvqw6yCwmoEKdpHDfXQjjlnC8AqUpD4/hm5SO4IIqBbRjCEPoLAHLtrA2NrVGOC7T1hc3k23kT3BOOgof5W+alGVzWkRDhK+SW/CLw/Vn5SY3gvQIxY0jgLZ/T60d6cjcY8EE9auhoFW2a5kykNjWZkeOznqb3neqW7l9XeylAHvOjZcSssS5H9+X8+C4J
 {
  "from": 26,
  "page": {
@@ -1192,6 +1192,35 @@ o5f0eTdPcdDbSg0SJZUV7KUD9o9Jm3DhxBaaHSHIknWThjoJ22Q/UkbMuLbhaKisVG++26+F0Z9koc9i
       "load": 93972,
       "size": 94624,
       "sha": "1918ab49ecac4b8116c24af695abab3f0b57b67626da5311af9555009ff427df"
+     }
+    ]
+   }
+  },
+  {
+   "code": 64,
+   "name": "0.63.0",
+   "news": [
+    "Open and shut all of Foody's doors",
+    "Walk around Foody, work when you want",
+    "Workshop behind the hall is usable floor",
+    "No more see-through rooms at Foody",
+    "Garage doors open and shut by hand"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/64-windows-1.pck.gz",
+      "load": 12842309,
+      "size": 13059876,
+      "sha": "333ad4ef501c13838b85dd7d66c127b43ea407386d564f4be037738918161ed9"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/64-android-1.pck.gz",
+      "load": 12842309,
+      "size": 13059876,
+      "sha": "333ad4ef501c13838b85dd7d66c127b43ea407386d564f4be037738918161ed9"
      }
     ]
    }
