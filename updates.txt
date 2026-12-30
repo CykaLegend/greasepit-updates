@@ -1,4 +1,4 @@
-QMGNWEEyQBz/Sfs9ktLKF786j0jNG7fghIfUHft3oHaz1bL60b8sMMQsq1H6BM0gfGJWyq3ofoI46+VTRoIwJtrU/li5ONNF2v+Uwn/Db8rqMufanfBFiRDJXET4x22VRv7xsU3bzI58FpX8AiKPXiDmQCxD/ma6VykEAs5njwTF9lbmZyoNUDJDvVYm9im1BG6LEVHR4P7KxQAOuqnpyGTHUMJ+7irV2KCQbZB6U63KiD867BpAlEt16QfWIpFY9DuoqAP28n1hSKH81C+Fa5CmmjUXe4rHRxS7PtFN5qKOSds/cLOBvjs7WuUCQp2Iq/ytZnK23AUbt2RaFxw2sjMPEFac7AjtCW+AVneiHemz1K16/a5njHwA4IZeKKngnzbEbvh5Oj9uBRxpyqDHHdxZib0FzNOPzZsytUNnbOJT+tY7NIPr+Vwn1/xQScC1oUxZU5C2nzSTptn8s9bL3uVTRDvNL5Yh28gCPdM9XmXsP0o4aqTLcu8cOze+ooLj
+2hduerpk4YcaMPaxgxLKSATC2JXQHGsnfJ/xqr1U4vBPOqryrYr/TDau6nucPknjYcf1Niyqu0x+1uIa1ZMjm0vyYPzC4L9G31J+3y9VZZXihFJzm+zHesS904wmZDue1YdTRsQVLtw3qj6IVCazAakYIVtzdC0C/TdJ5wzrQJ/D4XuDYrlC5ypGyieTi2IX01TMS/Qc1ZTOcggPTv/+3z81k+bcDunaslqjRIvrwULl9LiqbiKTN3vOvxQchNB6DWT9k+kr4O1y12diKljcrAtGQCm2/vrC0785O78FLdADKosXgpGLo7JypFLdnK3VHWVN5SCer51O0JKRrhQBkupRovA4OgBTYO342Fx8rG1WiFAD/aoGwG0ObIbTbi+59bQNlHosTYZgJZ3RauuiBUX8ZZImDso6GZXZu8lUieu31tanYmxaHGmXqJlU2kPW186POchXCXIqIU2ZTVV4LKq4vbFU5nrODgwuFbOBrdr6o2qMqGlE0w0rLoDe21de
 {
  "from": 26,
  "page": {
@@ -1084,6 +1084,34 @@ QMGNWEEyQBz/Sfs9ktLKF786j0jNG7fghIfUHft3oHaz1bL60b8sMMQsq1H6BM0gfGJWyq3ofoI46+VT
       "load": 6801436,
       "size": 10837068,
       "sha": "e4b042a8e74e304162710105a6efb1527c98b5c759e8c92822e6c83ccd2890b9"
+     }
+    ]
+   }
+  },
+  {
+   "code": 60,
+   "name": "0.59.0",
+   "news": [
+    "New, softer footsteps on every ground",
+    "Look down: no more inside of his neck",
+    "Wind, birds and town sounds all around",
+    "Quieter diesels, gearbox fixed in drifts"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/60-windows-1.pck.gz",
+      "load": 7815441,
+      "size": 8441420,
+      "sha": "fcf373438f9b7d52d9820d4c5e644e7febb010520fc822c1707a7c2d92efa28f"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/60-android-1.pck.gz",
+      "load": 7815441,
+      "size": 8441420,
+      "sha": "fcf373438f9b7d52d9820d4c5e644e7febb010520fc822c1707a7c2d92efa28f"
      }
     ]
    }
