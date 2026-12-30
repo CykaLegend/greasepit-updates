@@ -1,4 +1,4 @@
-dSvR97+p7ZAQQirmlGW9v+3QL8N7Vah8zwzoePfgDxqcMmRyja+8yttnoyH91XfbyDv52uNCyG9hrS1K58qBhGpp2URyNMYgBA6HEbKYZ2F9Ce1LKu1F157HemxmhmxIsZM4BywW6KkfuuhgN1ZB2/etv1g+fX8qTsDRbGJ/oAhtxVyhzPNjjm2wZerwWXce2b/uJBAIweWspJ0n+56B07ESpFZleasgZXDaORRV82KAdhJL4CmfRN8sUHJ09aEitHYnDt7t4zrBSkjOfkWJqTNqMruOFlamJW6ksWrHqVeFoaPqm64AhiS1Mn1DlXnaeBi3ouzYYe5h8T6ijB/9Byq13xiRibf9Ci8v66MWdL/XLemuPlVsCPOujZBSVU4VcHV7I6KiltzINBBMHlp0v4niY4ySs0hyjq6ej7B5A3LfHT9bCk0ax1W/mLGlPCy0Yvk+r+/ljWp8O0qCV6hwoeBXRpSqwcINNJC5f1Q6AVCHEh1sQzSUoXoz9FqsUKZp
+s1jCCclFWhv1SWs4Xxjs/IuNS3OC+RDSl3ilOvKfRgxAMmtdEj96+EeQS5fIgRYwiVpWgOUolSxOXLI5sTg7XpmhpPinQ8AIz7+RLG0sCdofej9vbts/EJGEQxmL8NUUvJLup8eCpf9dpTcpNIuujOj/MfF5kRKE1QQ7PJE/DQgyoyVHY9qKQaEmBdJdOEbS08ZmPHGliyAEdlKse7vh30FGaJ6jgZD+5OYoYeXza7hd0tYGDZlRTum6LOAECFqr7YQj4/A/TdIW3qGhNtRhHWINyck0GMnkyyLeWKzqv04vlrxQPHTC1sawG7+ULl+ByDza7uL/tvUsBLY9dBRab96G3b17ky+e8Ne2LrSt63OJ0Vc4YwCafuhTSKHSiUVy9VtxuPXX67m0joVdAGrKIpT1pB8cS1f9pdFTv+89rQ/g63HPrRgukGovALT53hoUL7FdGJQF42AdMaJ/e9ChMEgqIxC7V9RmByE2sZDwQIYbiUmb2FVNGlGcG1pYLqk4
 {
  "from": 26,
  "page": {
@@ -1140,6 +1140,32 @@ dSvR97+p7ZAQQirmlGW9v+3QL8N7Vah8zwzoePfgDxqcMmRyja+8yttnoyH91XfbyDv52uNCyG9hrS1K
       "load": 259855,
       "size": 355988,
       "sha": "9dec4dc7224cde66b93ccd157666745fd15ffc6714c31d06e5f1de960dc32b50"
+     }
+    ]
+   }
+  },
+  {
+   "code": 62,
+   "name": "0.61.0",
+   "news": [
+    "All of Foody's rooms in full detail",
+    "Kitchen, meeting room, offices, entrance"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/62-windows-1.pck.gz",
+      "load": 16395518,
+      "size": 20287060,
+      "sha": "9ff54b76b677051be55971a805197a8c900e95adb31dcacd695206324171da5b"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/62-android-1.pck.gz",
+      "load": 16316702,
+      "size": 20287060,
+      "sha": "8acbda23a8fb1584bb13687ca5ab40337309d4be7546d53142696e8b6a6d6175"
      }
     ]
    }
