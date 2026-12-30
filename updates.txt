@@ -1,4 +1,4 @@
-mc7q13+3+AijXZz0/2ASEhSpd4h6qwPBVBUv5GK4xwXeL9ygryPW2dKdUMuBCTHUXpJuDcdfNsO4hJZ6TZUuAetHdNBRJKExWWJF6piGBs4+BATZeaOb/MNKjX41whQB75IzogGLHVgJPkZPC0afoxiryqUpY+a/5ID0FdiqhK//tFC3PrZK/zUQFZplhNCzfFkEJnq5gKkahka9ucWVjrl3he0IllV4QXvtnn2Hn7LXx4MK/bR3wkOAR9hYVoyVnw7eNawu9PT0AnusH9sCpj9sEQ35hFJCSZ7zJktEQi7i/i3hgfMMImg7MxgZ3e1pCy/OCJbsXJFgbYzt5oVCGUr1xL47dTHX23amj55veY0u0gQedvNY7RO1tmx/i9Z/GnGhQmrk6e+QdJH/rWFsZ4yyHeQL8NKTGqcVBbqSn3sX519Bg0cJSy9nS6xdckDZe+poJlzETVozMe4ZV/cWjb4aMfgdIjEyXscUPfP0lAnNAI1kPRiV2Ztzcu3d4gjN
+jBddONY9eCwKM70qckAIne0ioRw7P1i33PmRReXh5eXV/AfM1pn7Fr/1LVgJLNf5EWohhYDXLVkc2fa5VDBKYQSUCHzKfGW3dg2vvdZbNlbx+4IEAtiUwaHqB6ADoqIPJDA9jSCo115ihHN4rx31adIAcZD+iPfTY7JE9BD+xwxek9r/avjmyzOZXn2kQ1WQvUNxYL9XIqZW/xRgEP/nOsu8Y37DGkk1chcmkLAtcf+2mVeWOIArZ2LRMO6e6CeQeet/z//tjm1MtmeER3loa3VvQK/stk3JQBzODJ66pFWT7/l/3JP2kt0+oAYNUpC4JNQP+ORjEiki7W2tPx0hA9kwuv4eafB76+2K+qCdy5d2Bh8Tpd/raQ51zIWqdmPZ68zI6yb7FR5JNuF6Lik6J3mzXAqgH79xWFHLTQfAXpuryw6/Y/I4Z59uMdyjr7XqYuMIWJQyILK1BsB8Oqzse+4BMlTsBZOFVm1wT5HXMHJYkkGWuyBP+Zsm9dWeh+3j
 {
  "from": 26,
  "page": {
@@ -1355,6 +1355,34 @@ mc7q13+3+AijXZz0/2ASEhSpd4h6qwPBVBUv5GK4xwXeL9ygryPW2dKdUMuBCTHUXpJuDcdfNsO4hJZ6
       "load": 4370713,
       "size": 4515112,
       "sha": "e23592e11f9f57457458efedba1392b89021f3da467b6a1a6b08fdfc80e102da"
+     }
+    ]
+   }
+  },
+  {
+   "code": 70,
+   "name": "0.69.0",
+   "news": [
+    "New car: BMW E46 330Ci coupe",
+    "At Honest Dirk, in ads and in traffic",
+    "And in De Hangar, with every mod",
+    "Mod wheels look right outside"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/70-windows-1.pck.gz",
+      "load": 6527672,
+      "size": 15399804,
+      "sha": "2b774e73203f79d45154729911cd29e4da236e7a229df7b0d00209793aeeabd0"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/70-android-1.pck.gz",
+      "load": 6583747,
+      "size": 15399804,
+      "sha": "9ad7ed99bf01574c9be7ba92cd72d91d906382a208544547bc34ff5fc43d7aae"
      }
     ]
    }
