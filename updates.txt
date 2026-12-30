@@ -1,4 +1,4 @@
-s1jCCclFWhv1SWs4Xxjs/IuNS3OC+RDSl3ilOvKfRgxAMmtdEj96+EeQS5fIgRYwiVpWgOUolSxOXLI5sTg7XpmhpPinQ8AIz7+RLG0sCdofej9vbts/EJGEQxmL8NUUvJLup8eCpf9dpTcpNIuujOj/MfF5kRKE1QQ7PJE/DQgyoyVHY9qKQaEmBdJdOEbS08ZmPHGliyAEdlKse7vh30FGaJ6jgZD+5OYoYeXza7hd0tYGDZlRTum6LOAECFqr7YQj4/A/TdIW3qGhNtRhHWINyck0GMnkyyLeWKzqv04vlrxQPHTC1sawG7+ULl+ByDza7uL/tvUsBLY9dBRab96G3b17ky+e8Ne2LrSt63OJ0Vc4YwCafuhTSKHSiUVy9VtxuPXX67m0joVdAGrKIpT1pB8cS1f9pdFTv+89rQ/g63HPrRgukGovALT53hoUL7FdGJQF42AdMaJ/e9ChMEgqIxC7V9RmByE2sZDwQIYbiUmb2FVNGlGcG1pYLqk4
+o5f0eTdPcdDbSg0SJZUV7KUD9o9Jm3DhxBaaHSHIknWThjoJ22Q/UkbMuLbhaKisVG++26+F0Z9koc9iWul/1S/bik4rJ/0/vqx3Sp4/+/gWXYrhnB4Qbd9UeQyraz0PNFAF2oquOkxZxp7hSrByJ7ttMdtR9/M1vaPURwZupLKjaUouWdw/HDxGzP2dwZ4TwYBx7ieBtoI87Fj9eT+wFOFLhUPSD7zfRCK57p8J+KEmH0vhEHAr4emao1G+ACrmmBEvDMcVFOR35YlcL02kddFVxAuUYDTHWbY5Ian++yqMf/0z9D3PMv412gtprs/M75XFqm6MfyliAiYYyTn4EbK3PtGenQ3BR7sZ/uDqd6sA8qxBh9oRcISTqyhoWQyClQVre7BrRjEsWFe7ommzsk44Z3az/09joyCydTyZXL1PHEszFau/Gl3L2O/nWptqkOscKhTc2RSjvNb2UBhTFgJBf3mZKIoU5UYxibmOWd5+SJpsB7jbe14ytRZ4djUL
 {
  "from": 26,
  "page": {
@@ -1166,6 +1166,32 @@ s1jCCclFWhv1SWs4Xxjs/IuNS3OC+RDSl3ilOvKfRgxAMmtdEj96+EeQS5fIgRYwiVpWgOUolSxOXLI5
       "load": 16316702,
       "size": 20287060,
       "sha": "8acbda23a8fb1584bb13687ca5ab40337309d4be7546d53142696e8b6a6d6175"
+     }
+    ]
+   }
+  },
+  {
+   "code": 63,
+   "name": "0.62.0",
+   "news": [
+    "Bonnet no longer shuts on the funnel",
+    "Nothing sticks through it in any job"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/63-windows-1.pck.gz",
+      "load": 93972,
+      "size": 94624,
+      "sha": "1918ab49ecac4b8116c24af695abab3f0b57b67626da5311af9555009ff427df"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/63-android-1.pck.gz",
+      "load": 93972,
+      "size": 94624,
+      "sha": "1918ab49ecac4b8116c24af695abab3f0b57b67626da5311af9555009ff427df"
      }
     ]
    }
