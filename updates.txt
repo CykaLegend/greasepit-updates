@@ -1,4 +1,4 @@
-vE3/RDRWjdLrhqfuObW9YILuFevQEjiyImbpHq9Wn09lQsdk8xQOgQccZcZfGi8BdB9FhEws6s281rXisBVolKltB2CESXdk8UBxGbBH3dy8gzdbwZkj7zq7mRY4bAeTIgYYWHO7O0JyoP+XNm0R//WrTYPU/3/S55sZh6unJO0N6tEmhnV5jSejSpzDG2+W5zlnoWkLuRWeSm8SJQg+43vz2qIv+EJaShMsZ0R7mgOM5Rl6zdZvX4COPZ1iAa4wfde8kFB4VBnl+4p4rOflsBSgL8LOAUmhSe1QN37oIamXTTl1xH6eSTT7XKX6fUMks6Kvqw6yCwmoEKdpHDfXQjjlnC8AqUpD4/hm5SO4IIqBbRjCEPoLAHLtrA2NrVGOC7T1hc3k23kT3BOOgof5W+alGVzWkRDhK+SW/CLw/Vn5SY3gvQIxY0jgLZ/T60d6cjcY8EE9auhoFW2a5kykNjWZkeOznqb3neqW7l9XeylAHvOjZcSssS5H9+X8+C4J
+hpOYLvnGGYtTOpsrCS9uGEK+TJppzTGyHCT0ZS7zrW0vNBlBa2x1KTWZaWPVBxM3EBwB7qSoReFkLNViTLkyg3iUIsCkV9eIK4VEDt3U0BHOuLc24qnujIej0WJi8kNDQZ2OtjfF2ZiXvLJMMDJ3+KhV1PCTbzH5sO2JuPDM2rmkqwtk8zDCkdZ+noZITWLcHVBCzIyRvYWjdMIGwStws9Hcn5PXh9K1Lem1/tIgVGzKGHV6zAQ1RN3p1lrOyCcGA2mDictYU53Fl7wDhSAeizKk8cQo93jSsX1czq3qaJMdxVHDrpzylCVt2CSan+QwUp+B9zWDGlwjawoVqCx1IbvLSGCdPZPKUwnxYOvP95HFL7IpGob6gdFLVb0J5YZ/9Zog2D0JtKFNGmSu/h4AvStj1w8VLxPv/fPHdEcJD7vM9g/uhpFaWf/KvbUApzY1zz3SPpt93RHj1oLp77VbzRryVV/4Mtc1UnX2Hrnk5Vwxt9AlZ3MuKDTN5oEsNGq1
 {
  "from": 26,
  "page": {
@@ -1221,6 +1221,35 @@ vE3/RDRWjdLrhqfuObW9YILuFevQEjiyImbpHq9Wn09lQsdk8xQOgQccZcZfGi8BdB9FhEws6s281rXi
       "load": 12842309,
       "size": 13059876,
       "sha": "333ad4ef501c13838b85dd7d66c127b43ea407386d564f4be037738918161ed9"
+     }
+    ]
+   }
+  },
+  {
+   "code": 65,
+   "name": "0.64.0",
+   "news": [
+    "Host and Join use far less memory",
+    "Host gone? The next player takes over",
+    "CRF rider help from 0 to 100",
+    "All driving help on one settings page",
+    "Copy crash report in Settings, About"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/65-windows-1.pck.gz",
+      "load": 268142,
+      "size": 309448,
+      "sha": "2a0d79aa2d057eb428425a44c0fdbd99849c7b5a03f565798c478afa1174e1d3"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/65-android-1.pck.gz",
+      "load": 268142,
+      "size": 309448,
+      "sha": "2a0d79aa2d057eb428425a44c0fdbd99849c7b5a03f565798c478afa1174e1d3"
      }
     ]
    }
