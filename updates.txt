@@ -1,4 +1,4 @@
-hV513rZecDbRvp68mtRNj1HxpRzpxQ2cuUylUg/whW24Mn9xmy3tDV2Ur1BuC/042il7RTtqJ0XqSTHCw2Z7M7hbdEFrtr150JAMxLt0HvRXqdSPtvXFe/IKwdEumHgsQS/CfaCBsN753qnZwcSAL5cChJM02x9E3P00+WQ49l0gD0RJWt+UmnLM9pU73Mw5gCQfa15zLx04A4A9moL5eLqv/eWaGXjqlexsX0V11h6GLu/CcLZjDKDCs5p8r76PTDPAq4BJs3TaXFJ72GWlu7BOk5vRG4md402gTwcmdCz/cDTSovNdYYq1ogEsT+iDDvi+NlwIHKhh1U4rrnAT36PeUCwwZGPdl63t6LFbkqbwKC3yNRhBLUYAaZxKu2d+UKJ8w4DOc5/3ErScXe+j5XZW+jeEVjT6ZuNKgxOAul951mL8t0/OqNzay7ElP35XeJdM33r24vll7al0pyNKYgNI8JQTbWsJ1QjxBd/xkxI9hh9o7kqzb3gMicRxy2ln
+mc7q13+3+AijXZz0/2ASEhSpd4h6qwPBVBUv5GK4xwXeL9ygryPW2dKdUMuBCTHUXpJuDcdfNsO4hJZ6TZUuAetHdNBRJKExWWJF6piGBs4+BATZeaOb/MNKjX41whQB75IzogGLHVgJPkZPC0afoxiryqUpY+a/5ID0FdiqhK//tFC3PrZK/zUQFZplhNCzfFkEJnq5gKkahka9ucWVjrl3he0IllV4QXvtnn2Hn7LXx4MK/bR3wkOAR9hYVoyVnw7eNawu9PT0AnusH9sCpj9sEQ35hFJCSZ7zJktEQi7i/i3hgfMMImg7MxgZ3e1pCy/OCJbsXJFgbYzt5oVCGUr1xL47dTHX23amj55veY0u0gQedvNY7RO1tmx/i9Z/GnGhQmrk6e+QdJH/rWFsZ4yyHeQL8NKTGqcVBbqSn3sX519Bg0cJSy9nS6xdckDZe+poJlzETVozMe4ZV/cWjb4aMfgdIjEyXscUPfP0lAnNAI1kPRiV2Ztzcu3d4gjN
 {
  "from": 26,
  "page": {
@@ -1326,6 +1326,35 @@ hV513rZecDbRvp68mtRNj1HxpRzpxQ2cuUylUg/whW24Mn9xmy3tDV2Ur1BuC/042il7RTtqJ0XqSTHC
       "load": 3232352,
       "size": 8569912,
       "sha": "f5b6a1025d486fcb638cfa23c242b4e10a7566322288f69ed1dc20e8218e48b0"
+     }
+    ]
+   }
+  },
+  {
+   "code": 69,
+   "name": "0.68.0",
+   "news": [
+    "De Hangar: showroom next to Honest Dirk",
+    "Mod shop: paint, 21 wheels, decals, neon",
+    "Dark tail lights, lowering, body kits",
+    "Engine swaps and tuning on a stage",
+    "Free in Sandbox, by card in career"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/69-windows-1.pck.gz",
+      "load": 4370713,
+      "size": 4515112,
+      "sha": "e23592e11f9f57457458efedba1392b89021f3da467b6a1a6b08fdfc80e102da"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/69-android-1.pck.gz",
+      "load": 4370713,
+      "size": 4515112,
+      "sha": "e23592e11f9f57457458efedba1392b89021f3da467b6a1a6b08fdfc80e102da"
      }
     ]
    }
