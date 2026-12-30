@@ -1,4 +1,4 @@
-j5MlAP6p+ZS1Hp176vPRhoGS0ByN5sm/f7u2K11EQzTASJeE3+CP3L3aroYY0AboHSjoeE5zvTyDypGXOuXNen21aZYRdZnkogF78+SyFctebXAAVkE9fEfE+rN7hL1fcBrDMB/U1sKoAXk1A9vk4oTTgza60r+gANX3E2ZWfzZB70mIttg2aAC6w0xJzLqBJ+9c2WsjQBmh52zMAT9wNW5BrrEv+pRrkdM8rdP6LBX3fOc39LqSt1lLDryzZzTCmIypFmUencbRc8kH7sjjfuQs5ZyfYAcT9tm6BNmkxq//8vGptuU465RU13nhDR0/oC9iuqTSNpWIq2i2n/LcCF9nNe6tfKJNvgaK23k54rcn0OM55NjADzrjC11pMC0hKUFKnJ7+5dbav+916hgg/ZtNKRnujvycPnZG6MD5KkVa41hd+KHQBZNa72dEx5i62ubNuK6s+5uVfm+v3S5/88IOlsY+CLK6QT+A5BrLok+2Aa7RJvJk7rxSIYU3ZXVl
+ToKdkZFMv+r5Q7yraiAMkaWArxwyN0qaWm5PVUZC20N3hMPyh+VN1JvLJ2TDBMV17jtk8I07eISbdg0EUIjXVYVOUKR0ylzHIkkK2EeawjsNO56SK8LVIriDHwq+guGiTi1AVyP6fk4FWswIK00ORLr3BZ7r1864kGDXWKnnUt3MoKfMTY8asywR7nuO3V8H4aCJoXfBYhGA8upep3VPL2nJVqPLawZPC0FvAsf53Y+Nr5OG8a6iAJXm/HW8HbtwN+UXxiPcJMKdENCP8ON5WQ9e7guARZhA46lHzK3hS2kI0munodDlgONF369hBDTcIRmsLYuerMNOw0llQgJV6zfhwUC/HnDF9XI4n+aIeqNGEDJGnUpawMrH0BAtUhtQGUXb7w+dl6avtcJelnZRWBAwOWDsPPF53znjsh6eaVy7/0cGiNEGhMTKY06uImJ+dHdNGSnizxJqquNzQiM+6QKLU4byxgJi5Ws2QCpvEyjmxlQw0H8LE3QlenTkRugj
 {
  "from": 26,
  "page": {
@@ -1276,6 +1276,31 @@ j5MlAP6p+ZS1Hp176vPRhoGS0ByN5sm/f7u2K11EQzTASJeE3+CP3L3aroYY0AboHSjoeE5zvTyDypGX
       "load": 71880,
       "size": 72532,
       "sha": "f39907a6c5488586f2e856ed4847fefc7a39a9b7ad2142c8c6e8ad020dae108e"
+     }
+    ]
+   }
+  },
+  {
+   "code": 67,
+   "name": "0.66.0",
+   "news": [
+    "No more getting stuck at kerbs on foot"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/67-windows-1.pck.gz",
+      "load": 105617,
+      "size": 105880,
+      "sha": "6cabf616316144703944655609ec7d407372e79a2b0ace815325e654f7afaa34"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/67-android-1.pck.gz",
+      "load": 105617,
+      "size": 105880,
+      "sha": "6cabf616316144703944655609ec7d407372e79a2b0ace815325e654f7afaa34"
      }
     ]
    }
