@@ -1,4 +1,4 @@
-uw1hQDKQDy3sJzIAW9JWlF8HMSK8OaI8f3st6sLLJJ9RhnGgNQ/DuzdwOrbkoAFGRXrLB38B2z8kXCXSPBUhiXTedEorwR6CDNKNo9wxtN03JeJYGoD3Jrnf9QtOIGn/xmvIosioxRw/qJoutLbLIyRUEjcBthTuRQvKSu6chym853TulvJojrhUnOvlQ7uj9fQwm5AM17TqXwAmNWcOuA5ks2m7e8aqyy2nUNheavJtoHXpYxWg5lX2ms0FO/LtqO38ATCNdZ58ZOOsDY2XaTQDP25KNVtkGu+Ta8C+xvivBSz60hk15XKWSFxGuwDSyhD51yJlkwhkpUFk1p1joveOWl3OfU8CYgd2aaqDtwkQzJ9uEl6t0vxm6YyTu/MwIbtudRbDl62xrC2yAEJ0QEtYxw6Pgt92iHipXioHc4QE9tHyZWgAc0uq7MPz/GUzb/rlqTzP8sWNfgDCjxTua6loaqPJDuGsbqjsWMFX3KtIfCrR+hoT6DA4ukOKdBGi
+qfF+RSm2I0/okm/akegj3LXdwBocKWsD7zGiiUZ8VXPY4J04JZoF0sQRsNXuxrySD7zhg09D4bWL8H0BZkr3a1bknlMmWSJtiD8KT1pFQ70SbLbSxRyxv+1XstEMuKj3DzRNcnkz9WEFGIR+qKSDnHS6MNyFZ4TdzqSV8XAoUgQpL22tmH/sxwlUH+b+qIoC9cyu/Xg/hDSLy4OdBEhBmJ5joIJRbVJP22pr9r/y209OZUKD8inlZ8K3vSXPJm7Zoi0Lk+FB89ZxHIVWtXCMoiPruA1H8Gb4E/otnFv97MsiaI8z42nZaE4tP99qxJltphjK5696HIc16kAL3XikMf4ARX0J2SZGXyyLTCOX/5KHnI0wkzN9Bnnfr0dr5bn9RK4bwhnA/6uYPUZ3IW3SbSP8QykdjNnr5It83g59xcwtR/iF2mKvpztnsyAi8ywNbr2IYCElYIHBZILiCsez39VjHn2eaPb84uLW+9zbV17VdVoP5w/wlQFOfGvBQqdj
 {
  "from": 26,
  "page": {
@@ -1669,6 +1669,33 @@ uw1hQDKQDy3sJzIAW9JWlF8HMSK8OaI8f3st6sLLJJ9RhnGgNQ/DuzdwOrbkoAFGRXrLB38B2z8kXCXS
       "load": 452707,
       "size": 516704,
       "sha": "0a188cba9fa63c9ff96606407f60bad0755ab93ac33ee2e1d96e070a1d21a3a7"
+     }
+    ]
+   }
+  },
+  {
+   "code": 82,
+   "name": "0.81.0",
+   "news": [
+    "Saved cars have their own aisle in De Hangar",
+    "Wheels no longer vanish in De Hangar",
+    "New updates show in the pause menu too"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/82-windows-1.pck.gz",
+      "load": 125298,
+      "size": 127796,
+      "sha": "beb2d94d39e4dbc9f0e5c002c3d759ef363696d3b236f2c771ccf496cd0a79f5"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/82-android-1.pck.gz",
+      "load": 125298,
+      "size": 127796,
+      "sha": "beb2d94d39e4dbc9f0e5c002c3d759ef363696d3b236f2c771ccf496cd0a79f5"
      }
     ]
    }
