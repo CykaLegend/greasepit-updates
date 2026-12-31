@@ -1,4 +1,4 @@
-SASImes8tstr+hjMyZMEbo10LbazUeZwRWjwvvZkgzTv9md/Zhs5IZijF+hCxHvUlCOWhCMkwzJJ3159R3G9FHbILVVTyuGu00LCKDso8Wz9rbIu86QrtGFanoUGEC9bttdsd5jNAtVWA9jEidRsZvv7Raxws2UXRCgWpvtkrvOW8J8c/nMdGa0VO/Fo9R0FAMJO9+vEYMXtIgr+PmcnOOXG41zHLI+HmorMj+JVCNsdvg5ku4k4OgK/YXoK42xXTPB+a009iNATDPf8QLDDmRoySkZUMT7UgqZoT9VKlcOuprkAx+Z4W0y8JF0HnjXn3p05sl1pL2SRX0f7IGhlD+AStZuwwWICFr0NASHAz6AOMRSF9+disY99ecjt4LXyo7oXyFmEMIh8CJ1jv+f3TkEI4kQXFzsYXX1pS+pRtli8FHBlKymPSwxckQnPNbMo2xhgEVUbwck4KG4159k2q9OYjroo+hwSDfv4J3VUuvuU+n2oL3baRxCgmKioGesD
+uw1hQDKQDy3sJzIAW9JWlF8HMSK8OaI8f3st6sLLJJ9RhnGgNQ/DuzdwOrbkoAFGRXrLB38B2z8kXCXSPBUhiXTedEorwR6CDNKNo9wxtN03JeJYGoD3Jrnf9QtOIGn/xmvIosioxRw/qJoutLbLIyRUEjcBthTuRQvKSu6chym853TulvJojrhUnOvlQ7uj9fQwm5AM17TqXwAmNWcOuA5ks2m7e8aqyy2nUNheavJtoHXpYxWg5lX2ms0FO/LtqO38ATCNdZ58ZOOsDY2XaTQDP25KNVtkGu+Ta8C+xvivBSz60hk15XKWSFxGuwDSyhD51yJlkwhkpUFk1p1joveOWl3OfU8CYgd2aaqDtwkQzJ9uEl6t0vxm6YyTu/MwIbtudRbDl62xrC2yAEJ0QEtYxw6Pgt92iHipXioHc4QE9tHyZWgAc0uq7MPz/GUzb/rlqTzP8sWNfgDCjxTua6loaqPJDuGsbqjsWMFX3KtIfCrR+hoT6DA4ukOKdBGi
 {
  "from": 26,
  "page": {
@@ -1644,6 +1644,31 @@ SASImes8tstr+hjMyZMEbo10LbazUeZwRWjwvvZkgzTv9md/Zhs5IZijF+hCxHvUlCOWhCMkwzJJ3159
       "load": 6699534,
       "size": 16294304,
       "sha": "34ac2ee695ff3537c2e4594b89392039a0c0489e356db3debb232216079a1aa7"
+     }
+    ]
+   }
+  },
+  {
+   "code": 81,
+   "name": "0.80.0",
+   "news": [
+    "Rougher V10 sound for the Gallardo"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/81-windows-1.pck.gz",
+      "load": 452707,
+      "size": 516704,
+      "sha": "0a188cba9fa63c9ff96606407f60bad0755ab93ac33ee2e1d96e070a1d21a3a7"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/81-android-1.pck.gz",
+      "load": 452707,
+      "size": 516704,
+      "sha": "0a188cba9fa63c9ff96606407f60bad0755ab93ac33ee2e1d96e070a1d21a3a7"
      }
     ]
    }
