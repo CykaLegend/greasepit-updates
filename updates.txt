@@ -1,4 +1,4 @@
-ruahG+QKVHQ5F8wrcyJBuTjQS0jlrsqNRJO6R3jO7nCTKYwV1NYVN0zjGMaTqaleX6OfytlVaGEB6eCZuEhH4Jpu9wKyK0OCJqTDhIL5jnaWfB0asP5ir0+hpl1mTyrv4LWnJ4llzIRn8gU0iMmlZTU+Ta3wdC6bo5ocSAVsJlLc9bK/h9AR9mSeFwcVGj+FmFOp1UQffHGB01XjORYJ04J3UxNZ5W4UKYqKbKPN4z2jvvbJ3QQ1zQCaC2Zel+qRt8qdjsysuRfRTZ6mWFz4HQHOYvo7Dk0uLUfG/Gi46bigsNwtWtH4qWxaKg/coRipB2i3G8vcP7ST6GBIXjVYjJusqv+i2rWdcKChkgf3IDlh5QDEDKbkOt8JWnV+uoJcN72rB2Z/6akcjSh0w20yLmJ/AvSj1piR1eLNGlZjNMd10XPYjjC3gpamlq/3Y1yyImR/wPMfE6KLVOTBmsI1WgloNFNjC7uJNIhybr03Ze2mgIKu1iBY9hzVaAu+UR4s
+tf3QUTkpuqczIW13AmEFFAIL/UMQwI1nCsDj9MyHwDa7tgHji/anrsu/ujaSBZ4+vdT5XLiOTpVLMH1VCbO7Xu/iRZSXdynotkFDJKtYmoiWkmGfXyeWUwXmc85HdQjIfrlr1Mzq/JlAr8/Xji6XzNf5ZM3+4U06Gh5YcMw0Txkb9uHKuNhMYL4TP8mpCCzAvE7/67pwyfpWhJcYwCk6zICfFGRuzny5fE3xkibXGhdQ3TghrDH4GL9AYnA7FuMxRnCAYpwOph3okfM/9Yn77HtpqO/K/TavIXHM/Kvo9eRyuoxS1TT2ahSClbwLbBClTLQxa1cv7ihPbNcK0ji0ck8HoXSSc2aj1t/AVU98z3ieR8xzLnDLEnhq0/UMT6VlUQnUppIpNo3UHzmXEdmXEn465tbkITb4R6TYCLwM2NJuEf3eReQrAcUoB75xCGwjmtY4kZZ8vBiWgEqoFY4751uTakLAl2HSCo1NeBIdMcEBOgSFoxrLcHEmBzAexpSp
 {
  "from": 26,
  "page": {
@@ -1409,6 +1409,35 @@ ruahG+QKVHQ5F8wrcyJBuTjQS0jlrsqNRJO6R3jO7nCTKYwV1NYVN0zjGMaTqaleX6OfytlVaGEB6eCZ
       "load": 67089,
       "size": 69436,
       "sha": "2e4930e83e3b65822cbc05e154de91816f369b4e6bcb36b2d8ae7665e12fc789"
+     }
+    ]
+   }
+  },
+  {
+   "code": 72,
+   "name": "0.71.0",
+   "news": [
+    "Your own cameras: distance, height, view",
+    "Look round with a finger while driving",
+    "Speed feel from your own start speed",
+    "16 original Mercedes wheels in De Hangar",
+    "Real AMG parts on C 63, 507 and E 63"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/72-windows-1.pck.gz",
+      "load": 12473541,
+      "size": 12805904,
+      "sha": "7929c2ce4df9b806db3fe7841b2ed1f6852df7bcf2fb869e8ab14b06f5836dfb"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/72-android-1.pck.gz",
+      "load": 12473541,
+      "size": 12805904,
+      "sha": "7929c2ce4df9b806db3fe7841b2ed1f6852df7bcf2fb869e8ab14b06f5836dfb"
      }
     ]
    }
