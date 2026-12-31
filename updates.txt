@@ -1,4 +1,4 @@
-18zbRWSrS2qbX2MrpAtSOaoNtYjccCgfqe6KQ+Pr9OxOvvMrYfmhGREXF0HSql8NoTX8p9Rb9mpki7ONo2DySffeOZXdjsCcuChS8X59R23w23EJufL/ZR2F6YFL1583/xQZYA2bzbPaU3KRYSdxNS6SX4zwBX63C0a5qfI0KIp5k3zE9WNqr//Ff5QLQcWI3Tfo591EuLDr9dzsu7fAloMTe5NxctVrt/V6qU44q1dqQxgorSIqIIv4CdxDViLSSRtEZsQ1zs5rUESMpKLfP1f7EzmyqEIQ0SbcyqQw1LqE+QBodcPm9bKSSb646KZhuuWFFcIeS842V7MXshMPvUrDxeZv6xFtAESpdF7fbLoo11jlVkw/UHbiQrO+VnqzWKnXor8/TF1ejVXOMp9OUaG5aBQTf286K0YeI1XJcGBZC8HUWPJF+ouQYi+SrG/XWEZmHu7VorqUJWC41jHVOuB4bekJ+6eSdYNk/NjcXXeX1aPWL3wBKQY4SFn8ILjs
+O8P21r/kX+og+SwK3PwvKcp+xPbKEq0hPB1twHycWwUS8ELGT2p67bd5FwJV/W9clWBYSmSzHzjb3K8hzHSL8CZIi8RL04Pd2mrOhklGpdJwJTRufQH9eMoVnOx3LUMlYwzEiECmagyBhCAhY3H3EYI6VcqcjNcFoYxoos66hnraona2PbMDx711fb6t67Fz7gI9yA0/ocigPZ33v+24+NXjyCd2H303O6yEhrqWUe+SEvZlPipmxXjoiXrWYAardgcz+aLVJpPDEUrCV3aJAzvgfvDwxKL3rZFF+deT50c+9hG8LgMk3MhWLgF66/YgfwO0fdI/x0rRgXb5Hi6I6QrTsa2du/PFb2U8bilxWewEO0a5PUy4DUzaGbkhKmaORmPP5uuFPBozj8mjUMkKRxj55nPdyA/S9zQbV37nONcvbkR9ZHEODIm0HzPh2HCxqMeYu5YoNti2UjYxv4Fg3Sg+Ll1bEYMRLwmNvNCOMDF4mxoGoCj0Sb6JaL2JWW1a
 {
  "from": 26,
  "page": {
@@ -1751,6 +1751,32 @@
       "load": 20209542,
       "size": 63915932,
       "sha": "17b3596a45d363ae17c46571c988c7406e32ff2e9939368a14bcadcbc29c3c4f"
+     }
+    ]
+   }
+  },
+  {
+   "code": 85,
+   "name": "0.84.0",
+   "news": [
+    "Traffic cars move when you hit them",
+    "Dark, black and white screen after a crash"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/85-windows-1.pck.gz",
+      "load": 219788,
+      "size": 298424,
+      "sha": "034859dbbbba36a540745016a51896864fc849fb114f9eaf04c9c6ea0dc07161"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/85-android-1.pck.gz",
+      "load": 219788,
+      "size": 298424,
+      "sha": "034859dbbbba36a540745016a51896864fc849fb114f9eaf04c9c6ea0dc07161"
      }
     ]
    }
