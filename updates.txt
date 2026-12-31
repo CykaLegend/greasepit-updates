@@ -1,4 +1,4 @@
-UEU5Fg/AxM/Ek3sUzJyR0SUciK89g71ViEtoUhMPrFABo37FcugE4bmXmk43GrG3CRokRoCdvxr3ECullc0eHOgdl+mUf+f4C4YDU5eVJ0XQLCoOzNSllQRP+loG3clwYajKBsSohixOtjwoy0oVbIDB7MGnmW+AxC5XMv06KovBRgFiWDBi8voZJGr1JW/0gqMyUwEvIjzn0A5Nq2XA3A0kwqj18jctt9Y/6NQmKhg6rIiFhFG7Lef3LS2lmvj71ev5I4S+P/09TskZNzjupWv6sAX6cDSLXm4Ow7Xp51Kjze0CyWzbuTMYoYvnkVSP6HvsMnd48YihoCcLwxBKDRxQcbarEtUk1bE5/O7YpYFy8rWfh8HLkBuJ0t/zH2CqdUl/ps8fGzPeI6Svwy7VnoXd9c+HjN/P20rziKBqs37x3afL9AgutlYBDMKOLyDcowSh4lb5cRANxnN3oB0EhNbGtOBvPoPXkiytYeicDW6bM7qrKmP/IljODdxdpG/p
+adEIz2yRzi3bR9j4KACjHiOriY6bew03/Acfx+dqJyxO4rbkK7af/NdKuMU4lIF94bvQe4UDgsee0TLYtgBpyNhVdH/Csfbi7Q52iUjrb994ayzQAxBYTB4irPTh5y0kn8V8sHqDlAlQh9IYJ0OgtTVOc8KZVk5BrNkyi8wYOJS8eGf4AlC48ErF9mJW5R1pGfFZOoVs6xlXSWew71gGqYz4oWkEFxXVnSPwQXxzMY9C5MID0W7HtLJg5wkMgpvfk4TjOu64I256k4xrWA1Wb1vU7x2y867PBIJe0dV7ZEWF+/uXplk3B3dJkcwR68xJV3VmVO0PPHfruApeI3AQYB6vCn80YEMSGDkNdmPDlpYozVYfro6A/6MzJteKxC18n74bbgCE1xi1W2bX+YWZ0hEc7vwXlBq0Kh9RIsd1pT3gBtuBkUqVHI2PZkEvxHZe96l02nbBpCasHb/68O7yTUFjajRyf5RRpsb7kX2zsOksg/18mwCoE0HM51K5++nX
 {
  "from": 26,
  "page": {
@@ -1489,6 +1489,33 @@ UEU5Fg/AxM/Ek3sUzJyR0SUciK89g71ViEtoUhMPrFABo37FcugE4bmXmk43GrG3CRokRoCdvxr3ECul
       "load": 6858332,
       "size": 16416856,
       "sha": "edc531d0a4485de4b75d41b7932d02b5b1c9d3a159a0b84897f7c72f0bf74d8d"
+     }
+    ]
+   }
+  },
+  {
+   "code": 75,
+   "name": "0.74.0",
+   "news": [
+    "Build your E46 into an M3, CSL or GTR",
+    "New car: Mercedes C 63 AMG Coupe",
+    "Parked cars show their real version"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/75-windows-1.pck.gz",
+      "load": 28544942,
+      "size": 49501288,
+      "sha": "25977678d88865a3c42a0d893b3266ddd661f5d1d9e7c86fd377800bd06f861e"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/75-android-1.pck.gz",
+      "load": 27368652,
+      "size": 41571568,
+      "sha": "802b5ab32e292d13fae33f61e36409a9cf9be449cf6d880d771dbcaf1590ce47"
      }
     ]
    }
