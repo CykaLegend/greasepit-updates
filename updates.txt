@@ -1,4 +1,4 @@
-qfF+RSm2I0/okm/akegj3LXdwBocKWsD7zGiiUZ8VXPY4J04JZoF0sQRsNXuxrySD7zhg09D4bWL8H0BZkr3a1bknlMmWSJtiD8KT1pFQ70SbLbSxRyxv+1XstEMuKj3DzRNcnkz9WEFGIR+qKSDnHS6MNyFZ4TdzqSV8XAoUgQpL22tmH/sxwlUH+b+qIoC9cyu/Xg/hDSLy4OdBEhBmJ5joIJRbVJP22pr9r/y209OZUKD8inlZ8K3vSXPJm7Zoi0Lk+FB89ZxHIVWtXCMoiPruA1H8Gb4E/otnFv97MsiaI8z42nZaE4tP99qxJltphjK5696HIc16kAL3XikMf4ARX0J2SZGXyyLTCOX/5KHnI0wkzN9Bnnfr0dr5bn9RK4bwhnA/6uYPUZ3IW3SbSP8QykdjNnr5It83g59xcwtR/iF2mKvpztnsyAi8ywNbr2IYCElYIHBZILiCsez39VjHn2eaPb84uLW+9zbV17VdVoP5w/wlQFOfGvBQqdj
+fPz6xx4I2Ix+VGxXveVlKBMZykUEoC74yH0MC+TE/QL3HFzl3t9EvLKdYAj4/9HcfLj9aVm/b4iCXhIbyCxiZLA5Fq/Ass+5CaIw4HMS2C2y47q512vvm34O3yic5ihcnwcvDZbVNIMRSeZEO33m0ShvodGNvvAs4Ee767ngSHJwrdYZ67n8YV3gZqrwbDS8CqgTj5eOGzxsOgS15HMdkhdFsWik1PMK8c5Mk3JIWGdhx62Bv7B1mUW+dqidZZhZnfIH7ZRBVMD6HV8877NRcOR6yPk+hdAIFwW4R5z790/ZOiE/OfbIy4SInlkrZVbDCFAMiOMAKCofrqcTRoe0vsPN2sKSKPjrA9SPm6o+MnOtQ49nApbTEZhjjD73ggel6FGedCE3KMbwAEdUOgQ5DGH3PA8kkkekCphEzUVj8YqlC9JtegS8Mu6LZ7B7aYU58fE+O0E39LY1PJzrp9NTXTaYCmZWP8VG0ji8qpsKwgG0WkaXHMTAY90Ke7D/sixk
 {
  "from": 26,
  "page": {
@@ -1696,6 +1696,34 @@ qfF+RSm2I0/okm/akegj3LXdwBocKWsD7zGiiUZ8VXPY4J04JZoF0sQRsNXuxrySD7zhg09D4bWL8H0B
       "load": 125298,
       "size": 127796,
       "sha": "beb2d94d39e4dbc9f0e5c002c3d759ef363696d3b236f2c771ccf496cd0a79f5"
+     }
+    ]
+   }
+  },
+  {
+   "code": 83,
+   "name": "0.82.0",
+   "news": [
+    "Foody has its outside wall back",
+    "No more sky seen from the small rooms",
+    "Kitchen table out of the way of the door",
+    "No black patches on Foody's floors"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/83-windows-1.pck.gz",
+      "load": 14299006,
+      "size": 14466248,
+      "sha": "3a713b05c2e7de658ec7773de7c608abb754a0ab1cb640877f6b909f11d0da4a"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/83-android-1.pck.gz",
+      "load": 14299006,
+      "size": 14466248,
+      "sha": "3a713b05c2e7de658ec7773de7c608abb754a0ab1cb640877f6b909f11d0da4a"
      }
     ]
    }
