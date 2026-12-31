@@ -1,4 +1,4 @@
-cvguFA79qyViMq5YTwhu0vfIBcUzM5um/4Q3srAx8lDuzTOjAVxBuytk6omnl3OhraYrdoX11yLVlz8UnRRPFuo3qPbXhkq6Ol4xgDubDLCtEVOOK9fmpGxlbQxwr9xJsmPFNTLTW/RZYgPDsCVFLn+3CXvDmRiokAyCIy9LFxoEW0qfsV9GR51wcJ0qFIszTHHXCAAnTxon1flxxk4g+LHvns+8sPGG3n9Ep/GksjP9RIdRlVgJ3FDYwrLfoBJd4dc6BGUXTd4IRvommemiX0e1ybL7f30FyBRYqLGoU1n8XLGrTahy8X5H2Ot8kOpIyT3C0f2lyMMzilbvti9u3qLTnh0UyizN346JtI85UecE6Hgp/OUa+I05Mk+RSf+FUkuJgOzmWZUYGrRCSnDgk6LQuEMfn9K0Cfh9WJS0RfFH+M7APlJWNNcE0Uukn5fg6ZcRMLsAQ4GMX4Nzdl0/uo00e0aAE15749qHJzeUcuyJIxgMU725VNhfxBpbU0X8
+Jy6KOnxPA/2MiawGqk9xLO7y57Qapfs7JhjIpJGNGzpvy/2t/ir78tQHj+/ZQV/hmCnOfZPTtm71Ta4hlJaT/k8mxp9LHCMysd5X0NRhRx93Vwz5gObKRjim4dctVMiAtvLKLkBgHVVn59aIRyOwURpC3JkvCJuyIi6xU4MVoZT/00yYC8odKxPA8ycNBpj+UJwM80Bgj0tmPGrPX0XlpievbE1P1fX0gAjCC/isTjLPYi0cINWUjCxmJHJNB4fQKwfMT2SU3F43rMqC9ToeNEIzxfoc6VNKhGP17x9MoO6ofNPX3MAvZuA93fnWm6GYmDMylHn1s4u4EeBS4jtl0xYEzb4rEr8gtmg/FLPEgYDUege0LjpkMqJIYnyRxWVTPSIQc3OjcIM0TgmJLADjqBqlUgjSO4Z+HwygPOdqoVoKzNc1YPpBE8yvm083hynBgpz51vRq7xFI+RO30AxmL7ZsLa9eRhvk2P1ld5MsnwQ1C59TMmjJqynlI4a+6lV4
 {
  "from": 26,
  "page": {
@@ -1593,6 +1593,31 @@ cvguFA79qyViMq5YTwhu0vfIBcUzM5um/4Q3srAx8lDuzTOjAVxBuytk6omnl3OhraYrdoX11yLVlz8U
       "load": 22931646,
       "size": 33025656,
       "sha": "c3191586021948c8a7fc5ba24bad8d09880bf0a2cc484207f033813ffaa9fff1"
+     }
+    ]
+   }
+  },
+  {
+   "code": 79,
+   "name": "0.78.0",
+   "news": [
+    "New car: Mercedes SLK 55 AMG"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/79-windows-1.pck.gz",
+      "load": 6108002,
+      "size": 15740032,
+      "sha": "d3ec115bb9156bbeef34c03f598c9faa6af4d0603e9568ea1737caa2f0931166"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/79-android-1.pck.gz",
+      "load": 6166571,
+      "size": 15740032,
+      "sha": "7451c1c7db33c40db7a9379107f57ad32003b67457f761a0090e9b800299f9ac"
      }
     ]
    }
