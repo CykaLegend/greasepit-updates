@@ -1,4 +1,4 @@
-O8P21r/kX+og+SwK3PwvKcp+xPbKEq0hPB1twHycWwUS8ELGT2p67bd5FwJV/W9clWBYSmSzHzjb3K8hzHSL8CZIi8RL04Pd2mrOhklGpdJwJTRufQH9eMoVnOx3LUMlYwzEiECmagyBhCAhY3H3EYI6VcqcjNcFoYxoos66hnraona2PbMDx711fb6t67Fz7gI9yA0/ocigPZ33v+24+NXjyCd2H303O6yEhrqWUe+SEvZlPipmxXjoiXrWYAardgcz+aLVJpPDEUrCV3aJAzvgfvDwxKL3rZFF+deT50c+9hG8LgMk3MhWLgF66/YgfwO0fdI/x0rRgXb5Hi6I6QrTsa2du/PFb2U8bilxWewEO0a5PUy4DUzaGbkhKmaORmPP5uuFPBozj8mjUMkKRxj55nPdyA/S9zQbV37nONcvbkR9ZHEODIm0HzPh2HCxqMeYu5YoNti2UjYxv4Fg3Sg+Ll1bEYMRLwmNvNCOMDF4mxoGoCj0Sb6JaL2JWW1a
+EWoWzVblB/LXrYa6dyynhxSjzlGbEPHIMDWTgC1m4U6e8TfsICP8q+BNeYOKxMJcr+PM0XBfMLfXZGfug6n6N7eZItjBG030XE4wkl1Jhznftg+TitO8zMv90zSdFt1rcczmf3EGy7Ixj5AZs/CeOcPLvNqPaq75Vh73Br4i0QuZLIVHF60fmGEj+x3lKPgyqMjPofMwRjiWlQEdHxY4Fcd0AwUWajfnuMZUruIAktNrYUB4dkbnPUSBzo0GimhyRLmmNSIpJkyi4vX6Bys5bBjNDW6HswjO9QHOjHATXt0imSWqsEfmh50XFKGsw+TtovA7nGY/ToO7zXfe/1D2npbMHMAxBUagWea6YjFtS1PpL+ZDwYvT+QrHCjzV3DaAJZIcjdusAhL462JzLCd+2eLY3fuQaak8dB2L7nDc5tblIb9u6LqljhouCA5JSPZmirU5bKfV7zrXEQYPDvR8GbqxstQPfJzSqNJBo0PDZ5SKRVV/VvK2XQDAps1B+BOj
 {
  "from": 26,
  "page": {
@@ -1777,6 +1777,33 @@ O8P21r/kX+og+SwK3PwvKcp+xPbKEq0hPB1twHycWwUS8ELGT2p67bd5FwJV/W9clWBYSmSzHzjb3K8h
       "load": 219788,
       "size": 298424,
       "sha": "034859dbbbba36a540745016a51896864fc849fb114f9eaf04c9c6ea0dc07161"
+     }
+    ]
+   }
+  },
+  {
+   "code": 86,
+   "name": "0.85.0",
+   "news": [
+    "New: Ferrari F355, closed, GTS and Spider",
+    "Loan prices at Honest Dirk fit again",
+    "Fixed: swapping cars near loose traffic"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/86-windows-1.pck.gz",
+      "load": 16596780,
+      "size": 39243600,
+      "sha": "7d19a6bda617dc4b3c13f4119d72d0969b9b520a8370fe69852ea21ad06d1305"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/86-android-1.pck.gz",
+      "load": 16733343,
+      "size": 39243600,
+      "sha": "0cbff0162bec23d0cc4b4d6a5ba456865d47eefdedbc330bd746538d4784ed3f"
      }
     ]
    }
