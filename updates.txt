@@ -1,4 +1,4 @@
-f14zZP8iA3dnv8VeNRdXYArZBVa9RToGTOjFIDL9hMMlxaPanOr8RFvx4NfthKUl3TWkUnD1CS+Cf/lr+qzxXaBTO0zR6U7I4Plz25fZIzEg8Ix6NJOF1qZaLfGhvp5PcXgdOKvAfHlBPcu4NpQR8mpb76t028D4Ez3UaMR0rTEdfHTj58JXqmOjuxoV7aUW0ZxhEFUyzOKYB1m3d+k955FZNQqpqoCx36SBS/PslM5tkYnMPJ65oVPzKOiEgQM/Hp5wBTyb8Gpogi2t+pU0kGDE3cUGBaWrky8m2Me5MDe9mARu2m4mSqAQGmkI/kfv2ej2B21jNio6bLvnBvH5QL4HfbB5rsJz6S+i9mrALQGhtGV8YuHz21GyZF0NktvbwsgYtiYpx2DKWSO/Q+ROTopEx+tF3g8wnQMGpFZWZaGJ1E+0XMoXkHbgXENVqBIVWsxJw4R1GEHgiSaSqkwPEpAA7dwQ0czcuSaSRl0xsO9DH+DXnSvTUbBJpkJXtWD6
+eXPH9jRV5tHPjXTW3/ECXcQArlxVaSJl8HNVT+wggx85xGe12Q1o7Amp3lBCfbd4S8dqzINpE3f3Lg0YNoK4VGbZDzuJvSH2ISlSAv0oOhS1VxhwoSAvCRcMgIy8GBv7vtusvwQdwpQoy3BPkeryj3XxeeXbzmFJPwCeCZvzOwXO7UReMJvKkIbn2pPtbwISMkLC30AUGuZE7jtKXac4Ei8J5kGge9ZxQ6CVICInWmV5v+Rr3Rks5Fh3/wL8R3bK8E+Q0oH4Onr8G9mBxsupi5VOEUneL+Zwf/mOKRNrui2MAi26ybUj/MglCzmSQ2X83qtXoZrgsRNE71SyWT96XV557sfOSiIz2fyRbCGo27yQZkv6YDDEaYs0lvXHO6xZEuO1e9aTXLFJZZmRM1hKVgH5mxIj3e41xwE+nmEJVzyVCMe4KchnTFZ+bCcni7Q8hhGZz2iJVSenJTQwaH08QcYBHRIWtk3bwvdvcFhI9D3lyc7Etv7hftO3OtSpM2tw
 {
  "from": 26,
  "page": {
@@ -1542,6 +1542,32 @@ f14zZP8iA3dnv8VeNRdXYArZBVa9RToGTOjFIDL9hMMlxaPanOr8RFvx4NfthKUl3TWkUnD1CS+Cf/lr
       "load": 15067299,
       "size": 24111020,
       "sha": "1d15da90edb8b67c6cf83448b76da1a610f8c032b5e42773b67d0f8bb4b989bb"
+     }
+    ]
+   }
+  },
+  {
+   "code": 77,
+   "name": "0.76.0",
+   "news": [
+    "New car: Mercedes E 55 AMG Kompressor",
+    "Its own supercharged V8 sound"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/77-windows-1.pck.gz",
+      "load": 23130126,
+      "size": 51546204,
+      "sha": "7026519af7dce5eadff7faf81a7a97df5afcf4c17f154ee93d346eddcbc67848"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/77-android-1.pck.gz",
+      "load": 19680199,
+      "size": 29634580,
+      "sha": "9ad3ed55b4458051c5017eaaddaa75905c30a6b62195c53673465a5cb862cbef"
      }
     ]
    }
