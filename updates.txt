@@ -1,4 +1,4 @@
-eXPH9jRV5tHPjXTW3/ECXcQArlxVaSJl8HNVT+wggx85xGe12Q1o7Amp3lBCfbd4S8dqzINpE3f3Lg0YNoK4VGbZDzuJvSH2ISlSAv0oOhS1VxhwoSAvCRcMgIy8GBv7vtusvwQdwpQoy3BPkeryj3XxeeXbzmFJPwCeCZvzOwXO7UReMJvKkIbn2pPtbwISMkLC30AUGuZE7jtKXac4Ei8J5kGge9ZxQ6CVICInWmV5v+Rr3Rks5Fh3/wL8R3bK8E+Q0oH4Onr8G9mBxsupi5VOEUneL+Zwf/mOKRNrui2MAi26ybUj/MglCzmSQ2X83qtXoZrgsRNE71SyWT96XV557sfOSiIz2fyRbCGo27yQZkv6YDDEaYs0lvXHO6xZEuO1e9aTXLFJZZmRM1hKVgH5mxIj3e41xwE+nmEJVzyVCMe4KchnTFZ+bCcni7Q8hhGZz2iJVSenJTQwaH08QcYBHRIWtk3bwvdvcFhI9D3lyc7Etv7hftO3OtSpM2tw
+cvguFA79qyViMq5YTwhu0vfIBcUzM5um/4Q3srAx8lDuzTOjAVxBuytk6omnl3OhraYrdoX11yLVlz8UnRRPFuo3qPbXhkq6Ol4xgDubDLCtEVOOK9fmpGxlbQxwr9xJsmPFNTLTW/RZYgPDsCVFLn+3CXvDmRiokAyCIy9LFxoEW0qfsV9GR51wcJ0qFIszTHHXCAAnTxon1flxxk4g+LHvns+8sPGG3n9Ep/GksjP9RIdRlVgJ3FDYwrLfoBJd4dc6BGUXTd4IRvommemiX0e1ybL7f30FyBRYqLGoU1n8XLGrTahy8X5H2Ot8kOpIyT3C0f2lyMMzilbvti9u3qLTnh0UyizN346JtI85UecE6Hgp/OUa+I05Mk+RSf+FUkuJgOzmWZUYGrRCSnDgk6LQuEMfn9K0Cfh9WJS0RfFH+M7APlJWNNcE0Uukn5fg6ZcRMLsAQ4GMX4Nzdl0/uo00e0aAE15749qHJzeUcuyJIxgMU725VNhfxBpbU0X8
 {
  "from": 26,
  "page": {
@@ -1568,6 +1568,31 @@ eXPH9jRV5tHPjXTW3/ECXcQArlxVaSJl8HNVT+wggx85xGe12Q1o7Amp3lBCfbd4S8dqzINpE3f3Lg0Y
       "load": 19680199,
       "size": 29634580,
       "sha": "9ad3ed55b4458051c5017eaaddaa75905c30a6b62195c53673465a5cb862cbef"
+     }
+    ]
+   }
+  },
+  {
+   "code": 78,
+   "name": "0.77.0",
+   "news": [
+    "New car: Mercedes SL 55 AMG"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/78-windows-1.pck.gz",
+      "load": 27364996,
+      "size": 61468668,
+      "sha": "58641f2da8674bbf8821386057a68a34dc46c5fd8ccdf3770435e08f5cff8405"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/78-android-1.pck.gz",
+      "load": 22931646,
+      "size": 33025656,
+      "sha": "c3191586021948c8a7fc5ba24bad8d09880bf0a2cc484207f033813ffaa9fff1"
      }
     ]
    }
