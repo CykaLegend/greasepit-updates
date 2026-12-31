@@ -1,4 +1,4 @@
-adEIz2yRzi3bR9j4KACjHiOriY6bew03/Acfx+dqJyxO4rbkK7af/NdKuMU4lIF94bvQe4UDgsee0TLYtgBpyNhVdH/Csfbi7Q52iUjrb994ayzQAxBYTB4irPTh5y0kn8V8sHqDlAlQh9IYJ0OgtTVOc8KZVk5BrNkyi8wYOJS8eGf4AlC48ErF9mJW5R1pGfFZOoVs6xlXSWew71gGqYz4oWkEFxXVnSPwQXxzMY9C5MID0W7HtLJg5wkMgpvfk4TjOu64I256k4xrWA1Wb1vU7x2y867PBIJe0dV7ZEWF+/uXplk3B3dJkcwR68xJV3VmVO0PPHfruApeI3AQYB6vCn80YEMSGDkNdmPDlpYozVYfro6A/6MzJteKxC18n74bbgCE1xi1W2bX+YWZ0hEc7vwXlBq0Kh9RIsd1pT3gBtuBkUqVHI2PZkEvxHZe96l02nbBpCasHb/68O7yTUFjajRyf5RRpsb7kX2zsOksg/18mwCoE0HM51K5++nX
+f14zZP8iA3dnv8VeNRdXYArZBVa9RToGTOjFIDL9hMMlxaPanOr8RFvx4NfthKUl3TWkUnD1CS+Cf/lr+qzxXaBTO0zR6U7I4Plz25fZIzEg8Ix6NJOF1qZaLfGhvp5PcXgdOKvAfHlBPcu4NpQR8mpb76t028D4Ez3UaMR0rTEdfHTj58JXqmOjuxoV7aUW0ZxhEFUyzOKYB1m3d+k955FZNQqpqoCx36SBS/PslM5tkYnMPJ65oVPzKOiEgQM/Hp5wBTyb8Gpogi2t+pU0kGDE3cUGBaWrky8m2Me5MDe9mARu2m4mSqAQGmkI/kfv2ej2B21jNio6bLvnBvH5QL4HfbB5rsJz6S+i9mrALQGhtGV8YuHz21GyZF0NktvbwsgYtiYpx2DKWSO/Q+ROTopEx+tF3g8wnQMGpFZWZaGJ1E+0XMoXkHbgXENVqBIVWsxJw4R1GEHgiSaSqkwPEpAA7dwQ0czcuSaSRl0xsO9DH+DXnSvTUbBJpkJXtWD6
 {
  "from": 26,
  "page": {
@@ -1516,6 +1516,32 @@ adEIz2yRzi3bR9j4KACjHiOriY6bew03/Acfx+dqJyxO4rbkK7af/NdKuMU4lIF94bvQe4UDgsee0TLY
       "load": 27368652,
       "size": 41571568,
       "sha": "802b5ab32e292d13fae33f61e36409a9cf9be449cf6d880d771dbcaf1590ce47"
+     }
+    ]
+   }
+  },
+  {
+   "code": 76,
+   "name": "0.75.0",
+   "news": [
+    "New car: Mercedes C 63 Black Series",
+    "Tail lamps of the C 63 are properly red"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/76-windows-1.pck.gz",
+      "load": 15311162,
+      "size": 25509344,
+      "sha": "d532e0c7cf14765c5f985d0c0d330117c251bc1f2d0d454e25751ff7f48e56f7"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/76-android-1.pck.gz",
+      "load": 15067299,
+      "size": 24111020,
+      "sha": "1d15da90edb8b67c6cf83448b76da1a610f8c032b5e42773b67d0f8bb4b989bb"
      }
     ]
    }
