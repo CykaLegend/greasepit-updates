@@ -1,4 +1,4 @@
-fPz6xx4I2Ix+VGxXveVlKBMZykUEoC74yH0MC+TE/QL3HFzl3t9EvLKdYAj4/9HcfLj9aVm/b4iCXhIbyCxiZLA5Fq/Ass+5CaIw4HMS2C2y47q512vvm34O3yic5ihcnwcvDZbVNIMRSeZEO33m0ShvodGNvvAs4Ee767ngSHJwrdYZ67n8YV3gZqrwbDS8CqgTj5eOGzxsOgS15HMdkhdFsWik1PMK8c5Mk3JIWGdhx62Bv7B1mUW+dqidZZhZnfIH7ZRBVMD6HV8877NRcOR6yPk+hdAIFwW4R5z790/ZOiE/OfbIy4SInlkrZVbDCFAMiOMAKCofrqcTRoe0vsPN2sKSKPjrA9SPm6o+MnOtQ49nApbTEZhjjD73ggel6FGedCE3KMbwAEdUOgQ5DGH3PA8kkkekCphEzUVj8YqlC9JtegS8Mu6LZ7B7aYU58fE+O0E39LY1PJzrp9NTXTaYCmZWP8VG0ji8qpsKwgG0WkaXHMTAY90Ke7D/sixk
+18zbRWSrS2qbX2MrpAtSOaoNtYjccCgfqe6KQ+Pr9OxOvvMrYfmhGREXF0HSql8NoTX8p9Rb9mpki7ONo2DySffeOZXdjsCcuChS8X59R23w23EJufL/ZR2F6YFL1583/xQZYA2bzbPaU3KRYSdxNS6SX4zwBX63C0a5qfI0KIp5k3zE9WNqr//Ff5QLQcWI3Tfo591EuLDr9dzsu7fAloMTe5NxctVrt/V6qU44q1dqQxgorSIqIIv4CdxDViLSSRtEZsQ1zs5rUESMpKLfP1f7EzmyqEIQ0SbcyqQw1LqE+QBodcPm9bKSSb646KZhuuWFFcIeS842V7MXshMPvUrDxeZv6xFtAESpdF7fbLoo11jlVkw/UHbiQrO+VnqzWKnXor8/TF1ejVXOMp9OUaG5aBQTf286K0YeI1XJcGBZC8HUWPJF+ouQYi+SrG/XWEZmHu7VorqUJWC41jHVOuB4bekJ+6eSdYNk/NjcXXeX1aPWL3wBKQY4SFn8ILjs
 {
  "from": 26,
  "page": {
@@ -1724,6 +1724,33 @@ fPz6xx4I2Ix+VGxXveVlKBMZykUEoC74yH0MC+TE/QL3HFzl3t9EvLKdYAj4/9HcfLj9aVm/b4iCXhIb
       "load": 14299006,
       "size": 14466248,
       "sha": "3a713b05c2e7de658ec7773de7c608abb754a0ab1cb640877f6b909f11d0da4a"
+     }
+    ]
+   }
+  },
+  {
+   "code": 84,
+   "name": "0.83.0",
+   "news": [
+    "Dad's Mercedes S 500 L stands at Foody",
+    "New: Mitsubishi Starion, pop-up headlights",
+    "New bumpers on the C 350, C 63 and 507"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/84-windows-1.pck.gz",
+      "load": 20148015,
+      "size": 63915932,
+      "sha": "b5607f8dcd9ff32ea4e9c7e4bfddde24516fad2e8dbd852367100a6293a10039"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/84-android-1.pck.gz",
+      "load": 20209542,
+      "size": 63915932,
+      "sha": "17b3596a45d363ae17c46571c988c7406e32ff2e9939368a14bcadcbc29c3c4f"
      }
     ]
    }
