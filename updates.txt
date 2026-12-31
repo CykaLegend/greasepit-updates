@@ -1,4 +1,4 @@
-tf3QUTkpuqczIW13AmEFFAIL/UMQwI1nCsDj9MyHwDa7tgHji/anrsu/ujaSBZ4+vdT5XLiOTpVLMH1VCbO7Xu/iRZSXdynotkFDJKtYmoiWkmGfXyeWUwXmc85HdQjIfrlr1Mzq/JlAr8/Xji6XzNf5ZM3+4U06Gh5YcMw0Txkb9uHKuNhMYL4TP8mpCCzAvE7/67pwyfpWhJcYwCk6zICfFGRuzny5fE3xkibXGhdQ3TghrDH4GL9AYnA7FuMxRnCAYpwOph3okfM/9Yn77HtpqO/K/TavIXHM/Kvo9eRyuoxS1TT2ahSClbwLbBClTLQxa1cv7ihPbNcK0ji0ck8HoXSSc2aj1t/AVU98z3ieR8xzLnDLEnhq0/UMT6VlUQnUppIpNo3UHzmXEdmXEn465tbkITb4R6TYCLwM2NJuEf3eReQrAcUoB75xCGwjmtY4kZZ8vBiWgEqoFY4751uTakLAl2HSCo1NeBIdMcEBOgSFoxrLcHEmBzAexpSp
+5ScA3251D93kDo0KHJKOVHKMMY8nb1iSKgnTl7UJ2QZVHz7X9xe0/giHBYsDNkdeJuibqmuIkEDGqqdV5XSXK9kNSqJXSsun5R1Bwp55kZfTfWpHDY6mo1dG0RKHxMjS1CPlucMpcwsxhSQGXLwxV1R31/P4nYQ1TdRiUHllx9IhDtz7pLxwZnqPrI8UTC62hr4j2ICwoPfwq6FNVNaumEPFpQaKq8nhobS2wijAWjiwxO5rQ9A4gsns0IakuufdT/4qlYTcebnxR1T/rQ/XVAFjrhpyV04Q2X+B34gd9BqTyxkMUUch98dGFh+4KEtgI0jMhh3uU+p9/sZSO+X8PtkS8cpa35JE6iDign3rRW0c/+fq7ny2AC4w89VgDgrqtMnKISdlNXQAHV9A7GlpXFg/wgKk/xAdXGzH74MT7JXLFYCAw2AeU5CLWI5I7R+zR3oWy0NF4bRO/X6yLccxUo6HxnqwcJa+3aIsbB7qknk/qMJSxm7BJvFzPqV+xMwt
 {
  "from": 26,
  "page": {
@@ -1438,6 +1438,32 @@ tf3QUTkpuqczIW13AmEFFAIL/UMQwI1nCsDj9MyHwDa7tgHji/anrsu/ujaSBZ4+vdT5XLiOTpVLMH1V
       "load": 12473541,
       "size": 12805904,
       "sha": "7929c2ce4df9b806db3fe7841b2ed1f6852df7bcf2fb869e8ab14b06f5836dfb"
+     }
+    ]
+   }
+  },
+  {
+   "code": 73,
+   "name": "0.72.0",
+   "news": [
+    "Dark AMG headlights on the C 63 and 507",
+    "Clearer arrows in De Hangar"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/73-windows-1.pck.gz",
+      "load": 5175305,
+      "size": 5281824,
+      "sha": "a8e84943f6f25296b5052f3e670c2cb08af3140687bf8486eb10d2ac0551f643"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/73-android-1.pck.gz",
+      "load": 5175305,
+      "size": 5281824,
+      "sha": "a8e84943f6f25296b5052f3e670c2cb08af3140687bf8486eb10d2ac0551f643"
      }
     ]
    }
