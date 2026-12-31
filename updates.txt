@@ -1,4 +1,4 @@
-5ScA3251D93kDo0KHJKOVHKMMY8nb1iSKgnTl7UJ2QZVHz7X9xe0/giHBYsDNkdeJuibqmuIkEDGqqdV5XSXK9kNSqJXSsun5R1Bwp55kZfTfWpHDY6mo1dG0RKHxMjS1CPlucMpcwsxhSQGXLwxV1R31/P4nYQ1TdRiUHllx9IhDtz7pLxwZnqPrI8UTC62hr4j2ICwoPfwq6FNVNaumEPFpQaKq8nhobS2wijAWjiwxO5rQ9A4gsns0IakuufdT/4qlYTcebnxR1T/rQ/XVAFjrhpyV04Q2X+B34gd9BqTyxkMUUch98dGFh+4KEtgI0jMhh3uU+p9/sZSO+X8PtkS8cpa35JE6iDign3rRW0c/+fq7ny2AC4w89VgDgrqtMnKISdlNXQAHV9A7GlpXFg/wgKk/xAdXGzH74MT7JXLFYCAw2AeU5CLWI5I7R+zR3oWy0NF4bRO/X6yLccxUo6HxnqwcJa+3aIsbB7qknk/qMJSxm7BJvFzPqV+xMwt
+UEU5Fg/AxM/Ek3sUzJyR0SUciK89g71ViEtoUhMPrFABo37FcugE4bmXmk43GrG3CRokRoCdvxr3ECullc0eHOgdl+mUf+f4C4YDU5eVJ0XQLCoOzNSllQRP+loG3clwYajKBsSohixOtjwoy0oVbIDB7MGnmW+AxC5XMv06KovBRgFiWDBi8voZJGr1JW/0gqMyUwEvIjzn0A5Nq2XA3A0kwqj18jctt9Y/6NQmKhg6rIiFhFG7Lef3LS2lmvj71ev5I4S+P/09TskZNzjupWv6sAX6cDSLXm4Ow7Xp51Kjze0CyWzbuTMYoYvnkVSP6HvsMnd48YihoCcLwxBKDRxQcbarEtUk1bE5/O7YpYFy8rWfh8HLkBuJ0t/zH2CqdUl/ps8fGzPeI6Svwy7VnoXd9c+HjN/P20rziKBqs37x3afL9AgutlYBDMKOLyDcowSh4lb5cRANxnN3oB0EhNbGtOBvPoPXkiytYeicDW6bM7qrKmP/IljODdxdpG/p
 {
  "from": 26,
  "page": {
@@ -1464,6 +1464,31 @@
       "load": 5175305,
       "size": 5281824,
       "sha": "a8e84943f6f25296b5052f3e670c2cb08af3140687bf8486eb10d2ac0551f643"
+     }
+    ]
+   }
+  },
+  {
+   "code": 74,
+   "name": "0.73.0",
+   "news": [
+    "New car: Mercedes C 63 AMG, four doors"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/74-windows-1.pck.gz",
+      "load": 6797891,
+      "size": 16416856,
+      "sha": "c8d9672921dff603b60c26c3257255330a8e13a36edb112244b2e8bc7bdac456"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/74-android-1.pck.gz",
+      "load": 6858332,
+      "size": 16416856,
+      "sha": "edc531d0a4485de4b75d41b7932d02b5b1c9d3a159a0b84897f7c72f0bf74d8d"
      }
     ]
    }
