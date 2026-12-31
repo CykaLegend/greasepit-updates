@@ -1,4 +1,4 @@
-Jy6KOnxPA/2MiawGqk9xLO7y57Qapfs7JhjIpJGNGzpvy/2t/ir78tQHj+/ZQV/hmCnOfZPTtm71Ta4hlJaT/k8mxp9LHCMysd5X0NRhRx93Vwz5gObKRjim4dctVMiAtvLKLkBgHVVn59aIRyOwURpC3JkvCJuyIi6xU4MVoZT/00yYC8odKxPA8ycNBpj+UJwM80Bgj0tmPGrPX0XlpievbE1P1fX0gAjCC/isTjLPYi0cINWUjCxmJHJNB4fQKwfMT2SU3F43rMqC9ToeNEIzxfoc6VNKhGP17x9MoO6ofNPX3MAvZuA93fnWm6GYmDMylHn1s4u4EeBS4jtl0xYEzb4rEr8gtmg/FLPEgYDUege0LjpkMqJIYnyRxWVTPSIQc3OjcIM0TgmJLADjqBqlUgjSO4Z+HwygPOdqoVoKzNc1YPpBE8yvm083hynBgpz51vRq7xFI+RO30AxmL7ZsLa9eRhvk2P1ld5MsnwQ1C59TMmjJqynlI4a+6lV4
+SASImes8tstr+hjMyZMEbo10LbazUeZwRWjwvvZkgzTv9md/Zhs5IZijF+hCxHvUlCOWhCMkwzJJ3159R3G9FHbILVVTyuGu00LCKDso8Wz9rbIu86QrtGFanoUGEC9bttdsd5jNAtVWA9jEidRsZvv7Raxws2UXRCgWpvtkrvOW8J8c/nMdGa0VO/Fo9R0FAMJO9+vEYMXtIgr+PmcnOOXG41zHLI+HmorMj+JVCNsdvg5ku4k4OgK/YXoK42xXTPB+a009iNATDPf8QLDDmRoySkZUMT7UgqZoT9VKlcOuprkAx+Z4W0y8JF0HnjXn3p05sl1pL2SRX0f7IGhlD+AStZuwwWICFr0NASHAz6AOMRSF9+disY99ecjt4LXyo7oXyFmEMIh8CJ1jv+f3TkEI4kQXFzsYXX1pS+pRtli8FHBlKymPSwxckQnPNbMo2xhgEVUbwck4KG4159k2q9OYjroo+hwSDfv4J3VUuvuU+n2oL3baRxCgmKioGesD
 {
  "from": 26,
  "page": {
@@ -1618,6 +1618,32 @@ Jy6KOnxPA/2MiawGqk9xLO7y57Qapfs7JhjIpJGNGzpvy/2t/ir78tQHj+/ZQV/hmCnOfZPTtm71Ta4h
       "load": 6166571,
       "size": 15740032,
       "sha": "7451c1c7db33c40db7a9379107f57ad32003b67457f761a0090e9b800299f9ac"
+     }
+    ]
+   }
+  },
+  {
+   "code": 80,
+   "name": "0.79.0",
+   "news": [
+    "New car: Lamborghini Gallardo",
+    "Four-wheel drive and its own V10 sound"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/80-windows-1.pck.gz",
+      "load": 6652869,
+      "size": 16294304,
+      "sha": "b2fdf99b4eb649b7f9bca78cf3f5db7a5fe41c035f5922128a1f77030abcd394"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/80-android-1.pck.gz",
+      "load": 6699534,
+      "size": 16294304,
+      "sha": "34ac2ee695ff3537c2e4594b89392039a0c0489e356db3debb232216079a1aa7"
      }
     ]
    }
