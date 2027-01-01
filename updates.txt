@@ -1,4 +1,4 @@
-EWoWzVblB/LXrYa6dyynhxSjzlGbEPHIMDWTgC1m4U6e8TfsICP8q+BNeYOKxMJcr+PM0XBfMLfXZGfug6n6N7eZItjBG030XE4wkl1Jhznftg+TitO8zMv90zSdFt1rcczmf3EGy7Ixj5AZs/CeOcPLvNqPaq75Vh73Br4i0QuZLIVHF60fmGEj+x3lKPgyqMjPofMwRjiWlQEdHxY4Fcd0AwUWajfnuMZUruIAktNrYUB4dkbnPUSBzo0GimhyRLmmNSIpJkyi4vX6Bys5bBjNDW6HswjO9QHOjHATXt0imSWqsEfmh50XFKGsw+TtovA7nGY/ToO7zXfe/1D2npbMHMAxBUagWea6YjFtS1PpL+ZDwYvT+QrHCjzV3DaAJZIcjdusAhL462JzLCd+2eLY3fuQaak8dB2L7nDc5tblIb9u6LqljhouCA5JSPZmirU5bKfV7zrXEQYPDvR8GbqxstQPfJzSqNJBo0PDZ5SKRVV/VvK2XQDAps1B+BOj
+W5Mj7BhPOAG264LS2sTWLrroks61J00SJm06s4szaRE21uH+7dJdzxPQG/lNt4N95epfKYpMfv4DX+MbJu58ro/4J+gPgolIlnMNBNSPZ+IgePG2lhVBlX+YBI+Ru6m87of0LJ1FH+BzMoDrIJSGui+AQ5Q5Bb5pI4Gdvu5g1RhSOWm2mFblFfS7bRTX/yOVmZEfU+BWPgv4wwO3oXoy62EWX0H0lIrjDvl28ow9lc6Gxw9WBhAICAfKramka05CNFLC+yJbIIEq6JfZOXmwrA2ZSPXxY0XehIy2M9TK+x5lwf4eWWwNmS3Fb6QPM/Vgu9VctQNo4RZUdWCD/Qblst3xj90SQIzxj8lLW/w4nRKTHPvjhmMgChdIZVZ4K2rHrz+B6H+exbFZ66FzvCg17vnPMVSK8wEZTGjgOs+NZxz5fomaHyCxltWKlR2dlcV+6FxKanIWGUJ78rzvP3pPewlHP8gAdhCF8sdJYAQAEttZZZK0FrdIZatvSgIeJXOp
 {
  "from": 26,
  "page": {
@@ -1804,6 +1804,35 @@ EWoWzVblB/LXrYa6dyynhxSjzlGbEPHIMDWTgC1m4U6e8TfsICP8q+BNeYOKxMJcr+PM0XBfMLfXZGfu
       "load": 16733343,
       "size": 39243600,
       "sha": "0cbff0162bec23d0cc4b4d6a5ba456865d47eefdedbc330bd746538d4784ed3f"
+     }
+    ]
+   }
+  },
+  {
+   "code": 87,
+   "name": "0.86.0",
+   "news": [
+    "New: street races with bets, by Colhaize",
+    "New: six cheap first cars, AutoSceptic24",
+    "SLK 55 AMG redone after the real car",
+    "TC Sport leaves slides to you",
+    "Fixed: fair price for standard engine"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/87-windows-1.pck.gz",
+      "load": 36944693,
+      "size": 94886376,
+      "sha": "9a373c25cf39ab49c4be4f834344817d91d26b2af5df65a086a4b59d59119951"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/87-android-1.pck.gz",
+      "load": 37385459,
+      "size": 94886376,
+      "sha": "a6f4b9f9cbb0a89e6fbc7ffed53e13395131793a008d2d5be76d85d60de58e7e"
      }
     ]
    }
