@@ -1,4 +1,4 @@
-yI1g/1zSoU4i1bAod77ZFNyC+itIu8gEeVg0rWIDg/LFqVXUI2wOLVCm/glv3gSJk1su4UIfPaijSySOQTBvNmuwqRW56asdE4fYFbA2MolXmHMyfx4tJjSe0UEnBCYUZj2AepEJKtv4Wh79VZsBIMCUllytE7EBO1MWbWCH+R/nOzEwMlAUx6UhFtsCG59uVD98ggMrl/d7suREHV3egmG8e/mYc9m44XRSRDFTuU1KKO6WQ3F/DDhvMJA4O2MOTJTCwSTYgUy/PKq7eeok0Q5Yy7by9ET/R+fnYrjA6WGCNqq5qFOHRg0a+sr4EJVwScus89PTj6gq5n2xatpsZxHs1XkYonKOggizPKHt5ShR6TaNmQgm0MkHV4Zm3EnOFAx/NIlJImkuW5YyFYpo0Qc1fbBGs4Rb+xyhnGRu/nDOM5UhNzfRLkNb7m1SKf5y284+16/To1W5q7BH9Tde18m2osSHqkFpiUVPzwpv4ADJ2oncYDtvN3fN0BeHHC7j
+LvsBBFBaUlYABauxzyTO7uCL1r3lk5h/bqjEPH6HoB1mzCsPGzv9CGL6ogCaJrWGnlwN9P3WsUxxCww/0teW2L8uJZ+ZF7F3et21ZRlLes8ZVpgknlIlJ+4BaU3MaZ9Sx6ajyk0HFjB08SsaSmOaHzzQMCKrVN04tWYYJhhoGO2FV+m4BbTXvzbTz4VpZO/1l+KsXAP9w+CI2aosFDCrN1+/ZpyK4FSyH7OfwTATuh8wX3dwuuxvYP9iTLtBrY7mHTLHgmg0holFioijfFzfWzhUHm4fvwCjSDxvbAY3LWKCA84ZJo7MVOmrRAp79yr1w7aCGi1OWG8F7aZki2oIp4pn9eLTTwENZHoDMemJ/fqRVOP5XuwwxAirTlqB6d6DrSW5uWEqYv7ltUclV7ENzBKQ+hKXQUppfrrQ0E79kb512y5BYJN+QbShZoEyv3FYF2VfI/5UrviMfG1kdqCereT3VHd4KCTmcsoAXOnuA8ArerSIUecmP7FufNBxjSQ/
 {
  "from": 26,
  "page": {
@@ -2142,6 +2142,34 @@ yI1g/1zSoU4i1bAod77ZFNyC+itIu8gEeVg0rWIDg/LFqVXUI2wOLVCm/glv3gSJk1su4UIfPaijSySO
       "load": 2195019,
       "size": 2614636,
       "sha": "30c5ec1a5469f488e9d4f309dadc1b8a30f9010a60b70131696b80f33005ac98"
+     }
+    ]
+   }
+  },
+  {
+   "code": 96,
+   "name": "0.93.0",
+   "news": [
+    "Black G 55 AMG: drive it, or owe it",
+    "New spoilers that fit each car",
+    "Bonnets and boots open the right way",
+    "A customer's car door shuts again"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/96-windows-1.pck.gz",
+      "load": 39508444,
+      "size": 50286996,
+      "sha": "6f7601ed8c92417272ab23049c9b98cbe21ca84714cad461f05fc20b609f5a38"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/96-android-1.pck.gz",
+      "load": 39564141,
+      "size": 50286996,
+      "sha": "2d86820713d2f976af3c51f04ab620757043b1f5d71bafaf85ce5202a9b051dd"
      }
     ]
    }
