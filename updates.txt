@@ -1,4 +1,4 @@
-fLFw3YqMlEYtRX2eBkO1jUGvjUBqr5gtwDotLx0y6GzuRzMJ/jY6cfmqDTqGUyHV7wAoxUicVD61VgRbB+FI0J1+fNcBRuxP8L2RCgZ+4X9++rqhvrVin8I5mK1t03utIYyAZDR8wUDyDm+v0WEf5zy6RJrIDPWLmNoEpqKSJ23ry3IaTdHKdsXtpMSEUhdjbuqAQAHlyU20Mixj+eoLB0Tf7GtkJY9A9MRIBix8LeDc8I53GrooZvquEEnVTD3hINwI0myp91qcL8QyJxJz7CwoJt6ihxgL5NB7jl55KKy8GMrA7xfZHURM8Rudy70qtseMQZQk/Uvmu/vrZ4UfVLv3VvuJaYpU/3jetrz3HQF4B30qeBKOYsMPp09k1GDz6A431nTzN+STiT0RkdFwpOfhEiFIsCzSTEHjVbUhhxLKhsB+loqHP/etMJ/7lglR+i0DBE2Olzgx0S5QXm2nB5g8OFVCSRHWJMFTZcPhZQ0L2LPG6o47cKNziSrpUeVu
+lT3LSwuY16ywCI7KJdxufFqvjgsLOZgmRMCFr0GigVzr5t4HfOXcHngcYuv8to/cWkAs0NeUT/feL3rCqAIwl8Nc4DOVHTxJDBLlGt7r+Dus2xv2y9Gu1ZTWihcbPUgTOdQuNV7APFuD0es/TRv85/gYC0+poo4gUGsp1WB8NFxY/sEVg9yHQ5/JBoqZ0erpbGpyjkhIDhSmz9z4NxNcWNfWVpLooZ1Bmu6WuFP8DVFBjKxrKj+q7cBf0jLuVvdctVrcWzHRIagsWdqPbpjk2ajeR/3JYrKCNJ+s8N2OZJzwLaWbrGskiHC+r5k5jRkqUyPoC3iHleXbVIRBcovbLq/s1QNbJMkMWrml4qYAjGzGfpKA3SHhjxHV2C7S1EnYTymuadN0h7ghVQxie5GJQ3DkpI6h/t5cCRNz/gpwtcwfH1XRmJGFaVaeOXi1a4npPMPtNhxgk+u3cJv51ji+iWVlxUcHoGA8YU3+eG3jpQHcIvH4cxzmySnjkwggSAaZ
 {
  "from": 26,
  "page": {
@@ -2252,6 +2252,32 @@ fLFw3YqMlEYtRX2eBkO1jUGvjUBqr5gtwDotLx0y6GzuRzMJ/jY6cfmqDTqGUyHV7wAoxUicVD61VgRb
       "load": 51505,
       "size": 51864,
       "sha": "9ae56662d05ca6a13ce0d7fffe34e7aafec8dbf816d8f1753cd898056e4894fb"
+     }
+    ]
+   }
+  },
+  {
+   "code": 100,
+   "name": "0.97.0",
+   "news": [
+    "Micra: the demon eyes are gone",
+    "Fiesta and A 140: tidier fronts"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/100-windows-1.pck.gz",
+      "load": 18514708,
+      "size": 48486468,
+      "sha": "70434c541b528f185b18dd10586e5bc0023b8c50b058db6711160bfad1389d01"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/100-android-1.pck.gz",
+      "load": 14405078,
+      "size": 18825608,
+      "sha": "a14f45019a49b79415d87c8191767564b5e2ebf48618c5bad844c41a0d263d2f"
      }
     ]
    }
