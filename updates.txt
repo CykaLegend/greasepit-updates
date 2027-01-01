@@ -1,4 +1,4 @@
-j/0oL8gW1iKzLWYyxM5zRsyYCwdEFFiS5I1cgv0ZSffFFquCjWBibgcR51EiAbuoJU3vXKUyUe4FJASM4+LYA9GicnEckgLQTJcUM4NhcbkZ1h2v8dnLJN1t/Y4bKH8AYigw5JEYiJiTjwJdzs+7nXXSVD7dZOaAxBdGjODO/oSkNJiPS7xufsHx9nPjYnjFg2yebu9Z4QNVSlnhcZzVd9hkJJjZN0WaUNjSPhXF7YNd3PuV3o31DkOdCX+n/amXySetRKOuvja+tmAECxZx2fBLSS+1L1PpfQCKgVpoa8LF5ZlfsMH/lwbWfa7Gn+2EYeQ55KpG8+h2QZpx+vl+QmfC+/WR3d/fQOCw4kxuJwBBsr2XWleuMx6E65dVQjfjxCHhTLrmYz2sAzqp/PFEs1U/A+Cg8RkTRfsdODxeL7/He9QTkxjDCzHxWftLHrvf+ttmM4x1OrjwGa86LgZkEVYYHZFezmbYZa7ObknEPi5aakk7AqoVOe3IvTcs2KmV
+oLiqd04YX0DqOejZsIJ+Pyhyf34XiIsqSjogztRREXTW/G1JF4nJO+HTyYhfDxUaEavD4NtuhS4WHNdu1XfboDlUdoiDNSUb89ifTvMhsK914sF0UBTDtrnnRZgxC5qPl7A0VmvUxaV2YwzcNTFiq/u4bjGpz6fzpaiS9p2VQUnFUQ5FLmbkMicnNRAQ5RruFirTd1GyNRhfIZRzMmvI6UOuZa3MAMDwHvVI4dvtLnqH1NaPMgxk5yaXbOGE6hXLZW+s29DTNISd1WLtOy3QzlMSGru6zIayua/7nXV9uzxU2Hp4MRdYmpBHSK2zcbTBTwhv+7Wxr2VmRmnL5HLx/ZVx6bqGKansftPwduMf5VtLTpURC4V3wJyV9AZ+Xr2aSADWhVErL8Qw+xwY7dvFelenOXYrsANLZOutaG3vFEZ1b/YoyvPgxZ2G3qPL0N8R3OlS944Lc03lPJ9V1gFSfzEgSVUSwJtdZ3vx1awEiUOkTKr8E/WzU0/KO0KJNOtK
 {
  "from": 26,
  "page": {
@@ -2014,6 +2014,47 @@ j/0oL8gW1iKzLWYyxM5zRsyYCwdEFFiS5I1cgv0ZSffFFquCjWBibgcR51EiAbuoJU3vXKUyUe4FJASM
       "load": 6039,
       "size": 6140,
       "sha": "d76799b696716e6ada7dd52bedc0a4969e5f0865ed4e1a0d500087f5dfb03bac"
+     }
+    ]
+   }
+  },
+  {
+   "code": 92,
+   "name": "0.89.0",
+   "news": [
+    "Choose your own character and name",
+    "A horn for your cars, and people react",
+    "The opening film at every career start",
+    "The cars at Foody can be 'borrowed'",
+    "New garage photos, small things fixed"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/92-windows-1.pck.gz",
+      "load": 38668936,
+      "size": 65889228,
+      "sha": "aad4b78dd7f21fdf567a65d0e9c8fa21984e5cda0564eca0f93ddc815b5a746b"
+     },
+     {
+      "url": "packs/92-windows-2.pck.gz",
+      "load": 38591500,
+      "size": 39321660,
+      "sha": "1729e56e0f5a548501551b7dfbfb091b507180585007e292d7b95b0bafaf76b7"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/92-android-1.pck.gz",
+      "load": 38235730,
+      "size": 56902856,
+      "sha": "0995bf1b3dde7c761cc81f66bfd41a3bcc9d9c61139bc386ed9f0641cc29bffc"
+     },
+     {
+      "url": "packs/92-android-2.pck.gz",
+      "load": 36385264,
+      "size": 37108352,
+      "sha": "bce3c6202f66307bdd7c349cd0e8164fbab6d149063b36c45c04c112955e04c4"
      }
     ]
    }
