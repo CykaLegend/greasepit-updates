@@ -1,4 +1,4 @@
-LvsBBFBaUlYABauxzyTO7uCL1r3lk5h/bqjEPH6HoB1mzCsPGzv9CGL6ogCaJrWGnlwN9P3WsUxxCww/0teW2L8uJZ+ZF7F3et21ZRlLes8ZVpgknlIlJ+4BaU3MaZ9Sx6ajyk0HFjB08SsaSmOaHzzQMCKrVN04tWYYJhhoGO2FV+m4BbTXvzbTz4VpZO/1l+KsXAP9w+CI2aosFDCrN1+/ZpyK4FSyH7OfwTATuh8wX3dwuuxvYP9iTLtBrY7mHTLHgmg0holFioijfFzfWzhUHm4fvwCjSDxvbAY3LWKCA84ZJo7MVOmrRAp79yr1w7aCGi1OWG8F7aZki2oIp4pn9eLTTwENZHoDMemJ/fqRVOP5XuwwxAirTlqB6d6DrSW5uWEqYv7ltUclV7ENzBKQ+hKXQUppfrrQ0E79kb512y5BYJN+QbShZoEyv3FYF2VfI/5UrviMfG1kdqCereT3VHd4KCTmcsoAXOnuA8ArerSIUecmP7FufNBxjSQ/
+VZcVm584LVp4sid5HD6+tH75wyoxq5oDLEyoXR3BqomDDSQobIxFDn/+kFrrep1vICGKR2w1lLo3XU1UKcQAwNg9ooeMwVtupnF7EDSEgushZbahTcBPJ3DDk2z/+MWjb8Fs6aztHdCT7UXLselpt/gp2kXEeEqBC3r4YVe7DIZDrBgHPXiTUZdXBDbEnX2jrYq0BeJLCCcxMnXd6KZXKfpe2BrMLJRxRlSwWYBHGheVNHQ/0P5vDIep1DSlyKnT10La/hCcDeMlY3FzA0XBHI4ORqgbOagQS0ycJJh+ivKnDUuPk8enM2BJcbM+dsk+CWpnLpyEVnRXzs6dfyg8KHKdHe4cWlRRCyltSvTkZK1kE9tj2EUfhJqSmryV4QfCMkAPFR2YWLCzcukdt5b0bgejrlT9XfH0XbAyc04AkB2kxRQ3U23CchpGxPlPcBDhHkCkzJbxFS1TO0R1G+I7qd8H2Egs5r70UzU2UEFIf4pn50NEJfeiDYLHT7fM5JOD
 {
  "from": 26,
  "page": {
@@ -2170,6 +2170,35 @@ LvsBBFBaUlYABauxzyTO7uCL1r3lk5h/bqjEPH6HoB1mzCsPGzv9CGL6ogCaJrWGnlwN9P3WsUxxCww/
       "load": 39564141,
       "size": 50286996,
       "sha": "2d86820713d2f976af3c51f04ab620757043b1f5d71bafaf85ce5202a9b051dd"
+     }
+    ]
+   }
+  },
+  {
+   "code": 97,
+   "name": "0.94.0",
+   "news": [
+    "Mercedes G 270, up to a G 65 V12",
+    "Your garage decides who comes in",
+    "New start screen, tidier menus",
+    "Fixed: a phone page you couldn't leave",
+    "I'm stuck: now onto the pavement"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/97-windows-1.pck.gz",
+      "load": 12789789,
+      "size": 23640632,
+      "sha": "509c3c1d92943b5974a0a446903db4b5f8cca95c29c0932eaba0da8f138cff64"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/97-android-1.pck.gz",
+      "load": 12842035,
+      "size": 23640632,
+      "sha": "c09a83cc806b3a5256c07a7ffeb7ea8bc979018dbbd82051c9920b6fabd311cf"
      }
     ]
    }
