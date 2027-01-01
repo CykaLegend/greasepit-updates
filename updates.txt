@@ -1,4 +1,4 @@
-R86OWt7eb+hW8/IzdQP06rWpVIwMQUXUEB4zrciq+uMZvn7ttWT3C6dRBCA8MByFweDNOaS1JzN67JnGI2kCLw/9Jes4rsg3CZqUHu7KxYFzEHuW+B9hGM0lvAAcOw4fbtg5MTTHZF4HSdSlshHMCdW+3F0i0hCsTN+q6GasloWBJ7lQ0MttGjEDdmIkcN1YoIE9t4nWZXnn5N6upU+HL07/ucRYYJG7kBuj9VRmpeP+8lFs4NdIfKXSp+LS9SrzR01Q32NYMnupbzbrG98PsqrzwjmGYrXOu9QM6Qlnr+1/nU2y1yBr5lNqJtSiCkvAy0p69UhHcEnr3tzg089hNkTl+A9J3M5BR8ROGOvxR+2c5cF69QQO1nEu/Kqsh+GrktvE5MjapWmRvUoHPjD+o0l1kkYzlZ17UVjtDUdKN1BIMXATcOR+XrHroGP82bk2JoKQaHpbufpA04tgvtygreVCa2zTQ5iV2mSDuuyVn1wBqUsEVLOf4NlCGO0p1xVY
+DQAOaLIgooWxHV3yzjEprP10XSPRtFcoLtUBs50J5hc7V/Is3s5PMqkhcZ0ynUzBTr3ENItj/77BG6v7kCRVQ0nfqRZs0AHQgJglnqwxz8Od+26eF/4J6YhF+IhSHJ6lqK2MAGtN4+0HkW5P6XMYLXCCdbC6wgYhaLRSPIEk5UFbGB55TYCvi5HCmLHxt4suMgwugKIY+Qy6PzMTAdsJUufceAI9jAHyVGAPngrlCx//LSz+GFKbLG9BnMiSHgtsmLDfnA+bxDxfAF1h8h2J+9McHf8KWdKVf0e+T8INtSxuOmUACT3iIXwKAsYjYYlB075zNqHlA6s+E4hjWVB0ECImOleEteXG4uMJufoJECj9DmrmRKrl8gXq5DuLUXqlh+Y5jlvJVOoAQuasdVjrQu67u8bnd990anDa1xRw9/HBulTdsbPvHDOuBleKFh7nDq+fTPTTmNo2zwGfkjDbiOOGcTOS5fJWnH37rS5SAJh5u8Rns/PpJsWGvbwAZaob
 {
  "from": 26,
  "page": {
@@ -1873,6 +1873,44 @@ R86OWt7eb+hW8/IzdQP06rWpVIwMQUXUEB4zrciq+uMZvn7ttWT3C6dRBCA8MByFweDNOaS1JzN67JnG
       "load": 1813315,
       "size": 2430188,
       "sha": "fc25c2fc57a27f35c845912d44a1831a1579855ef6528fc94ece59769b9273bb"
+     }
+    ]
+   }
+  },
+  {
+   "code": 89,
+   "name": "0.87.1",
+   "news": [
+    "Career loads again on phones",
+    "Map uses far fewer memory blocks"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/89-windows-1.pck.gz",
+      "load": 39424022,
+      "size": 45791884,
+      "sha": "4eaec0abc0d770193b85fff48ffd4183627bf5995e7283db723710e1a651b0ed"
+     },
+     {
+      "url": "packs/89-windows-2.pck.gz",
+      "load": 29422902,
+      "size": 30262596,
+      "sha": "ae8c71ba53ba5fe757b539d08ea55ab9f1e0ee2ac99d19e812601257a656b93b"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/89-android-1.pck.gz",
+      "load": 38640949,
+      "size": 39260492,
+      "sha": "30aafc5aa96f78c7cc0db5530962b3a91899dc940afa56526c51dcefc4beffdc"
+     },
+     {
+      "url": "packs/89-android-2.pck.gz",
+      "load": 29422902,
+      "size": 30262596,
+      "sha": "ae8c71ba53ba5fe757b539d08ea55ab9f1e0ee2ac99d19e812601257a656b93b"
      }
     ]
    }
