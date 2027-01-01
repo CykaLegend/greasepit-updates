@@ -1,4 +1,4 @@
-W5Mj7BhPOAG264LS2sTWLrroks61J00SJm06s4szaRE21uH+7dJdzxPQG/lNt4N95epfKYpMfv4DX+MbJu58ro/4J+gPgolIlnMNBNSPZ+IgePG2lhVBlX+YBI+Ru6m87of0LJ1FH+BzMoDrIJSGui+AQ5Q5Bb5pI4Gdvu5g1RhSOWm2mFblFfS7bRTX/yOVmZEfU+BWPgv4wwO3oXoy62EWX0H0lIrjDvl28ow9lc6Gxw9WBhAICAfKramka05CNFLC+yJbIIEq6JfZOXmwrA2ZSPXxY0XehIy2M9TK+x5lwf4eWWwNmS3Fb6QPM/Vgu9VctQNo4RZUdWCD/Qblst3xj90SQIzxj8lLW/w4nRKTHPvjhmMgChdIZVZ4K2rHrz+B6H+exbFZ66FzvCg17vnPMVSK8wEZTGjgOs+NZxz5fomaHyCxltWKlR2dlcV+6FxKanIWGUJ78rzvP3pPewlHP8gAdhCF8sdJYAQAEttZZZK0FrdIZatvSgIeJXOp
+R86OWt7eb+hW8/IzdQP06rWpVIwMQUXUEB4zrciq+uMZvn7ttWT3C6dRBCA8MByFweDNOaS1JzN67JnGI2kCLw/9Jes4rsg3CZqUHu7KxYFzEHuW+B9hGM0lvAAcOw4fbtg5MTTHZF4HSdSlshHMCdW+3F0i0hCsTN+q6GasloWBJ7lQ0MttGjEDdmIkcN1YoIE9t4nWZXnn5N6upU+HL07/ucRYYJG7kBuj9VRmpeP+8lFs4NdIfKXSp+LS9SrzR01Q32NYMnupbzbrG98PsqrzwjmGYrXOu9QM6Qlnr+1/nU2y1yBr5lNqJtSiCkvAy0p69UhHcEnr3tzg089hNkTl+A9J3M5BR8ROGOvxR+2c5cF69QQO1nEu/Kqsh+GrktvE5MjapWmRvUoHPjD+o0l1kkYzlZ17UVjtDUdKN1BIMXATcOR+XrHroGP82bk2JoKQaHpbufpA04tgvtygreVCa2zTQ5iV2mSDuuyVn1wBqUsEVLOf4NlCGO0p1xVY
 {
  "from": 26,
  "page": {
@@ -1833,6 +1833,46 @@ W5Mj7BhPOAG264LS2sTWLrroks61J00SJm06s4szaRE21uH+7dJdzxPQG/lNt4N95epfKYpMfv4DX+Mb
       "load": 37385459,
       "size": 94886376,
       "sha": "a6f4b9f9cbb0a89e6fbc7ffed53e13395131793a008d2d5be76d85d60de58e7e"
+     }
+    ]
+   }
+  },
+  {
+   "code": 88,
+   "name": "0.87.0",
+   "news": [
+    "New: E40 to Wetteren and country roads",
+    "Uses much less memory on your phone",
+    "Secret car in De Hangar: A 38 AMG",
+    "Other cars in traffic while you drive"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/88-windows-1.pck.gz",
+      "load": 38673224,
+      "size": 102173880,
+      "sha": "ae43ec6eb178dbd6934f9b110dcabfdee426ae5dc35c339a2575b044ff9e3197"
+     },
+     {
+      "url": "packs/88-windows-2.pck.gz",
+      "load": 1463463,
+      "size": 1943068,
+      "sha": "f5f82560d65dfbe42b8860f77136d7af165415902ee83a3c110eccafe1a9b8bc"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/88-android-1.pck.gz",
+      "load": 38396162,
+      "size": 101686760,
+      "sha": "84977ac94b97b6d14a0138c5fa1dd6cd07741ccdfb4adcd5397d9c70fbeaaa79"
+     },
+     {
+      "url": "packs/88-android-2.pck.gz",
+      "load": 1813315,
+      "size": 2430188,
+      "sha": "fc25c2fc57a27f35c845912d44a1831a1579855ef6528fc94ece59769b9273bb"
      }
     ]
    }
