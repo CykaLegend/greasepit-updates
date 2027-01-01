@@ -1,4 +1,4 @@
-VZcVm584LVp4sid5HD6+tH75wyoxq5oDLEyoXR3BqomDDSQobIxFDn/+kFrrep1vICGKR2w1lLo3XU1UKcQAwNg9ooeMwVtupnF7EDSEgushZbahTcBPJ3DDk2z/+MWjb8Fs6aztHdCT7UXLselpt/gp2kXEeEqBC3r4YVe7DIZDrBgHPXiTUZdXBDbEnX2jrYq0BeJLCCcxMnXd6KZXKfpe2BrMLJRxRlSwWYBHGheVNHQ/0P5vDIep1DSlyKnT10La/hCcDeMlY3FzA0XBHI4ORqgbOagQS0ycJJh+ivKnDUuPk8enM2BJcbM+dsk+CWpnLpyEVnRXzs6dfyg8KHKdHe4cWlRRCyltSvTkZK1kE9tj2EUfhJqSmryV4QfCMkAPFR2YWLCzcukdt5b0bgejrlT9XfH0XbAyc04AkB2kxRQ3U23CchpGxPlPcBDhHkCkzJbxFS1TO0R1G+I7qd8H2Egs5r70UzU2UEFIf4pn50NEJfeiDYLHT7fM5JOD
+LZPCy90fSBUp/6o3Icc9CoO5vq3l0n+Qp0ErYs9USh9Di3jSNirHNd+oo3xHHFyeM8yUCdAQatb86Y7RossqiNaF74M7314hINAZaILDKDD3CKQSGA1Q1Q0pHkmuXvfX72vlJ6yuV+CvFlZuEndBkgNf6ncjUZO64fxuKb5y7UWE8tiUxvkfAQlkbLYYaX1M7tjpVT/ylynTwjvXG/hUBLLjuBdIRaUh49uTMLkoBac+gU0bwprUjeIj6YYBGpN9MXBnmjDWLDEhFRcGUiIKg/Y3zjZF9Pi4ZLDgcCeGQtwFy/uyTvXd5HSbMgafrw02KVzUefmpu47MysFCDwohfXQCvVFqXQ1lf/x7NmHlt3D46WL/bcwqyC1zpZm2mO2ZdP2ZIgYyMNnI6sVMAkvhYgjs2b+NZuVWZrQntFmKQug8PphNqQ+uhkOk+wNC6dDhx6ag+zTRsP6FOSWb/QJCpFa5YRaj/vJwWA1uO473CDIWvt/NOo19eXAcok43++gZ
 {
  "from": 26,
  "page": {
@@ -2199,6 +2199,32 @@ VZcVm584LVp4sid5HD6+tH75wyoxq5oDLEyoXR3BqomDDSQobIxFDn/+kFrrep1vICGKR2w1lLo3XU1U
       "load": 12842035,
       "size": 23640632,
       "sha": "c09a83cc806b3a5256c07a7ffeb7ea8bc979018dbbd82051c9920b6fabd311cf"
+     }
+    ]
+   }
+  },
+  {
+   "code": 98,
+   "name": "0.95.0",
+   "news": [
+    "Only fixes, checked from start to end",
+    "One bicycle on the start screen, not two"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/98-windows-1.pck.gz",
+      "load": 69555,
+      "size": 70088,
+      "sha": "27fa2b29e898b72c958f36030ed428a48c4d1de918ccf38232ab546985c36ffd"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/98-android-1.pck.gz",
+      "load": 69555,
+      "size": 70088,
+      "sha": "27fa2b29e898b72c958f36030ed428a48c4d1de918ccf38232ab546985c36ffd"
      }
     ]
    }
