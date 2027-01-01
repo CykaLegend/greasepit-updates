@@ -1,4 +1,4 @@
-FyKEcU7FCw3aBs/gKLAC84EMRjhfz9WytLsDXhuAh27tdyxJ+9HeI3B1eyaNdHELPCTA44wTDoLgQ+lyIE1Mi7FVta+hlcev4XjB1Lj/xRqxjFbe6rWisT8v6Aytb3BRCnAqCr8GzCFUyZnl5ZWcnP8n2jAumO0qgTkPKYKrMRvfjtK4I2CAwaO28VDaXNxXuxja520boepbzOr62M6pi3yV1c4KkBxK3YG+Qy2B4Jo4ztbMW6o5vTSSflNxVLltiGvAYZtB255aPJSWQqwjirlnrT2N22Eltp/8KRRLvv4d3pLNlAEB87C/xlqpQNfSZR9C6d964lxMQ6ELN/+if+/UWWiIZUCIVxXeZDCTkbA94x5tpgmOlGTUi2uGaHh/OFb3YmZFkwecnQBFLoqlsWqySWbkXDaBQDSZnV90lW3ez/49bg+xXsY2dYn4+2dGbBs3/EkQq1IJ4G0GQtf986WWRrPpA8/UZuqdsXkQ6pX1UJwOKHc751PiWIY8fvJq
+Zdny7zuRh27k3MIERVX53tMf9yj6jYQ+l5mASjjCqi/BShcCgHZU80d7bYzKQEYKtSIXDVbqHojXKoYg1tPctmZS+0BItlT1B/Npymx+qDbfjV0vS7EWvmy7JqFYDNyCMoXEqrVZ1yzq8l86SABOxJo5GlyHf8yysQCnuc1IGOJBPZUdaN73G3lGEWUbYhBS9Ev+qpsUBjWNRxs8Q/hkLg7PB/JkIEE9iRS3wTmWxILom5H4IdEmM9+DbvscoHf1zo2iWydvB+k4+y4yrNx1xaXoPYBR/Z030eyz/Ef2GAyr7FIuJlJrGJOaFAWrTvt26EyInql9jSa1D6xSlHnDAQfY2slfZhcF4yw3yM1g0awlyiVdgaxQeEstDKslfVyk7TcASNuqJ/EvXhSm0sqGUsR3wQxjmGp9lka4GBsU1WJIZWaF9wDbO/wzQBfif41tApsVFhLFusxdvidvHSV14BgW+prcXzT15nupe0Ld8r1b6ux4vbPskn8khP4pHB+1
 {
  "from": 26,
  "page": {
@@ -2473,6 +2473,33 @@ FyKEcU7FCw3aBs/gKLAC84EMRjhfz9WytLsDXhuAh27tdyxJ+9HeI3B1eyaNdHELPCTA44wTDoLgQ+ly
       "load": 1291754,
       "size": 2252616,
       "sha": "63a5eb19def4303cc697ce88cd6c19d78c00f14f70ed451927ab3bb2317d5fb4"
+     }
+    ]
+   }
+  },
+  {
+   "code": 108,
+   "name": "1.05.0",
+   "news": [
+    "Real numbers on every car for sale",
+    "Compare your first five cars",
+    "Keyboard on the screen for controllers"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/108-windows-1.pck.gz",
+      "load": 201959,
+      "size": 312208,
+      "sha": "d81488f96dcbd9cc16679d68378c643c3bee241f894952f524f073f960e60cb2"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/108-android-1.pck.gz",
+      "load": 201959,
+      "size": 312208,
+      "sha": "d81488f96dcbd9cc16679d68378c643c3bee241f894952f524f073f960e60cb2"
      }
     ]
    }
