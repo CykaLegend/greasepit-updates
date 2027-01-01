@@ -1,4 +1,4 @@
-FO6j2EVDTwo+IZyOsDCeJhB7vPW6+Uv5wDpLTyJvBtoOvQiLfOyE4pJ01BQJNuSCbjAvKQoU1pgm127lhFlvbznrjznkM7coYX08LAlR9OwIZT78rtv+KOr12njms/3aKutA7Cj4n+GYU2Bi7uXcQDip0+S4WnZI/98Vyqcp0TVYK4jDJD4t7ckNWcdD48ghyLuBp+g6N794WcC5gm1urU+bRPIBko5eCbxv5iF9m8Br8Gz6wAZvfs4bqDBIWzL7J8Ikgp+Pim79hKIiK6TalwuIkm1YdbX83wQAKqzEr3t4Rw5H2kgfdQe3ZoitDTC54ID30Zci/gJ7Z7m3P/c6kfSOVa/zxMEpl+HVIwJw7xNGUfFtp1LZiYzwAroHmW5vwrmOgIoMnzwzXj+QMpfyJhLtc9PFeDi0KYok0kUTgtCu/f3+91i2DhHXuW0gYsztVeXHXbSMKpsGwjeEeDF7GZAkQjZf4jax5MLSLvzO/5HPZuesgBc+jxn3OTtQQPos
+yI1g/1zSoU4i1bAod77ZFNyC+itIu8gEeVg0rWIDg/LFqVXUI2wOLVCm/glv3gSJk1su4UIfPaijSySOQTBvNmuwqRW56asdE4fYFbA2MolXmHMyfx4tJjSe0UEnBCYUZj2AepEJKtv4Wh79VZsBIMCUllytE7EBO1MWbWCH+R/nOzEwMlAUx6UhFtsCG59uVD98ggMrl/d7suREHV3egmG8e/mYc9m44XRSRDFTuU1KKO6WQ3F/DDhvMJA4O2MOTJTCwSTYgUy/PKq7eeok0Q5Yy7by9ET/R+fnYrjA6WGCNqq5qFOHRg0a+sr4EJVwScus89PTj6gq5n2xatpsZxHs1XkYonKOggizPKHt5ShR6TaNmQgm0MkHV4Zm3EnOFAx/NIlJImkuW5YyFYpo0Qc1fbBGs4Rb+xyhnGRu/nDOM5UhNzfRLkNb7m1SKf5y284+16/To1W5q7BH9Tde18m2osSHqkFpiUVPzwpv4ADJ2oncYDtvN3fN0BeHHC7j
 {
  "from": 26,
  "page": {
@@ -2113,6 +2113,35 @@ FO6j2EVDTwo+IZyOsDCeJhB7vPW6+Uv5wDpLTyJvBtoOvQiLfOyE4pJ01BQJNuSCbjAvKQoU1pgm127l
       "load": 2202230,
       "size": 2327912,
       "sha": "d4f06faee3a9fbe2af50a54bbe764cc692e67b9c628ddddf29d06b43bee6ec91"
+     }
+    ]
+   }
+  },
+  {
+   "code": 95,
+   "name": "0.92.0",
+   "news": [
+    "A cycling club on the road",
+    "Customers wait for traffic, and back",
+    "Life at the petrol station, hot dogs too",
+    "Better running, no more swarms of people",
+    "Watch out on foot: cars can hit you"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/95-windows-1.pck.gz",
+      "load": 2195019,
+      "size": 2614636,
+      "sha": "30c5ec1a5469f488e9d4f309dadc1b8a30f9010a60b70131696b80f33005ac98"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/95-android-1.pck.gz",
+      "load": 2195019,
+      "size": 2614636,
+      "sha": "30c5ec1a5469f488e9d4f309dadc1b8a30f9010a60b70131696b80f33005ac98"
      }
     ]
    }
