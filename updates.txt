@@ -1,4 +1,4 @@
-AwCC+oi0DaHecMv6QbXpeA/ukNbbH6WTeKqAamb5ow+nF/GYN+XXqZeR6cn/SGkd/3wm6anUMc9NlRJm5X2zIlQ+jkZ5AOPqYde59RjaTditzD+/sNbb1bnWEo70fywe2KhDelMsGNaaEPbvJlvJNFN7ztFsZZTaOGQInYBsFaqxSMmK5U3h1Gjbkg4CGIxzLZ/ArIiOHSZozBaKkBi2bAnBGaYyYzBnrQUaQANpjd30PX+pSB68l1Sb1Ey7VHr6pcJAGmDKsgQDPHmRaFbJDCRriJOl+vxCOAfoVxFQ9zlOmoul1+EbHJpsJaE7p47x79XxZQWsmaefe2pMBi7+ZWyNU5+DuWzrWkna91BzgAKahLMukl2MbM/4wP/mhpm+Mv7AQkMgYIR3jfYrsLMRAYzW8MJj9K/HJUMnzw+4EE5/K5A1uLD3s+cEdpifQiWy80xIVR4h9fFCnT06L9d2C8OGqB7S7flxREYJ8Uf9ic7fv2BUYzs8ek3Q9v5p8+K7
+zpyR02+pK9CzP9s2WbAw5MSFhASNgkDBN7lONmD6gZ4gLdMXjg8HCdXZOP7xb0rT6NkePEcTE2oVhj2FDUjU0Yn8Hx8dGegS26Ff0gg53oWxA/TVu3m+sSSXdqSM8KNdSq0Ou7BS9rJag9W2u0Ms2yq5DpW3gNTZxN7/8yJBUyjfuar2sohCBSLBevoIsQD1EKmS5AZTTBTlYuoxF1R2JEDOdSnM7t6QkO+SeTkrLOsiP7I9QlALdKWBgnTSVUD6hMS8AiF8LyeRFOkAa+ZrCj0GSx+8UWqZoPuGE0yH7aX/tsHiSW/mY69h6qzKS6RKE2VLxegPxrnA5D+s8ty9LALoMVm0tpgQn4kwrM2h1UpSdzm7Wr1iAZ7BpdPham1urbX74/v0Vg5U/aHHIzO9KTS69+2Rcj4rxmMrSewUNMTWCE1dxzp3mROdGiGJZRb2vCr5fKzqSdFvZBUrv5SinQMkKKbBnLWF9y6NRwdzfi/1cXdFHJk5rqe7RSfAnB2m
 {
  "from": 26,
  "page": {
@@ -2304,6 +2304,33 @@ AwCC+oi0DaHecMv6QbXpeA/ukNbbH6WTeKqAamb5ow+nF/GYN+XXqZeR6cn/SGkd/3wm6anUMc9NlRJm
       "load": 135092,
       "size": 135592,
       "sha": "5668d5d1e299d453b15b3737afc62637243cb13ada3baff1a0143ee992b44f14"
+     }
+    ]
+   }
+  },
+  {
+   "code": 102,
+   "name": "0.99.0",
+   "news": [
+    "Hidden cop: time stands still, no crash",
+    "Police call in more and heavier cars",
+    "Police helicopter: get under a bridge"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/102-windows-1.pck.gz",
+      "load": 248059,
+      "size": 358152,
+      "sha": "f0d7243b22d088eac4a611c658c0170e56dc8d7a7d94e7f6d0b4c5ca0fc0a0a5"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/102-android-1.pck.gz",
+      "load": 248059,
+      "size": 358152,
+      "sha": "f0d7243b22d088eac4a611c658c0170e56dc8d7a7d94e7f6d0b4c5ca0fc0a0a5"
      }
     ]
    }
