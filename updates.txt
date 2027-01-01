@@ -1,4 +1,4 @@
-lT3LSwuY16ywCI7KJdxufFqvjgsLOZgmRMCFr0GigVzr5t4HfOXcHngcYuv8to/cWkAs0NeUT/feL3rCqAIwl8Nc4DOVHTxJDBLlGt7r+Dus2xv2y9Gu1ZTWihcbPUgTOdQuNV7APFuD0es/TRv85/gYC0+poo4gUGsp1WB8NFxY/sEVg9yHQ5/JBoqZ0erpbGpyjkhIDhSmz9z4NxNcWNfWVpLooZ1Bmu6WuFP8DVFBjKxrKj+q7cBf0jLuVvdctVrcWzHRIagsWdqPbpjk2ajeR/3JYrKCNJ+s8N2OZJzwLaWbrGskiHC+r5k5jRkqUyPoC3iHleXbVIRBcovbLq/s1QNbJMkMWrml4qYAjGzGfpKA3SHhjxHV2C7S1EnYTymuadN0h7ghVQxie5GJQ3DkpI6h/t5cCRNz/gpwtcwfH1XRmJGFaVaeOXi1a4npPMPtNhxgk+u3cJv51ji+iWVlxUcHoGA8YU3+eG3jpQHcIvH4cxzmySnjkwggSAaZ
+AwCC+oi0DaHecMv6QbXpeA/ukNbbH6WTeKqAamb5ow+nF/GYN+XXqZeR6cn/SGkd/3wm6anUMc9NlRJm5X2zIlQ+jkZ5AOPqYde59RjaTditzD+/sNbb1bnWEo70fywe2KhDelMsGNaaEPbvJlvJNFN7ztFsZZTaOGQInYBsFaqxSMmK5U3h1Gjbkg4CGIxzLZ/ArIiOHSZozBaKkBi2bAnBGaYyYzBnrQUaQANpjd30PX+pSB68l1Sb1Ey7VHr6pcJAGmDKsgQDPHmRaFbJDCRriJOl+vxCOAfoVxFQ9zlOmoul1+EbHJpsJaE7p47x79XxZQWsmaefe2pMBi7+ZWyNU5+DuWzrWkna91BzgAKahLMukl2MbM/4wP/mhpm+Mv7AQkMgYIR3jfYrsLMRAYzW8MJj9K/HJUMnzw+4EE5/K5A1uLD3s+cEdpifQiWy80xIVR4h9fFCnT06L9d2C8OGqB7S7flxREYJ8Uf9ic7fv2BUYzs8ek3Q9v5p8+K7
 {
  "from": 26,
  "page": {
@@ -2278,6 +2278,32 @@ lT3LSwuY16ywCI7KJdxufFqvjgsLOZgmRMCFr0GigVzr5t4HfOXcHngcYuv8to/cWkAs0NeUT/feL3rC
       "load": 14405078,
       "size": 18825608,
       "sha": "a14f45019a49b79415d87c8191767564b5e2ebf48618c5bad844c41a0d263d2f"
+     }
+    ]
+   }
+  },
+  {
+   "code": 101,
+   "name": "0.98.0",
+   "news": [
+    "Dev menu cars appear beside you",
+    "No more invisible car at Foody"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/101-windows-1.pck.gz",
+      "load": 135092,
+      "size": 135592,
+      "sha": "5668d5d1e299d453b15b3737afc62637243cb13ada3baff1a0143ee992b44f14"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/101-android-1.pck.gz",
+      "load": 135092,
+      "size": 135592,
+      "sha": "5668d5d1e299d453b15b3737afc62637243cb13ada3baff1a0143ee992b44f14"
      }
     ]
    }
