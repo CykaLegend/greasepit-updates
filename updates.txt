@@ -1,4 +1,4 @@
-Zdny7zuRh27k3MIERVX53tMf9yj6jYQ+l5mASjjCqi/BShcCgHZU80d7bYzKQEYKtSIXDVbqHojXKoYg1tPctmZS+0BItlT1B/Npymx+qDbfjV0vS7EWvmy7JqFYDNyCMoXEqrVZ1yzq8l86SABOxJo5GlyHf8yysQCnuc1IGOJBPZUdaN73G3lGEWUbYhBS9Ev+qpsUBjWNRxs8Q/hkLg7PB/JkIEE9iRS3wTmWxILom5H4IdEmM9+DbvscoHf1zo2iWydvB+k4+y4yrNx1xaXoPYBR/Z030eyz/Ef2GAyr7FIuJlJrGJOaFAWrTvt26EyInql9jSa1D6xSlHnDAQfY2slfZhcF4yw3yM1g0awlyiVdgaxQeEstDKslfVyk7TcASNuqJ/EvXhSm0sqGUsR3wQxjmGp9lka4GBsU1WJIZWaF9wDbO/wzQBfif41tApsVFhLFusxdvidvHSV14BgW+prcXzT15nupe0Ld8r1b6ux4vbPskn8khP4pHB+1
+T+cjPJspDjAxPa5/3yO65eSmK16GoINJyLR/XGpk/OHzcbx+z1niuHO1iRQH/WSEonMwlxXO/sqaXh3mpfxgUrKJlRshdukNvHXpYJcMq+kWaOqOm/Y4kv4FRVnhnALxET5IhgvNEZVNVX5n8A9fYCG3heFZSwZtjan5eb4iXqfxc920erjHimZ5+QkJj2hpnSEwGHWeESJsxIS979ueLaWtC/KiS/q6H0FUZpaGjcEaYhxmciI0YcRdOPO/2OBLfBO8YtStW526ugKi2PudlOTXISqwkXkYOu3UPWVw2G3pMH2kEEvR0RYKteU+Qe4t/wQHfb6OniBlZF3/itNAKH1OCkyF17nH6GNYFh0oWvMhZuKoujENNqHHYmDVNqowoxXc6+0KtAOjV5SXh6TAGkz9R/RBy5Ok6NR9ijP8odx8KxGwS4GeXTWR1EAosao//gJ3HFd/u9WWFlixdDF2C8yTJ1nza837ouWG1NuLkcst61aXM3MYvVGZ4MW7d0in
 {
  "from": 26,
  "page": {
@@ -2500,6 +2500,33 @@ Zdny7zuRh27k3MIERVX53tMf9yj6jYQ+l5mASjjCqi/BShcCgHZU80d7bYzKQEYKtSIXDVbqHojXKoYg
       "load": 201959,
       "size": 312208,
       "sha": "d81488f96dcbd9cc16679d68378c643c3bee241f894952f524f073f960e60cb2"
+     }
+    ]
+   }
+  },
+  {
+   "code": 109,
+   "name": "1.06.0",
+   "news": [
+    "You are Tibo, 18, Rudy's nephew",
+    "Your rivals have faces now",
+    "See them at the meeting place and in town"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/109-windows-1.pck.gz",
+      "load": 6193137,
+      "size": 9050180,
+      "sha": "a06deb34cd6877b627e11e8e3f81ff4e4c2b7bdbc7507fa4abfcf882641825bd"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/109-android-1.pck.gz",
+      "load": 5951791,
+      "size": 7888740,
+      "sha": "8aaaf27813d2f26ec56bec6bf9a5dffc10ad65d0d7a46a9ca2322dbede5983ee"
      }
     ]
    }
