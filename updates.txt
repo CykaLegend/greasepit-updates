@@ -1,4 +1,4 @@
-zpyR02+pK9CzP9s2WbAw5MSFhASNgkDBN7lONmD6gZ4gLdMXjg8HCdXZOP7xb0rT6NkePEcTE2oVhj2FDUjU0Yn8Hx8dGegS26Ff0gg53oWxA/TVu3m+sSSXdqSM8KNdSq0Ou7BS9rJag9W2u0Ms2yq5DpW3gNTZxN7/8yJBUyjfuar2sohCBSLBevoIsQD1EKmS5AZTTBTlYuoxF1R2JEDOdSnM7t6QkO+SeTkrLOsiP7I9QlALdKWBgnTSVUD6hMS8AiF8LyeRFOkAa+ZrCj0GSx+8UWqZoPuGE0yH7aX/tsHiSW/mY69h6qzKS6RKE2VLxegPxrnA5D+s8ty9LALoMVm0tpgQn4kwrM2h1UpSdzm7Wr1iAZ7BpdPham1urbX74/v0Vg5U/aHHIzO9KTS69+2Rcj4rxmMrSewUNMTWCE1dxzp3mROdGiGJZRb2vCr5fKzqSdFvZBUrv5SinQMkKKbBnLWF9y6NRwdzfi/1cXdFHJk5rqe7RSfAnB2m
+PNOYCGTneAUO4KDatfeJEQSGscgzJ0gku7KaMO+FPdXrnudD8Rx6aZLo68p5y3zTB4IVqhCRzPzawzMVIS0viT4xdt26tOCkX0GFbzayCRaU4H65VWhQV26D0KpmvL7wdnunFZxHVx1KU3hUnrki6/r6T788QQuhXmnAfRcpSuGrubRMXPXno42tcQqKUrXaEbeyVD9MZnYoaWc9+ME1U0Je6bwC7nOQ18F/yakwrQcphl5+HAiqUGbFrOaVROwcoYLtshKnv+0zoNuKtIqz81XTNehizuaNdZTSFcJNlYgwQHLQGSlPgQ1R9GVwObpI3MAoGSW/Hr6AnJJv3vkYgyyhJ/oxoqGsQjpH4ZAAuFay9r01pg1pe3x0SprY4YromBUdyTQKq4ZWI/4mdSnhToCqietHNALtTxtkyCN5rChfrLRXazAfp+LM9vsvtlghK3weCmovxEyUV8R+DwvROI9ZgORbFTeouIwOgmQwA+AmJyWj7eUnv2ApgiRDXqi7
 {
  "from": 26,
  "page": {
@@ -2331,6 +2331,34 @@ zpyR02+pK9CzP9s2WbAw5MSFhASNgkDBN7lONmD6gZ4gLdMXjg8HCdXZOP7xb0rT6NkePEcTE2oVhj2F
       "load": 248059,
       "size": 358152,
       "sha": "f0d7243b22d088eac4a611c658c0170e56dc8d7a7d94e7f6d0b4c5ca0fc0a0a5"
+     }
+    ]
+   }
+  },
+  {
+   "code": 103,
+   "name": "1.00.0",
+   "news": [
+    "C-Class: a new view behind the wheel",
+    "Mirrors that show what is behind you",
+    "Controller works in every menu",
+    "Fast cars are rare: only at the pumps"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/103-windows-1.pck.gz",
+      "load": 5513088,
+      "size": 5992232,
+      "sha": "ba689a53e6dd8ff0c680ea9b4f79e0911fb733c8aa8696f11adcdacb057bd1c6"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/103-android-1.pck.gz",
+      "load": 5548241,
+      "size": 5992232,
+      "sha": "cb16a1e870129e89c2c3762998db570bd4c77143109fd0b19aa1614fde6a75c9"
      }
     ]
    }
