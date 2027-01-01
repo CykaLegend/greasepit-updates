@@ -1,4 +1,4 @@
-c1DzHEFr0M/8TWH4HzK8pjG7+dWLqR3cAKVpJm/HKXGlCQVtbyYtU1lg31qZy5FASm3U0+FlV7FpcJQbQ9GwhQUnoA+xbmqINIV/CE4VAnK/0v/X6h729WmuY6lEK44ElysEQ3g4qV/HenBddvYZhYuuNBda4X5GhhCHfKZ3faj4mMVhrvwSG3zAcPoD5MaBZgin/H87N52tCIDXGiHJ/M96bnvZRAeGHZGfHgQJyo8PE2mX7FDGgW6N6jlNTsz82guGDJbJ7X+0x3uw1Sj7eFBQDz5/pvz2879kt9AQJXBKI17ojqmckijnr1SwwgxuAhl/kNx++y86FamGBKbX7EpS1dNhUWoFHQIYTni3RubzV0tsB59L7Dtxi0LLNqVHBfAYY0Qk+5zT+759k7aFFco9uMdiSY2EmEmIT+5hi0GYa6KrB6D1UArDWLr3XhBCezzAqlJHNJRe5xAzf84NRqzpPDWUmeITcECGED40ULg6fnnIyyLBHQTwhniVRa7G
+j/0oL8gW1iKzLWYyxM5zRsyYCwdEFFiS5I1cgv0ZSffFFquCjWBibgcR51EiAbuoJU3vXKUyUe4FJASM4+LYA9GicnEckgLQTJcUM4NhcbkZ1h2v8dnLJN1t/Y4bKH8AYigw5JEYiJiTjwJdzs+7nXXSVD7dZOaAxBdGjODO/oSkNJiPS7xufsHx9nPjYnjFg2yebu9Z4QNVSlnhcZzVd9hkJJjZN0WaUNjSPhXF7YNd3PuV3o31DkOdCX+n/amXySetRKOuvja+tmAECxZx2fBLSS+1L1PpfQCKgVpoa8LF5ZlfsMH/lwbWfa7Gn+2EYeQ55KpG8+h2QZpx+vl+QmfC+/WR3d/fQOCw4kxuJwBBsr2XWleuMx6E65dVQjfjxCHhTLrmYz2sAzqp/PFEs1U/A+Cg8RkTRfsdODxeL7/He9QTkxjDCzHxWftLHrvf+ttmM4x1OrjwGa86LgZkEVYYHZFezmbYZa7ObknEPi5aakk7AqoVOe3IvTcs2KmV
 {
  "from": 26,
  "page": {
@@ -1988,6 +1988,32 @@ c1DzHEFr0M/8TWH4HzK8pjG7+dWLqR3cAKVpJm/HKXGlCQVtbyYtU1lg31qZy5FASm3U0+FlV7FpcJQb
       "load": 28276780,
       "size": 30661436,
       "sha": "8aad366b4d6ac0829cd0c0ab125a865d1e5826e9bebd954c95f347b2109a3a56"
+     }
+    ]
+   }
+  },
+  {
+   "code": 91,
+   "name": "0.88.1",
+   "news": [
+    "Fix: the first lawn of a new career",
+    "showed only sky, now it's there"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/91-windows-1.pck.gz",
+      "load": 6039,
+      "size": 6140,
+      "sha": "d76799b696716e6ada7dd52bedc0a4969e5f0865ed4e1a0d500087f5dfb03bac"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/91-android-1.pck.gz",
+      "load": 6039,
+      "size": 6140,
+      "sha": "d76799b696716e6ada7dd52bedc0a4969e5f0865ed4e1a0d500087f5dfb03bac"
      }
     ]
    }
