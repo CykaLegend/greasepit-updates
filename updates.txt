@@ -1,4 +1,4 @@
-DQAOaLIgooWxHV3yzjEprP10XSPRtFcoLtUBs50J5hc7V/Is3s5PMqkhcZ0ynUzBTr3ENItj/77BG6v7kCRVQ0nfqRZs0AHQgJglnqwxz8Od+26eF/4J6YhF+IhSHJ6lqK2MAGtN4+0HkW5P6XMYLXCCdbC6wgYhaLRSPIEk5UFbGB55TYCvi5HCmLHxt4suMgwugKIY+Qy6PzMTAdsJUufceAI9jAHyVGAPngrlCx//LSz+GFKbLG9BnMiSHgtsmLDfnA+bxDxfAF1h8h2J+9McHf8KWdKVf0e+T8INtSxuOmUACT3iIXwKAsYjYYlB075zNqHlA6s+E4hjWVB0ECImOleEteXG4uMJufoJECj9DmrmRKrl8gXq5DuLUXqlh+Y5jlvJVOoAQuasdVjrQu67u8bnd990anDa1xRw9/HBulTdsbPvHDOuBleKFh7nDq+fTPTTmNo2zwGfkjDbiOOGcTOS5fJWnH37rS5SAJh5u8Rns/PpJsWGvbwAZaob
+c1DzHEFr0M/8TWH4HzK8pjG7+dWLqR3cAKVpJm/HKXGlCQVtbyYtU1lg31qZy5FASm3U0+FlV7FpcJQbQ9GwhQUnoA+xbmqINIV/CE4VAnK/0v/X6h729WmuY6lEK44ElysEQ3g4qV/HenBddvYZhYuuNBda4X5GhhCHfKZ3faj4mMVhrvwSG3zAcPoD5MaBZgin/H87N52tCIDXGiHJ/M96bnvZRAeGHZGfHgQJyo8PE2mX7FDGgW6N6jlNTsz82guGDJbJ7X+0x3uw1Sj7eFBQDz5/pvz2879kt9AQJXBKI17ojqmckijnr1SwwgxuAhl/kNx++y86FamGBKbX7EpS1dNhUWoFHQIYTni3RubzV0tsB59L7Dtxi0LLNqVHBfAYY0Qk+5zT+759k7aFFco9uMdiSY2EmEmIT+5hi0GYa6KrB6D1UArDWLr3XhBCezzAqlJHNJRe5xAzf84NRqzpPDWUmeITcECGED40ULg6fnnIyyLBHQTwhniVRa7G
 {
  "from": 26,
  "page": {
@@ -1911,6 +1911,83 @@ DQAOaLIgooWxHV3yzjEprP10XSPRtFcoLtUBs50J5hc7V/Is3s5PMqkhcZ0ynUzBTr3ENItj/77BG6v7
       "load": 29422902,
       "size": 30262596,
       "sha": "ae8c71ba53ba5fe757b539d08ea55ab9f1e0ee2ac99d19e812601257a656b93b"
+     }
+    ]
+   }
+  },
+  {
+   "code": 90,
+   "name": "0.88.0",
+   "news": [
+    "Loading screen with a real bar",
+    "New career start, mowing to 100 %",
+    "City, country and drag races",
+    "Five secret cars, better tyres",
+    "Honk on the mower: people move"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/90-windows-1.pck.gz",
+      "load": 37544796,
+      "size": 67368036,
+      "sha": "270ce8fa1cc0c2a337884a4a4bae681890c1b7a75a8b395c562223d1203dd5d7"
+     },
+     {
+      "url": "packs/90-windows-2.pck.gz",
+      "load": 39013025,
+      "size": 49369536,
+      "sha": "64163ceb24085a40f606750ef6c2798ce072932c7a68a2b7e47bb0e15c074f36"
+     },
+     {
+      "url": "packs/90-windows-3.pck.gz",
+      "load": 39598961,
+      "size": 58407716,
+      "sha": "963a0a754a464e2c1b596dafb4a37ef40d069d9118dcf437c27b2c8f80e87920"
+     },
+     {
+      "url": "packs/90-windows-4.pck.gz",
+      "load": 38818195,
+      "size": 52424208,
+      "sha": "81963cb31c3c9374011fef4230bf207df194697aee6b442041bea246c434caef"
+     },
+     {
+      "url": "packs/90-windows-5.pck.gz",
+      "load": 30991194,
+      "size": 39755804,
+      "sha": "bbe061822516a31942f03736b84cb356193c91d5956306a7f75203339827cdcc"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/90-android-1.pck.gz",
+      "load": 39542292,
+      "size": 56608104,
+      "sha": "11b5728f2931f7530604ba39ab92a9c70a1b2a0da03f241d371218416cf396f1"
+     },
+     {
+      "url": "packs/90-android-2.pck.gz",
+      "load": 38496182,
+      "size": 48815012,
+      "sha": "bc340d5643137095dd917106abe88992b50ad24dba8067bbfdaabf67ecc2f3c0"
+     },
+     {
+      "url": "packs/90-android-3.pck.gz",
+      "load": 38731291,
+      "size": 58260812,
+      "sha": "115e806397a7dc3bac4ebc0c5f7e3dbb52d23d0736e15dbc8091d612abd9e6f7"
+     },
+     {
+      "url": "packs/90-android-4.pck.gz",
+      "load": 39388207,
+      "size": 58059272,
+      "sha": "7b73c4eb02074220b21870d82f697db1a0ce527c62edc649a44205ee2a487cd3"
+     },
+     {
+      "url": "packs/90-android-5.pck.gz",
+      "load": 28276780,
+      "size": 30661436,
+      "sha": "8aad366b4d6ac0829cd0c0ab125a865d1e5826e9bebd954c95f347b2109a3a56"
      }
     ]
    }
