@@ -1,4 +1,4 @@
-RFudmebkHozE1fhRTPbEo44N0+O4SWnobZpUcOfbpR16SedtjCcFIO6vhkphEMjmQaXfbzkQ4z+DyzjTmHcjYDKqAY3yOXuQcQekx7h1Yq0fqwduWEMmLGhFP0CvxXu3Mehxo3bElznkx4vr/Kwf0qPV1qwEyfr4q5UBK0zwxkf5zQcgg/8yqJC+Q78t2Tvd1dc9yAgwXHcdBzJ5jFsicqJdZXxshHgN79WPH5ftoxGKtaIcLFEYaiuaq3/C68UZ0+I5VCA4EY2vsWkpsHqoZQ1rkl/YXDVU7u/Y3fufYya/4M9EMJp902hC70GcfdZhGL/i4jPyejd2+gbjaHDAabEwRPZSkSPpi/4G7RdhJsYwZi04Zlc5lahcsfWAlrRJzkRmCjC0biurmRYTXZxawJ6ElI8riP/lckDMoXXST4ketR0q7pmItGbxFmSlmrjJvyEc/oKEjAdNxaOFZUg4wtFr2IBH/0fiIEh8bLEe/Tjl44U34oobBuxH4MRszANP
+FyKEcU7FCw3aBs/gKLAC84EMRjhfz9WytLsDXhuAh27tdyxJ+9HeI3B1eyaNdHELPCTA44wTDoLgQ+lyIE1Mi7FVta+hlcev4XjB1Lj/xRqxjFbe6rWisT8v6Aytb3BRCnAqCr8GzCFUyZnl5ZWcnP8n2jAumO0qgTkPKYKrMRvfjtK4I2CAwaO28VDaXNxXuxja520boepbzOr62M6pi3yV1c4KkBxK3YG+Qy2B4Jo4ztbMW6o5vTSSflNxVLltiGvAYZtB255aPJSWQqwjirlnrT2N22Eltp/8KRRLvv4d3pLNlAEB87C/xlqpQNfSZR9C6d964lxMQ6ELN/+if+/UWWiIZUCIVxXeZDCTkbA94x5tpgmOlGTUi2uGaHh/OFb3YmZFkwecnQBFLoqlsWqySWbkXDaBQDSZnV90lW3ez/49bg+xXsY2dYn4+2dGbBs3/EkQq1IJ4G0GQtf986WWRrPpA8/UZuqdsXkQ6pX1UJwOKHc751PiWIY8fvJq
 {
  "from": 26,
  "page": {
@@ -2445,6 +2445,34 @@ RFudmebkHozE1fhRTPbEo44N0+O4SWnobZpUcOfbpR16SedtjCcFIO6vhkphEMjmQaXfbzkQ4z+DyzjT
       "load": 26126670,
       "size": 53763516,
       "sha": "d8791786609595e78b3db808f99134a20a8391c83d80ab3cfc6b323dcb2d3da5"
+     }
+    ]
+   }
+  },
+  {
+   "code": 107,
+   "name": "1.04.0",
+   "news": [
+    "You sit in your seat in all 41 cars",
+    "Traffic and buses have real drivers",
+    "Passengers sit right too",
+    "Hall: lift camera stays inside"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/107-windows-1.pck.gz",
+      "load": 1291754,
+      "size": 2252616,
+      "sha": "63a5eb19def4303cc697ce88cd6c19d78c00f14f70ed451927ab3bb2317d5fb4"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/107-android-1.pck.gz",
+      "load": 1291754,
+      "size": 2252616,
+      "sha": "63a5eb19def4303cc697ce88cd6c19d78c00f14f70ed451927ab3bb2317d5fb4"
      }
     ]
    }
