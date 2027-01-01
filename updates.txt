@@ -1,4 +1,4 @@
-LZPCy90fSBUp/6o3Icc9CoO5vq3l0n+Qp0ErYs9USh9Di3jSNirHNd+oo3xHHFyeM8yUCdAQatb86Y7RossqiNaF74M7314hINAZaILDKDD3CKQSGA1Q1Q0pHkmuXvfX72vlJ6yuV+CvFlZuEndBkgNf6ncjUZO64fxuKb5y7UWE8tiUxvkfAQlkbLYYaX1M7tjpVT/ylynTwjvXG/hUBLLjuBdIRaUh49uTMLkoBac+gU0bwprUjeIj6YYBGpN9MXBnmjDWLDEhFRcGUiIKg/Y3zjZF9Pi4ZLDgcCeGQtwFy/uyTvXd5HSbMgafrw02KVzUefmpu47MysFCDwohfXQCvVFqXQ1lf/x7NmHlt3D46WL/bcwqyC1zpZm2mO2ZdP2ZIgYyMNnI6sVMAkvhYgjs2b+NZuVWZrQntFmKQug8PphNqQ+uhkOk+wNC6dDhx6ag+zTRsP6FOSWb/QJCpFa5YRaj/vJwWA1uO473CDIWvt/NOo19eXAcok43++gZ
+fLFw3YqMlEYtRX2eBkO1jUGvjUBqr5gtwDotLx0y6GzuRzMJ/jY6cfmqDTqGUyHV7wAoxUicVD61VgRbB+FI0J1+fNcBRuxP8L2RCgZ+4X9++rqhvrVin8I5mK1t03utIYyAZDR8wUDyDm+v0WEf5zy6RJrIDPWLmNoEpqKSJ23ry3IaTdHKdsXtpMSEUhdjbuqAQAHlyU20Mixj+eoLB0Tf7GtkJY9A9MRIBix8LeDc8I53GrooZvquEEnVTD3hINwI0myp91qcL8QyJxJz7CwoJt6ihxgL5NB7jl55KKy8GMrA7xfZHURM8Rudy70qtseMQZQk/Uvmu/vrZ4UfVLv3VvuJaYpU/3jetrz3HQF4B30qeBKOYsMPp09k1GDz6A431nTzN+STiT0RkdFwpOfhEiFIsCzSTEHjVbUhhxLKhsB+loqHP/etMJ/7lglR+i0DBE2Olzgx0S5QXm2nB5g8OFVCSRHWJMFTZcPhZQ0L2LPG6o47cKNziSrpUeVu
 {
  "from": 26,
  "page": {
@@ -2225,6 +2225,33 @@ LZPCy90fSBUp/6o3Icc9CoO5vq3l0n+Qp0ErYs9USh9Di3jSNirHNd+oo3xHHFyeM8yUCdAQatb86Y7R
       "load": 69555,
       "size": 70088,
       "sha": "27fa2b29e898b72c958f36030ed428a48c4d1de918ccf38232ab546985c36ffd"
+     }
+    ]
+   }
+  },
+  {
+   "code": 99,
+   "name": "0.96.0",
+   "news": [
+    "Fixed: first car Golf IV was invisible",
+    "Car at the pound: the game shows the way",
+    "Right names in the G-Class adverts"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/99-windows-1.pck.gz",
+      "load": 51505,
+      "size": 51864,
+      "sha": "9ae56662d05ca6a13ce0d7fffe34e7aafec8dbf816d8f1753cd898056e4894fb"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/99-android-1.pck.gz",
+      "load": 51505,
+      "size": 51864,
+      "sha": "9ae56662d05ca6a13ce0d7fffe34e7aafec8dbf816d8f1753cd898056e4894fb"
      }
     ]
    }
