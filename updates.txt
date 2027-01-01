@@ -1,4 +1,4 @@
-Dqc6A+fTaQPQ0ESm2B10h49kzuotkqjiIPF8MFUFbQ9TH+VlrjcYMqkKKkBy83Gcr81nQz6yhTMc0aDAPMm0R6L6psWe8gcmAno0Vqpc6eZ48VBxOkQu10dXIcccn7fp36HD0Sj2+r4F9NtrKcRRFri9Kwkuy2SRSkhNqeqhLtG9/81+rYpWK2OPHgPhlhMihQk20sGP/oLHeHfMPUgwh4e3shG/bKcpq+kDY38VGHZ7v11xPAfqVQodQCDVfVdrQSM+LSx3Txb2ueG/709fKfCnRukxUyIR2Jn4GTVgGwu1Vf08P6tOrNl2+8+kxtvjwGaz6Ruc5O5NMuXypVHXRDTmaRXqrngsYqCSAG1c+Bmb0Zr8ef90ZPc3lH+FxlztZ0YJIj9shy5zIdfGfK/FsvRMgaQFUvXURi5J07R0VahiJKkPrY4Ts8GR1mQYTcZU3kRDO7IrXgXJlDPsfum9xiDJl7Uvww2+9fY9n0tEkHam1hZCauF7hn0jxDX1/iax
+h/uc90FoMYXg0i4eUXX3sgcTk2qzQIaI0C892MCO1D2V9IQH6rgtYj7FD1FIyB7DKkYorZr8BpzUuW01X/vyMEQXp13rq4Er/a4A5o5rv1GccvJDXx81YSKe1LhaiZVuwLqjg5heLWJr8KD0RDdhxXve1e1Ca3hndcaoCYaIsduMoNGnTaWvlhI1zkg1+0hgwer/RmP/oE5JmLpCbAyDIgFbss5uglDHqJAb/39XuxzroG+P0OVsm1wbg6JsDV0vhsvMXsHarb8uYbFguvdGiyeIXKBs7AWaip8oCIZCLvlujH0ijIc3xag+YbcplQ/1ZaSSwa8PifUtjaGqNMFRMiBHT/WwRkcXp/Io8GlWSp0PUnureQZsqIVVGgQFzvwMTk1bHlMP36RNILjo+TA8+vMGH8ijtF16OlqsftjgKUAPPULs5asCjIg1zBiifSCfIP8mhsG16qVAMvdioAdp5ubMlGamAlz0jb1HqZIXnM2Quoosz8j53PLhTvh8AWqy
 {
  "from": 26,
  "page": {
@@ -2387,6 +2387,35 @@ Dqc6A+fTaQPQ0ESm2B10h49kzuotkqjiIPF8MFUFbQ9TH+VlrjcYMqkKKkBy83Gcr81nQz6yhTMc0aDA
       "load": 302260,
       "size": 409044,
       "sha": "337e918d9ab81e36f24ecd4848ab8192689f7fbb800fa765894bfea5b5d51a15"
+     }
+    ]
+   }
+  },
+  {
+   "code": 105,
+   "name": "1.02.0",
+   "news": [
+    "New career: street racing, your own car",
+    "Race, wear it out, wash it, fix it",
+    "Burnouts and a better gearbox",
+    "Pause now stops the whole world",
+    "The old career is still in Settings, You"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/105-windows-1.pck.gz",
+      "load": 818401,
+      "size": 978480,
+      "sha": "8db826baa05d7375bab13ee749959d4cae75b6a1b67d55dd65177f8cbb88d3c8"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/105-android-1.pck.gz",
+      "load": 818401,
+      "size": 978480,
+      "sha": "8db826baa05d7375bab13ee749959d4cae75b6a1b67d55dd65177f8cbb88d3c8"
      }
     ]
    }
