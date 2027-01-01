@@ -1,4 +1,4 @@
-h/uc90FoMYXg0i4eUXX3sgcTk2qzQIaI0C892MCO1D2V9IQH6rgtYj7FD1FIyB7DKkYorZr8BpzUuW01X/vyMEQXp13rq4Er/a4A5o5rv1GccvJDXx81YSKe1LhaiZVuwLqjg5heLWJr8KD0RDdhxXve1e1Ca3hndcaoCYaIsduMoNGnTaWvlhI1zkg1+0hgwer/RmP/oE5JmLpCbAyDIgFbss5uglDHqJAb/39XuxzroG+P0OVsm1wbg6JsDV0vhsvMXsHarb8uYbFguvdGiyeIXKBs7AWaip8oCIZCLvlujH0ijIc3xag+YbcplQ/1ZaSSwa8PifUtjaGqNMFRMiBHT/WwRkcXp/Io8GlWSp0PUnureQZsqIVVGgQFzvwMTk1bHlMP36RNILjo+TA8+vMGH8ijtF16OlqsftjgKUAPPULs5asCjIg1zBiifSCfIP8mhsG16qVAMvdioAdp5ubMlGamAlz0jb1HqZIXnM2Quoosz8j53PLhTvh8AWqy
+RFudmebkHozE1fhRTPbEo44N0+O4SWnobZpUcOfbpR16SedtjCcFIO6vhkphEMjmQaXfbzkQ4z+DyzjTmHcjYDKqAY3yOXuQcQekx7h1Yq0fqwduWEMmLGhFP0CvxXu3Mehxo3bElznkx4vr/Kwf0qPV1qwEyfr4q5UBK0zwxkf5zQcgg/8yqJC+Q78t2Tvd1dc9yAgwXHcdBzJ5jFsicqJdZXxshHgN79WPH5ftoxGKtaIcLFEYaiuaq3/C68UZ0+I5VCA4EY2vsWkpsHqoZQ1rkl/YXDVU7u/Y3fufYya/4M9EMJp902hC70GcfdZhGL/i4jPyejd2+gbjaHDAabEwRPZSkSPpi/4G7RdhJsYwZi04Zlc5lahcsfWAlrRJzkRmCjC0biurmRYTXZxawJ6ElI8riP/lckDMoXXST4ketR0q7pmItGbxFmSlmrjJvyEc/oKEjAdNxaOFZUg4wtFr2IBH/0fiIEh8bLEe/Tjl44U34oobBuxH4MRszANP
 {
  "from": 26,
  "page": {
@@ -2416,6 +2416,35 @@ h/uc90FoMYXg0i4eUXX3sgcTk2qzQIaI0C892MCO1D2V9IQH6rgtYj7FD1FIyB7DKkYorZr8BpzUuW01
       "load": 818401,
       "size": 978480,
       "sha": "8db826baa05d7375bab13ee749959d4cae75b6a1b67d55dd65177f8cbb88d3c8"
+     }
+    ]
+   }
+  },
+  {
+   "code": 106,
+   "name": "1.03.0",
+   "news": [
+    "You live in Rudy's hall now",
+    "Fences, hedges, signs and bins break",
+    "Parked cars move when you hit them",
+    "Rivals to beat, one by one",
+    "New C-Class inside, fewer slow frames"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/106-windows-1.pck.gz",
+      "load": 26672523,
+      "size": 53763516,
+      "sha": "655d0e6b0dcdb2efa17cf037b417851a4d49d1008f112445c7f4cd8fe029b3de"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/106-android-1.pck.gz",
+      "load": 26126670,
+      "size": 53763516,
+      "sha": "d8791786609595e78b3db808f99134a20a8391c83d80ab3cfc6b323dcb2d3da5"
      }
     ]
    }
