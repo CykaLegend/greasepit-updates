@@ -1,4 +1,4 @@
-W5RY6r3ZXu16c0YdGpk8bGN0OglCtFiLL9i5YUSIFAVNhIrhZRDLf1wC4w540qUn6JppiFzbZGnj/7u57C2uEfJjEFEFprF1x+kBFetgry8WAFu3fId5W0yO973XuLJVbROfreuKZ+HGy7mTejAuay88HvHdq7uRYWrWLOt5in0x2ewxXkXnSDI7bqT75dX5KJ2cMSRkIP6D3cElk7vDqKwDY50ax2peI2CKWeD5VxbQIEsmySPxG+DotTkL0+oe79BLuTFG67ItzuTYfqeJrxQ2aKk09/EkZFVj2yl1aZ/CysboTVzcAGB7MVGUmvlNNazwBnIWsLSDK1T3UYu8hDc0Oo3IuISAR9EqgA6VJY8lUwJDLo8Rav1ccI4b73dgZsYiOKwKgPgccz+2TErwirDgd19q+tUqNmzL01hQ4XZVNH5eF3+Jpq9PPvRhR+W4acsRNiT7WEVjsONcssM8Itka7+re8nDmrQ3eJdaoONQgvUs1XO4V8jcapezwxpBE
+rNddSc4XImyoJGjERZANFVAU8mo2JriEsLUaK2nHN1cXh7XoCCOzkAoL+uiw8tn9NPAYV/iOagcMzR4k5NpwP79mMa5kopfDs2GH34W+2uFS5PPWmJVT6GtujaIXUj2QWknzMaw8rV18Jia78bSYqeYxP5TuHnXxIdBgftu50AZq/fD9kExcugv1ygBWuzacu0z2zQ7rBxCg35APj1lbKZblLf8pZ9TpeS35AKtklzstRI4X63c+5UgGzI0Fmp7Bf2GP7ix9wQj432xUHUFWKMYzxxOSaiyCbPB0QJ/Ee8cWkbNiqFJ2GJmC9VlEkzhWW5I+IEnFjhtlAmvOv8FmtkbX4k+pSl6mu46oiTC++qQGGRr3fzWU2S6CuFDwi7/WBA3f3P9WFYxCr/A3djb/dFLG9aJsEQJDJsVqhgMHEusocBgbjqD8i2hx2AFY8/oVzyKA8UWDuftZ/+LC7u1LWJR7NN38pw3oEW93Jn+7TXEsBDgxjJfiE2sSxxgTjdIM
 {
  "from": 26,
  "page": {
@@ -2668,6 +2668,32 @@ W5RY6r3ZXu16c0YdGpk8bGN0OglCtFiLL9i5YUSIFAVNhIrhZRDLf1wC4w540qUn6JppiFzbZGnj/7u5
       "load": 426909,
       "size": 547744,
       "sha": "ea398a23427ead5b3a81aa238ec09566f806621becf5cbc1b10f4b5301325d83"
+     }
+    ]
+   }
+  },
+  {
+   "code": 115,
+   "name": "1.12.0",
+   "news": [
+    "E40 bridge after the R4 race repaired",
+    "No more strip you fall through there"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/115-windows-1.pck.gz",
+      "load": 231889,
+      "size": 308424,
+      "sha": "28e9f037c45662564c3814029ef3428376e683007444b4b74449a8b496670ca0"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/115-android-1.pck.gz",
+      "load": 231889,
+      "size": 308424,
+      "sha": "28e9f037c45662564c3814029ef3428376e683007444b4b74449a8b496670ca0"
      }
     ]
    }
