@@ -1,4 +1,4 @@
-5A8HdbRhluvg7yNbQgzkCO9QKMZVO+SUVP+fqin6cLc+FU/cDo0vqX0+idAg41XaQTHjuGH2x45kqQPP4Uke7GMYAqQVCXjhMP01I7Ax3N8a5zXq6WOF1Pe9LmyqPNuhYKk3+DyMDPHvn5lXImKvaUBWNMXUn5/YFtjS4BaUlvAU6ebzn54y7n8FetcDYgGIfZq4JUfFsvD7KeZK+k/15R8ZDE9iD485qh7e7xLbxLDDh3kqBrTIu88gAGK5L4F6QzTswFZrXuXxVvVQ7vKwKg9y7ni+uAHuVfIwp77+TCtXL8qB/R0VzpJuKQWwdlkcQMbiE5WEyN7DdSgL5OB2sWeYxTsYgHSIb1SadJm9Kx1NxgpGDnpeTBQExcLRaoTbNpd9y97OgAJLDfLwnwLOzyDq36NhWINJaMp/UbAV/XTdQEshcdYwYx9eFjdiZc6EMeJdoZwtMitlwQXBuW7/qCN7RZ4pOERnOdhEf1BVj1L5yQW8ctHkUtDTjsZNdLWs
+Mwksg0+eJy91/Aoj93nYpCsyJ9C2ncVwAkJIZ2eQGGX138TebrK60vyHLkAZ6EPe50uCwnrKWLhE9qNdusajUdT41ganS4VnnrusIhcEqtyDDvhfcfQlzYt/8x47Z/uiZmcyVhYugtbMfccmMBVFwTXsBmjveOC/q1+hJ/y+P6fjxdS8/9UTOObcJDTmzmxlI/hQ2076YgaE6lI6YyoWErJ+kY1FncI8iR3E8FWdsig1EqZN3W4djf+IDUaKmmaaprNU39TzoDYrLoqTI2K8clSHuruDCuzn+R/1+0KHtTRazYJVSrXG8dqBFGvbA1nYJDW+0Ukit+2SLFDjKfHPoUh/VImUOWjdraHyAfwyWmKuXiTBwgyhKeDqsJzlOQ4DF0/Eb69qUwbfIKp3tdCMaa67osBQ4J7MgS9fI7VJ/t8Qxk7mpL4RWUPJFY9GLoM6g9NX9U/7JVy546t/XUKyjAikO6+hK2ZWEuovdP8ELyNefxKCyrLa/zxVSgdytPlH
 {
  "from": 26,
  "page": {
@@ -2556,6 +2556,35 @@
       "load": 15408078,
       "size": 25611728,
       "sha": "260925ad99b2241530ba7b3240abb1e25bbdb71bb6ce8d4d1a94753342c38155"
+     }
+    ]
+   }
+  },
+  {
+   "code": 111,
+   "name": "1.08.0",
+   "news": [
+    "New rivals with their own done-up cars",
+    "GPS that follows the roads",
+    "Big map and fast travel",
+    "Messages only buzz your phone now",
+    "New pause menu, blinkers, unstuck button"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/111-windows-1.pck.gz",
+      "load": 17645840,
+      "size": 24929968,
+      "sha": "7e2c1bc4514e48b904e3879cf3ec2ee07c5c14c06dbf4ff75a26460e8234d959"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/111-android-1.pck.gz",
+      "load": 16739443,
+      "size": 21445648,
+      "sha": "9a9f402e1a1065a37491a39bc23152e554d3a61f569adc55ded90b3886c629be"
      }
     ]
    }
