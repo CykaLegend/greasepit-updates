@@ -1,4 +1,4 @@
-Mwksg0+eJy91/Aoj93nYpCsyJ9C2ncVwAkJIZ2eQGGX138TebrK60vyHLkAZ6EPe50uCwnrKWLhE9qNdusajUdT41ganS4VnnrusIhcEqtyDDvhfcfQlzYt/8x47Z/uiZmcyVhYugtbMfccmMBVFwTXsBmjveOC/q1+hJ/y+P6fjxdS8/9UTOObcJDTmzmxlI/hQ2076YgaE6lI6YyoWErJ+kY1FncI8iR3E8FWdsig1EqZN3W4djf+IDUaKmmaaprNU39TzoDYrLoqTI2K8clSHuruDCuzn+R/1+0KHtTRazYJVSrXG8dqBFGvbA1nYJDW+0Ukit+2SLFDjKfHPoUh/VImUOWjdraHyAfwyWmKuXiTBwgyhKeDqsJzlOQ4DF0/Eb69qUwbfIKp3tdCMaa67osBQ4J7MgS9fI7VJ/t8Qxk7mpL4RWUPJFY9GLoM6g9NX9U/7JVy546t/XUKyjAikO6+hK2ZWEuovdP8ELyNefxKCyrLa/zxVSgdytPlH
+Z9+8B9zZeiSifFXs8/shiyosMM7Wad+PLV4igvaY+Rg37REiFlx36ayc5Y5cPG+V3tVDijy3kx14diIqukL/TAtm0dxl2qDTDoNnDBTI373Dm+OYTDU3jRcm17rFL3j28fxXuN5CcUrOFm2zPYnEVlRg8U7nlfZYgAZvUh7WWQDck9iDZVHTl+Z1xnsy/U7U7ZxL4LqsptIrJ8cFWQzRLhpsh2AOBWDAKo8PIPLVRtxsQ38NA39LaE9LGJlygEfMJCs3Gc0+htnsGzPLLtF9rzpdfx3m5yU7puuELd0rAfW+Z6BhfHJKH2mvtvjD7PPBTFMNKpJv0hlmLO2Pz1wNxrQDQ8uPNJqGeoTN0gpSgGKlFZ42z/vd2qF0P3jA8ELrULBop9omPSjZQdU0i/bOdBhS8mH4v5ZTEb0fBE0AnuSzgVsMgIGLmtHGYAAhLG+kipUwIvpud0kAvm+vXtzLf9AejLP2jDcioakLL56ZbrvqWWAZf8p96b5KWeOb8I73
 {
  "from": 26,
  "page": {
@@ -2585,6 +2585,32 @@ Mwksg0+eJy91/Aoj93nYpCsyJ9C2ncVwAkJIZ2eQGGX138TebrK60vyHLkAZ6EPe50uCwnrKWLhE9qNd
       "load": 16739443,
       "size": 21445648,
       "sha": "9a9f402e1a1065a37491a39bc23152e554d3a61f569adc55ded90b3886c629be"
+     }
+    ]
+   }
+  },
+  {
+   "code": 112,
+   "name": "1.09.0",
+   "news": [
+    "Nissan Silvia S15, three versions",
+    "The dark red one with 420 hp"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/112-windows-1.pck.gz",
+      "load": 9482690,
+      "size": 19360620,
+      "sha": "ba44b6573fd2ad62a855afc8f2815c001809f7870a288d005c7536c5588e8941"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/112-android-1.pck.gz",
+      "load": 9552245,
+      "size": 19360620,
+      "sha": "3df86d6ea6e6554022edd838b5daa7f36ca9a1321d38e2d23f2cf59e9f9bffb1"
      }
     ]
    }
