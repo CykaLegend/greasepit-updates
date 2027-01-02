@@ -1,4 +1,4 @@
-F+txdAR2sjmfMBWGLcLY5nQIB021mSsRx9lq9IfNlqJaXYd5eeIRNHAULwyy3GnbishN9bYXN7npEbAnVSanBdOW0uLxm3/8Sks8kuZaWKcbjHOyNHzsHvO+c2apR179avcCpO8hNlmo4m/AVZ4HgB7DrAZ/6FAtToAgHiPamCW78qSHPk500n6zasQ6t87sATybXIfF27IfncHpYzmw0QU8wtqfMHWBChdqEPBCyO0CmjVU1CqXDCwYqFXmCu15JIyQlNNp1HX8x4Z+TPdk6iqqYkbghMwxqtVX852+mudgF9aHesGWZY3izlbhPyrSDYcnMBfffBWK5BQEJPLqc4EPK8e3congxP6S7tp6IhU5sCr/mW/7ggd1L7qupIykIRNz1AcSen5e+LqFXtii5rn8xNIfNLOyTuUQP2BpBxe9SSk97fxYZ2QAu42SvKxm8+II1hbV64WXf8MAz6rGAODEmj0w5H8XpKzNtj67+mstumgBLCpgCJJ8eMO9r+8J
+poIPRh3BwIOlNGMG0cVEgbZCzzfZdKzr1R1kCYQyUSlPNaiDU5A/0oxi7Qdqd3hg56uo77yVln5W+v/nKKjXNXY5wiikWAQv5nF6WMKAw2vFYo19sHdDVs8vqJMNcUOg3Du29U8sl7yDSVZ+U+H3mqwdrPndApYbt72EAVQAEEI1t4eAyfXi3VSFybaiFWR7dyVZGJHQHQHlVaZ5x6eikH9Gc4egFmE/TFZ4cYNhWYvqJs8k8WZ4owwdfCsylSP+mJ5qL+JQ3cPrrBWyaXVbnbB8f7WUuOpGseTkfzZRqxq5RTFFBgeP9HQMw2ALAXUMxS/v7hUTQXQ0+CQm7PhlNJuL372358F/sbe563mp+38kt6KZsAkkEm0208wfY084iK/JpmbSOdi1WwsT+9mrL8BhjUIx3JG3CmZ+K2HmD08u5rHYQFKhO4WYmbiD7X1xVQvsvsQsU7KytdmUHt3r2mIVB9tDpgJRnTjsjP/nKpsjofV8kwZuej/RC5uHeKgd
 {
  "from": 26,
  "page": {
@@ -2748,6 +2748,34 @@ F+txdAR2sjmfMBWGLcLY5nQIB021mSsRx9lq9IfNlqJaXYd5eeIRNHAULwyy3GnbishN9bYXN7npEbAn
       "load": 674737,
       "size": 1531076,
       "sha": "253edb26fd3386a2c33e0fcb4ec978ed639a328964e6bc651d0769b32c624cd3"
+     }
+    ]
+   }
+  },
+  {
+   "code": 118,
+   "name": "1.15.0",
+   "news": [
+    "New car: Mercedes-AMG C 43",
+    "S 500 tail lamps glow as bars at night",
+    "Number plates are lit in the dark",
+    "E 63: a better looking back"
+   ],
+   "packs": {
+    "windows": [
+     {
+      "url": "packs/118-windows-1.pck.gz",
+      "load": 18699349,
+      "size": 41905160,
+      "sha": "7a15b08c4fa5a85407d391346f143f308629213537597893d53de6ca1821c017"
+     }
+    ],
+    "android": [
+     {
+      "url": "packs/118-android-1.pck.gz",
+      "load": 18853705,
+      "size": 41905160,
+      "sha": "9f82a0a61bff6985fcbdf64cd7302d4cb7e71484c4f32b0da8ba773dc00ec22a"
      }
     ]
    }
